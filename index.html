@@ -1,16 +1,23 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muse Video Prompts & Examples</title>
+<title>Muse Video Prompts & Examples — 2.0 & 1.0 Gallery</title>
+<meta name="description" content="Real Muse Video prompts with example clips: Muse Video 2.0 and 1.0, searchable gallery, multilingual (EN/中文/日本語), updated daily. Muse 视频提示词与作品示例画廊。">
+<link rel="canonical" href="https://joguray821.github.io/muse-video-prompts-hub/">
+<meta property="og:title" content="Muse Video Prompts & Examples">
+<meta property="og:description" content="Click a cover, watch the clip, copy the prompt. Muse Video 2.0 & 1.0 examples, updated daily.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://joguray821.github.io/muse-video-prompts-hub/">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;background:#0f1115;color:#e8eaed}
-header{padding:28px 20px 8px;max-width:1200px;margin:auto}
-h1{font-size:26px;margin:0 0 6px} .sub{color:#9aa3af;font-size:14px}
+header{padding:44px 20px 10px;max-width:1200px;margin:auto;text-align:center;background:radial-gradient(600px 220px at 50% 0%,rgba(124,92,255,.25),transparent)}
+h1{font-size:34px;margin:0 0 8px;letter-spacing:-.5px} .sub{color:#aeb8c6;font-size:15px;max-width:760px;margin:auto;line-height:1.6} .chips{margin:16px 0 4px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap} .chip{background:#1a1e26;border:1px solid #2c333f;border-radius:999px;padding:6px 12px;font-size:13px;color:#c9d4e3} .chip b{color:#fff} .badge{display:inline-block;border-radius:6px;padding:1px 7px;font-size:11px;font-weight:700;background:#3b2d63;color:#cdbfff} .badge.v1{background:#243040;color:#9fc1e8} footer{max-width:1200px;margin:auto;padding:10px 20px 44px;color:#8b95a5;font-size:13px;text-align:center;line-height:1.8} footer a{color:#8ab4f8}
 .controls{max-width:1200px;margin:16px auto;padding:0 20px;display:flex;gap:10px;flex-wrap:wrap}
 input,select{background:#1a1e26;color:#e8eaed;border:1px solid #2c333f;border-radius:10px;padding:10px 12px;font-size:14px}
 input{flex:1;min-width:200px}
 .grid{max-width:1200px;margin:auto;padding:10px 20px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
-.card{background:#171b22;border:1px solid #262c38;border-radius:14px;overflow:hidden}
+.card{background:#171b22;border:1px solid #262c38;border-radius:14px;overflow:hidden;transition:transform .15s,border-color .15s} .card:hover{transform:translateY(-3px);border-color:#4a5872} .card img{cursor:pointer}
 .card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#222}
 .body{padding:12px}.title{font-weight:600;font-size:15px;margin-bottom:4px}
 .meta{color:#9aa3af;font-size:12px;margin-bottom:10px}
@@ -22,10 +29,11 @@ dialog pre{white-space:pre-wrap;word-break:break-word;background:#0f1115;padding
 dialog video{width:100%;border-radius:10px;background:#000}
 </style></head><body>
 <header><h1>🎬 Muse Video Prompts &amp; Examples</h1>
-<div class="sub">Real prompts, real results — click a cover to watch &amp; copy the prompt. Filter by model version: 🆕 Muse Video 2.0 (author-stated, from X) or 1.0 preview era. Updated daily. 真实提示词与成片，点封面观看并复制。</div></header>
+<div class="sub">Real prompts. Real results. Click a cover, watch the clip, copy the prompt — then make your own.<br>真实提示词，真实成片。点封面看成片，复制提示词，做出你自己的。</div><div class="chips"><span class="chip">🎬 <b>137</b> examples</span><span class="chip">🆕 <b>27</b> Muse Video 2.0</span><span class="chip">🎞️ <b>110</b> 1.0 preview</span><span class="chip">🌏 EN / 中文 / 日本語</span><span class="chip">🔄 updated daily</span></div></header>
 <div class="controls"><input id="q" placeholder="Search title, author, prompt… 搜索标题/作者/提示词">
 <select id="cat"><option value="">All categories / 全部分类</option></select><select id="ver"><option value="">All versions / 全部版本</option><option>Muse Video 2.0</option><option>Muse Video 1 (preview era)</option></select></div>
 <div class="grid" id="grid"></div>
+<footer>Prompts &amp; covers credited to their original authors — see <a href="https://github.com/joguray821/muse-video-prompts-hub/blob/main/ATTRIBUTION.md">ATTRIBUTION</a> · Data: <a href="https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json">prompts.json</a> · <a href="https://github.com/joguray821/muse-video-prompts-hub">GitHub repo</a> · Updated daily from X<br>Label AI-generated content as your platform requires.</footer>
 <dialog id="dlg"><div id="dlgBody"></div>
 <div class="row" style="margin-top:12px"><button id="copyBtn">Copy prompt / 复制提示词</button>
 <button onclick="document.getElementById('dlg').close()">Close / 关闭</button></div></dialog>
@@ -43,7 +51,7 @@ function render(){
   const d=document.createElement('div');d.className='card';
   d.innerHTML=(x.poster_url?`<img loading="lazy" src="${x.poster_url}" alt="">`:`<div style="aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#1d2735,#2b1d35);color:#c9d4e3;font-size:15px;padding:16px;text-align:center">${x.title_en}<br><span style="color:#8ab4f8;font-size:12px">${x.model_version||''} · watch on X</span></div>`)+`
    <div class="body"><div class="title">${x.title_en}</div>
-   <div class="meta">${x.title_zh} · ${x.author} · ${x.model_version||''} · ${x.seconds||''}s · ${x.aspect||''}</div>
+   <div class="meta"><span class="badge ${x.model_version==='Muse Video 2.0'?'':'v1'}">${x.model_version==='Muse Video 2.0'?'🆕 2.0':'1.0'}</span> ${x.title_zh} · ${x.author} · ${x.seconds||''}s · ${x.aspect||''}</div>
    <div class="row"><button>Watch & prompt</button><a class="btn" href="${x.url}" target="_blank" rel="noopener">Original post</a></div></div>`;
   d.querySelector('button').onclick=()=>openDlg(x);
   const im=d.querySelector('img'); if(im) im.onclick=()=>openDlg(x); d.firstChild.onclick=()=>openDlg(x);

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joguray821.github.io/muse-video-prompts-hub/sitemap.xml

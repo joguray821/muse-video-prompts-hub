@@ -29,11 +29,11 @@ dialog{background:#171b22;color:#e8eaed;border:1px solid #333c4d;border-radius:1
 dialog pre{white-space:pre-wrap;word-break:break-word;background:#0f1115;padding:14px;border-radius:10px;font-size:13px;line-height:1.6}
 dialog video{width:100%;border-radius:10px;background:#000}
 </style></head><body>
-<div class="topbar"><div class="topbar-in"><a class="brand" href="https://github.com/joguray821/muse-video-prompts-hub" target="_blank" rel="noopener">🎬 Muse Video Prompts</a><span style="display:inline-flex;border:1px solid #333c4d;border-radius:999px;overflow:hidden"><button id="langZh" style="border:0;border-radius:0;padding:6px 14px">中文</button><button id="langEn" style="border:0;border-radius:0;padding:6px 14px">EN</button></span><a class="ghbtn" id="ghBtn" href="https://github.com/joguray821/muse-video-prompts-hub" target="_blank" rel="noopener"></a></div></div>
+<div class="topbar"><div class="topbar-in"><a class="brand" href="https://github.com/joguray821/muse-video-prompts-hub" target="_blank" rel="noopener">🎬 Muse Video Prompts</a><span style="display:inline-flex;border:1px solid #333c4d;border-radius:999px;overflow:hidden"><button id="langZh" style="border:0;border-radius:0;padding:6px 14px">中文</button><button id="langEn" style="border:0;border-radius:0;padding:6px 14px">EN</button><button id="langJa" style="border:0;border-radius:0;padding:6px 14px">日本語</button><button id="langKo" style="border:0;border-radius:0;padding:6px 14px">한국어</button></span><a class="ghbtn" id="ghBtn" href="https://github.com/joguray821/muse-video-prompts-hub" target="_blank" rel="noopener"></a></div></div>
 <header><h1 id="h1"></h1>
 <div class="sub" id="sub"></div><div class="chips"><span class="chip">🎬 <b>137</b> examples</span><span class="chip">🆕 <b>27</b> Muse Video 2.0</span><span class="chip">🎞️ <b>110</b> 1.0 preview</span><span class="chip">🌏 EN / 中文 / 日本語</span><span class="chip">🔄 updated daily</span></div><div style="margin-top:18px"><a id="ghCta" href="https://github.com/joguray821/muse-video-prompts-hub" target="_blank" rel="noopener" style="display:inline-block;background:linear-gradient(90deg,#7c5cff,#4a9eff);color:#fff;font-weight:700;font-size:15px;border-radius:999px;padding:12px 26px;text-decoration:none"></a></div></header>
 <div class="controls"><input id="q">
-<select id="cat"></select><select id="ver"><option>Muse Video 2.0</option><option>Muse Video 1 (preview era)</option></select></div>
+<select id="cat"></select><select id="ver"></select></div>
 <div class="grid" id="grid"></div>
 <footer id="foot"></footer>
 <script>
@@ -41,17 +41,17 @@ const DATA = [{"id": "MV2-001", "title_en": "Bathroom serum UGC testimonial", "t
 const grid=document.getElementById('grid'), q=document.getElementById('q'), cat=document.getElementById('cat'), ver=document.getElementById('ver');
 const I18N={
  zh:{h1:'🎬 Muse 视频提示词与作品示例',sub:'真实提示词，真实成片。点封面直接播放，复制提示词，做出你自己的。每天从 X 更新。',q:'搜索标题、作者、提示词…',allCat:'全部分类',allVer:'全部版本',prompt:'提示词',copy:'复制',copied:'已复制 ✓',orig:'原帖 ↗',watchX:'在 X 观看',gh:'GitHub 项目',cta:'⭐ 在 GitHub 上查看 / 给个 Star',foot:'提示词与封面版权归原作者，见 <a href="https://github.com/joguray821/muse-video-prompts-hub/blob/main/ATTRIBUTION.md">署名说明</a> · 数据 <a href="https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json">prompts.json</a> · <a href="https://github.com/joguray821/muse-video-prompts-hub">GitHub 仓库</a><br>发布 AI 生成内容时请按平台要求标注。'},
- en:{h1:'🎬 Muse Video Prompts & Examples',sub:'Real prompts. Real results. Click a cover to play, copy the prompt, make your own. Updated daily from X.',q:'Search title, author, prompt…',allCat:'All categories',allVer:'All versions',prompt:'Prompt',copy:'Copy',copied:'Copied ✓',orig:'Original ↗',watchX:'watch on X',gh:'GitHub Repo',cta:'⭐ View on GitHub / Star it',foot:'Prompts & covers credited to their original authors — see <a href="https://github.com/joguray821/muse-video-prompts-hub/blob/main/ATTRIBUTION.md">ATTRIBUTION</a> · Data: <a href="https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json">prompts.json</a> · <a href="https://github.com/joguray821/muse-video-prompts-hub">GitHub repo</a><br>Label AI-generated content as your platform requires.'}};
-let LANG=localStorage.getItem('lang')||((navigator.language||'').startsWith('zh')?'zh':'en');
+ en:{h1:'🎬 Muse Video Prompts & Examples',sub:'Real prompts. Real results. Click a cover to play, copy the prompt, make your own. Updated daily from X.',q:'Search title, author, prompt…',allCat:'All categories',allVer:'All versions',prompt:'Prompt',copy:'Copy',copied:'Copied ✓',orig:'Original ↗',watchX:'watch on X',gh:'GitHub Repo',cta:'⭐ View on GitHub / Star it',foot:'Prompts & covers credited to their original authors — see <a href="https://github.com/joguray821/muse-video-prompts-hub/blob/main/ATTRIBUTION.md">ATTRIBUTION</a> · Data: <a href="https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json">prompts.json</a> · <a href="https://github.com/joguray821/muse-video-prompts-hub">GitHub repo</a><br>Label AI-generated content as your platform requires.'},
+ ja:{h1:'🎬 Muse Video プロンプト＆作例',sub:'実際のプロンプトと生成結果。カバーをクリックで再生、プロンプトをコピーして自分の作品を作ろう。Xから毎日更新。',q:'タイトル・作者・プロンプトを検索…',allCat:'すべてのカテゴリ',allVer:'すべてのバージョン',prompt:'プロンプト',copy:'コピー',copied:'コピー済み ✓',orig:'元の投稿 ↗',watchX:'Xで見る',gh:'GitHub リポジトリ',cta:'⭐ GitHubで見る / Starする',foot:'プロンプトとカバーの権利は原作者に帰属します — <a href="https://github.com/joguray821/muse-video-prompts-hub/blob/main/ATTRIBUTION.md">帰属表示</a> · データ <a href="https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json">prompts.json</a> · <a href="https://github.com/joguray821/muse-video-prompts-hub">GitHub</a><br>AI生成コンテンツの投稿時はプラットフォームの表示ルールに従ってください。'},
+ ko:{h1:'🎬 Muse Video 프롬프트 & 예시',sub:'실제 프롬프트와 실제 결과물. 커버를 클릭해 재생하고, 프롬프트를 복사해 나만의 작품을 만들어 보세요. X에서 매일 업데이트.',q:'제목, 작성자, 프롬프트 검색…',allCat:'모든 카테고리',allVer:'모든 버전',prompt:'프롬프트',copy:'복사',copied:'복사됨 ✓',orig:'원본 게시물 ↗',watchX:'X에서 보기',gh:'GitHub 저장소',cta:'⭐ GitHub에서 보기 / Star 주기',foot:'프롬프트와 커버의 권리는 원작자에게 있습니다 — <a href="https://github.com/joguray821/muse-video-prompts-hub/blob/main/ATTRIBUTION.md">출처 표기</a> · 데이터 <a href="https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json">prompts.json</a> · <a href="https://github.com/joguray821/muse-video-prompts-hub">GitHub</a><br>AI 생성 콘텐츠 게시 시 플랫폼 표시 규정을 따르세요.'}};
+let LANG=localStorage.getItem('lang')||(['zh','ja','ko'].find(l=>(navigator.language||'').startsWith(l))||'en');
 const T=()=>I18N[LANG];
-function setLang(l){LANG=l;localStorage.setItem('lang',l);document.documentElement.lang=l==='zh'?'zh-CN':'en';
+function setLang(l){LANG=l;localStorage.setItem('lang',l);document.documentElement.lang={zh:'zh-CN',en:'en',ja:'ja',ko:'ko'}[l];
  document.getElementById('h1').textContent=T().h1;document.getElementById('sub').textContent=T().sub;
  document.getElementById('foot').innerHTML=T().foot;q.placeholder=T().q;document.getElementById('ghBtn').innerHTML='<span class=star>★</span> '+T().gh;document.getElementById('ghCta').textContent=T().cta;
- document.getElementById('langZh').style.background=l==='zh'?'#7c5cff':'#242b38';
- document.getElementById('langEn').style.background=l==='en'?'#7c5cff':'#242b38';
+ ['Zh','En','Ja','Ko'].forEach(k=>document.getElementById('lang'+k).style.background=l===k.toLowerCase()?'#7c5cff':'#242b38');
  buildCats();render();}
-document.getElementById('langZh').onclick=()=>setLang('zh');
-document.getElementById('langEn').onclick=()=>setLang('en');
+['Zh','En','Ja','Ko'].forEach(k=>document.getElementById('lang'+k).onclick=()=>setLang(k.toLowerCase()));
 
 function buildCats(){const cv=cat.value,vv=ver.value;cat.innerHTML='';ver.innerHTML='';
  const o0=document.createElement('option');o0.value='';o0.textContent=T().allCat;cat.appendChild(o0);
@@ -87,8 +87,5 @@ function render(){
   grid.appendChild(d);
  });
 }
-document.getElementById('copyBtn').onclick=async()=>{
- if(current){await navigator.clipboard.writeText(current.text);
- document.getElementById('copyBtn').textContent='Copied ✓';}};
 q.oninput=render;cat.onchange=render;ver.onchange=render;setLang(LANG);
 </script><script data-goatcounter="https://muse-video-prompts-hub.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>

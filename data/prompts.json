@@ -1,5 +1,225 @@
 [
  {
+  "id": "MV2-001",
+  "title_en": "Bathroom serum UGC testimonial",
+  "title_zh": "浴室精华 UGC 种草",
+  "category": "muse-video-2-showcase",
+  "category_en": "Muse Video 2.0 showcase",
+  "category_zh": "Muse Video 2.0 示例",
+  "language": "English",
+  "author": "@arcads_ai",
+  "author_url": "https://x.com/arcads_ai",
+  "url": "https://x.com/arcads_ai/status/2133575695179866503",
+  "date": "2026-12-17",
+  "video_url": null,
+  "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2133575519229591552/img/jzK7EwG2i2NwL4eR.jpg?format=jpg&name=small",
+  "text": "Create a 30-second vertical 9:16 UGC-style video, shot on a smartphone front camera, handheld with slight natural shake, in a bright modern bathroom in the morning. Natural window light, realistic skin texture with visible pores, no beauty filter, authentic creator energy.\n\nThe same woman from the reference character sheet throughout: late 20s, long dark brown wavy hair, hazel eyes, natural makeup, small gold hoop earrings, wearing a plain white ribbed tank top. Keep her face, hair and outfit perfectly consistent in every shot.\n\n[0-5s] Hook, close-up selfie framing, she looks straight into the lens, slightly exasperated: 'Okay, I was NOT going to post this, but my skin has been freaking out for two weeks and nothing worked.'\n[5-12s] She picks up a small amber glass serum bottle from the counter, holds it next to her face, label to camera: 'Then my dermatologist friend told me to try this. I rolled my eyes. I have tried everything.'\n[12-20s] She dispenses two drops onto her fingertips and presses the serum into her cheek, showing the texture close to the lens: 'Look at that. It just sinks in. No sticky film, no pilling under makeup.'\n[20-26s] Slightly wider framing, she smiles, touches her jawline: 'Two weeks. That's it. My redness is basically gone and I stopped wearing foundation.'\n[26-30s] She holds the bottle up again, playful shrug: 'Link is in my bio. If it sells out again, don't blame me.'\n\nAudio: her natural speaking voice only, clear and close-miked, light bathroom room tone, no background music. Lip-sync must be exact. Captions: bold white text with black outline at the bottom, word-by-word karaoke highlighting.\n\nNegative: no morphing face, no extra fingers, no changing outfit or background, no cartoon or CGI look, no text overlays other than captions, no other people.",
+  "chars": 1808,
+  "seconds": 30,
+  "aspect": "9:16",
+  "needs_reference": null,
+  "model_version": "Muse Video 2.0",
+  "version_basis": "author stated: \"Muse 2 Video just went #1 on five of six video leaderboards\""
+ },
+ {
+  "id": "MV2-002",
+  "title_en": "Morning routine lifestyle vlog",
+  "title_zh": "晨间日常生活 Vlog",
+  "category": "muse-video-2-showcase",
+  "category_en": "Muse Video 2.0 showcase",
+  "category_zh": "Muse Video 2.0 示例",
+  "language": "English",
+  "author": "@johnAGI168",
+  "author_url": "https://x.com/johnAGI168",
+  "url": "https://x.com/johnAGI168/status/2133481463278370935",
+  "date": "2026-12-17",
+  "video_url": null,
+  "poster_url": null,
+  "text": "MUSE VIDEO 2 / REALISTIC LIFESTYLE VLOG DIRECTOR PROMPT\nDuration: 30 seconds\nAspect Ratio: 9:16 vertical\nOverall Style: Authentic handheld smartphone lifestyle vlog (shot on iPhone 16 Pro), natural morning window daylight, real skin texture, genuine physical fabric movement, crisp diegetic sound, no filters, no cinematic color grading. It must feel like a real girl filming her actual morning, not an ad.\n\nCharacter: The same East Asian woman in her mid-20s in every shot — long straight black hair, minimal makeup, wearing an oversized cream knit sweater and light-wash jeans. Face, hairstyle and outfit must stay identical; she is holding the phone herself in selfie shots, arm occasionally visible at frame edge.\n\nShot 1 (0-6s): Bedroom, she wakes up, stretches, squints at the camera propped on the nightstand, messy hair, says sleepily: 'Good morning… I slept through two alarms again.'\nShot 2 (6-12s): Kitchen, selfie angle while pouring hot water over coffee grounds, steam rising into the lens, she narrates: 'Coffee first. Everything else can wait.'\nShot 3 (12-19s): Bathroom mirror, brushing teeth, foam on the brush, she makes a silly face at her reflection, then rinses and pats her face dry with a towel.\nShot 4 (19-25s): Living room window light, she pulls the sweater over her head, shakes out her hair, checks herself in the phone camera: 'Okay. Presentable. Let's go.'\nShot 5 (25-30s): Front door, keys jangling, she grabs her tote bag, waves at the camera: 'See you tonight!' Door closes, video ends on the empty hallway for half a second.\n\nCamera: handheld micro-shake, occasional autofocus breathing, slight overexposure near windows. Audio: natural room tone, kettle, toothbrush, keys — her voice close and unprocessed, no music. No text overlays, no jump-cut effects, no beauty filter, no morphing, no extra people, no changing clothes or rooms between shots.",
+  "chars": 1883,
+  "seconds": 30,
+  "aspect": "9:16",
+  "needs_reference": null,
+  "model_version": "Muse Video 2.0",
+  "version_basis": "author stated: \"MUSE VIDEO 2 / REALISTIC LIFESTYLE VLOG DIRECTOR PROMPT\""
+ },
+ {
+  "id": "MV2-003",
+  "title_en": "The Stopped Clock — Hong Kong crime short",
+  "title_zh": "《停摆的钟》港式犯罪短片",
+  "category": "muse-video-2-showcase",
+  "category_en": "Muse Video 2.0 showcase",
+  "category_zh": "Muse Video 2.0 示例",
+  "language": "Chinese",
+  "author": "@joshesye",
+  "author_url": "https://x.com/joshesye",
+  "url": "https://x.com/joshesye/status/2133463965032222865",
+  "date": "2026-12-17",
+  "video_url": null,
+  "poster_url": null,
+  "text": "DIRECTOR PROMPT /《停摆的钟》\nDuration：30秒\nAspect Ratio：16:9 横屏\nGenre：香港犯罪片、双女主、卧底悬疑、身份反转、心理博弈。\n\nOVERALL STYLE / 整体风格\n写实港式犯罪电影质感，深夜香港旧城区，冷青绿色霓虹与钨丝暖黄双色光交织，高对比度，深邃阴影，真实皮肤纹理，轻微胶片颗粒，电影级浅景深，克制的手持呼吸感。\n潮湿、安静、危险、暧昧而充满猜疑。\n摄影机像一个藏在暗处的第三者，始终观察两个女人的眼神、手指、呼吸、停顿和细微表情变化。\n镜头运动必须服务剧情信息的揭露。前半段通过缓慢推进制造压迫感，中段通过横移揭示空间关系，结尾用一次缓慢拉远收束情绪。\n所有对白为粤语，低声、克制，带真实的呼吸和停顿。环境声：远处电车铃、雨滴落在铁皮棚、老式挂钟的滴答声——但挂钟在结尾停摆。\n\nCHARACTERS / 人物\n阿玲（30岁）：卧底警员，短发，黑色风衣，左手腕一道旧疤。表面冷静，手指却一直摩挲一枚旧硬币。\n阿May（28岁）：茶餐厅老板娘的女儿，长卷发，红色针织衫，笑容甜美，眼神却始终在试探。\n\nSCENE / 场景\n深夜打烊后的旧式茶餐厅。卷闸门半拉，霓虹招牌的绿光从门缝切进来。墙上挂钟显示11:58。桌上两杯冻柠茶，一部翻盖手机，一把没有上膛的手枪被餐巾盖住一半。\n\nSHOT LIST / 分镜\n[0-6s] 全景缓慢推进：空荡的茶餐厅，阿玲背对镜头坐在卡座里，挂钟滴答。阿May端着柠茶走入画面，放在她面前，轻声：'你迟到了三年。'\n[6-12s] 过肩近景：阿玲抬眼，手指停住硬币：'你等的人，三年前已经死了。'阿May的笑容僵了半秒，随即更甜：'那你是谁？'\n[12-19s] 横移镜头揭示桌下：阿May的脚尖正轻轻把一只黑色手提包推向阿玲；与此同时，阿玲的手在桌下握住了枪柄。两人上半身却仍在微笑对视。\n[19-25s] 特写交替：翻盖手机在桌上震动，屏幕显示'阿妈'。阿May眼神第一次慌乱。阿玲把手机推回去：'接吧。她等你回家吃饭。'\n[25-30s] 缓慢拉远至全景：阿May接起电话，背过身去，肩膀微微发抖。阿玲起身走向卷闸门，停在绿光里回头。挂钟的秒针停在12点整，滴答声消失。黑屏前最后一句画外音，阿玲：'钟停了，我们就都自由了。'\n\nNEGATIVE / 禁止\n不要枪战，不要爆炸，不要夸张表演，不要偶像剧式打光，不要人物换脸或服装变化，不要多余人物，不要字幕，不要英文对白。",
+  "chars": 1038,
+  "seconds": 30,
+  "aspect": "16:9",
+  "needs_reference": null,
+  "model_version": "Muse Video 2.0",
+  "version_basis": "author stated: \"Muse Video 2 生成…30秒一镜到底的香港犯罪片\""
+ },
+ {
+  "id": "MV2-004",
+  "title_en": "Night-market selfie walk (Japanese prompt)",
+  "title_zh": "夜市自拍漫步（日语提示词）",
+  "category": "muse-video-2-showcase",
+  "category_en": "Muse Video 2.0 showcase",
+  "category_zh": "Muse Video 2.0 示例",
+  "language": "Japanese",
+  "author": "@y_ruo1",
+  "author_url": "https://x.com/y_ruo1",
+  "url": "https://x.com/y_ruo1/status/2133449046094393735",
+  "date": "2026-12-17",
+  "video_url": null,
+  "poster_url": null,
+  "text": "縦9:16、9秒、実写、等速、無音。夜市の石畳を歩く20代の東アジア系女性が、片手でスマホのインカメラを自分に向けて撮る。最初から最後まで一続きの自撮り。画面右下にカメラへ伸びる腕が時々入り、スマホ本体は映らない。\n\n彼女はロングのダークブラウンの髪を後ろでゆるく束ね、白いブラウスにデニムのスカート。屋台の暖かい電球色の光と、提灯の赤い光が顔に交互にかかる。歩くたびに背景の屋台、湯気、人混みが自然に流れ、彼女は時々屋台の食べ物を指さして笑い、カメラに向かって小さく手を振る。最後に焼き立ての串焼きをカメラに近づけて見せ、満足そうに微笑んで映像が終わる。\n\n手ブレは歩行に合わせた自然な揺れ。肌の質感は実写そのまま、美肌フィルターなし。顔・髪型・服装は終始同一人物で固定。別人化、指の異常、背景のワープ、文字・字幕の追加は禁止。",
+  "chars": 365,
+  "seconds": 9,
+  "aspect": "9:16",
+  "needs_reference": null,
+  "model_version": "Muse Video 2.0",
+  "version_basis": "author stated: \"Muse Video 2 ・Muse Image 2 で画像や動画生成に使えます\""
+ },
+ {
+  "id": "MV2-005",
+  "title_en": "Seaside promenade, straw hat (from reference)",
+  "title_zh": "海边长廊草帽人像（参考图）",
+  "category": "muse-video-2-showcase",
+  "category_en": "Muse Video 2.0 showcase",
+  "category_zh": "Muse Video 2.0 示例",
+  "language": "English",
+  "author": "@daiusami",
+  "author_url": "https://x.com/daiusami",
+  "url": "https://x.com/daiusami/status/2133573526028189944",
+  "date": "2026-12-17",
+  "video_url": null,
+  "poster_url": null,
+  "text": "Create a 10-second horizontal 4:3 video (960x720) from the attached reference image. Realistic live-action look, soft slightly hazy digital-video texture, gentle highlight bloom, fine grain in the shadows, no sharp outlines, no uniform beauty filter. Keep the exact same woman, face, hairstyle, straw hat and white summer dress as the reference image in every frame.\n\nSetting: a quiet seaside promenade in late afternoon. Warm low sunlight from camera-left, sea breeze moving her hair and the hem of her dress, blurred ocean and a white railing behind her.\n\nAction, one continuous shot: she stands facing the camera with a calm, slightly melancholic expression. She slowly raises one hand to hold the brim of her straw hat against the breeze, turns her head to look out at the sea for two seconds, then looks back into the lens and gives a very small, restrained smile. The camera drifts almost imperceptibly closer, like a handheld home-video zoom, with tiny natural shake.\n\nSound: only wind, distant waves and faint seagulls. No dialogue, no music, no captions.\nNegative: no face change, no age change, no outfit change, no extra people, no cartoon rendering, no text, no watermark, no sudden camera cuts.",
+  "chars": 1207,
+  "seconds": 10,
+  "aspect": "4:3",
+  "needs_reference": null,
+  "model_version": "Muse Video 2.0",
+  "version_basis": "author stated: \"Testing Muse Video 2 again\""
+ },
+ {
+  "id": "MV2-006",
+  "title_en": "Six people at the Eiffel Tower, 3 shots (author-declared failure)",
+  "title_zh": "埃菲尔铁塔六人三镜头（作者自述失败案例）",
+  "category": "muse-video-2-showcase",
+  "category_en": "Muse Video 2.0 showcase",
+  "category_zh": "Muse Video 2.0 示例",
+  "language": "Japanese",
+  "author": "@ai_lifehack55",
+  "author_url": "https://x.com/ai_lifehack55",
+  "url": "https://x.com/ai_lifehack55/status/2133732335476736497",
+  "date": "2026-12-18",
+  "video_url": null,
+  "poster_url": null,
+  "text": "※投入プロンプト\n[DECLARATION]\nduration_sec = 30\naspect_ratio = 1:1\nshot_count = 3\nreference_images = [@Image1, @Image2, @Image3, @Image4, @Image5, @Image6]\nlocation = エッフェル塔の正面、シャン・ド・マルスの芝生広場、晴れた昼下がり\nstyle = 実写、フォトリアル、自然光、スマホで撮ったような素直な画質、美肌フィルターなし\n\n[CHARACTERS]\n6人全員、参照画像の顔・髪型・服装を厳密に維持すること。別人化・顔の入れ替わり・服装の変化は禁止。\nPerson A = @Image1の女性\nPerson B = @Image2の女性\nPerson C = @Image3の男性\nPerson D = @Image4の女性\nPerson E = @Image5の男性\nPerson F = @Image6の女性\n\n[SHOT 1 / 0-10s]\nエッフェル塔を背景に6人が横一列に並ぶワイドショット。カメラは固定気味で、わずかな手ブレのみ。\n最初は全員でカメラに向かって手を振り、次にPerson AとPerson Bが前に出てピースサインでポーズ。残りの4人は後ろで笑って拍手する。\n自然な笑い声と、遠くの観光客のざわめき。セリフなし。\n\n[SHOT 2 / 10-20s]\nカメラがゆっくり右へパンしながら少し寄る。\nPerson CとPerson Dが交代で前に出て、エッフェル塔を指さすポーズ、次に両手でハートを作るポーズ。\nPerson EとPerson Fは後ろでふざけてジャンプし、着地で少しよろけて笑う。\n風で髪と服が自然になびく。顔は常に参照画像と同一に保つ。\n\n[SHOT 3 / 20-30s]\n6人全員がカメラに近づいて集まり、最後は全員で一斉にジャンプして両手を上げる記念写真風のポーズで静止に近いスローモーション。\n背景のエッフェル塔は最後まで画面上部に収めること。\n明るい昼の光、影は柔らかく、肌の質感は実写そのまま。\n\n[NEGATIVE]\n顔の変形、指の本数の異常、人数の増減、服装の変化、背景のワープ、文字・字幕の追加、アニメ調、CG感を禁止。",
+  "chars": 972,
+  "seconds": 30,
+  "aspect": "1:1",
+  "needs_reference": null,
+  "model_version": "Muse Video 2.0",
+  "version_basis": "author stated: \"SJinn Muse Video 2 プロンプト公開\" (author notes this prompt partly failed on image references)"
+ },
+ {
+  "id": "MV2-007",
+  "title_en": "Coffee selfie vlog (unintended backpack output)",
+  "title_zh": "咖啡自拍 Vlog（意外生成背包视频）",
+  "category": "muse-video-2-showcase",
+  "category_en": "Muse Video 2.0 showcase",
+  "category_zh": "Muse Video 2.0 示例",
+  "language": "English",
+  "author": "@Preda2005",
+  "author_url": "https://x.com/Preda2005",
+  "url": "https://x.com/Preda2005/status/2133607051221946589",
+  "date": "2026-12-18",
+  "video_url": null,
+  "poster_url": null,
+  "text": "A 27-second vertical 9:16 video, shot like a casual smartphone selfie vlog in a bright modern apartment in the morning. A cheerful man in his 30s with short dark hair and a plain grey t-shirt holds the phone at arm's length and talks to the camera while making coffee in his kitchen. Natural window light, realistic skin, slight handheld shake, authentic vlog energy.\n\nHe says, smiling: 'Morning! Quick coffee, then I'm heading out. Nothing special planned today, just errands.'\nHe pours water into a mug, steam rising, takes a sip, winces because it's too hot, laughs at himself.\nHe walks toward the window, still talking: 'Weather looks perfect though. Might take the long way through the park.'\nHe ends with a wave: 'Alright, see you out there.'\n\nOne continuous take, no cuts. His face, hair and t-shirt stay exactly the same throughout. Clear natural voice, kitchen room tone, no music, no captions, no text overlays. No morphing, no extra fingers, no other people, no cartoon look.",
+  "chars": 986,
+  "seconds": 27,
+  "aspect": "9:16",
+  "needs_reference": null,
+  "model_version": "Muse Video 2.0",
+  "version_basis": "author stated: \"After making videos back-to-back with Muse Video 2 all day…\" (main video is presented as an unintended output of this prompt)"
+ },
+ {
+  "id": "MV2-008",
+  "title_en": "Skate park original + 3 edit variants",
+  "title_zh": "滑板公园原片 + 3 种编辑变体",
+  "category": "muse-video-2-showcase",
+  "category_en": "Muse Video 2.0 showcase",
+  "category_zh": "Muse Video 2.0 示例",
+  "language": "English",
+  "author": "@techhalla",
+  "author_url": "https://x.com/techhalla",
+  "url": "https://x.com/techhalla/status/2133522947214041441",
+  "date": "2026-12-17",
+  "video_url": null,
+  "poster_url": null,
+  "text": "· Original video:\n[STYLE + CAMERA + ATMOSPHERE]\nReal live-action skate footage in a public park on a clear late afternoon. One continuous take, smooth and level, with the camera moving beside the skater at matching speed, keeping him centered in a medium-wide shot. Warm sunlight, long shadows, realistic motion blur on the wheels, natural colors, no filters.\n\n[SUBJECT]\nA teenage skater in a black hoodie, baggy jeans and worn white sneakers, riding a scuffed skateboard with a faded red underside. Same face, same clothes, same board for the entire video.\n\n[TIMELINE]\n0-5s: He pushes off twice with his right foot and cruises along a flat concrete path, arms relaxed.\n5-10s: He crouches, ollies over a low concrete ledge, lands cleanly with both feet on the bolts, knees absorbing the impact.\n10-15s: He carves gently left around a bench, one hand trailing for balance, wheels audible on the concrete.\n15-20s: He slows, steps off the tail, flips the board up into his hand and walks toward camera, breathing hard, small grin.\n\n[AUDIO]\nRolling wheels, the pop of the ollie, landing impact, distant park ambience and birds. No music, no dialogue.\n\n[NEGATIVE]\nNo morphing, no extra limbs, no changing clothes or board, no slow motion, no text, no watermark.\n\n· Edit 1 — change the location:\nKeep the exact same skater, clothes, skateboard, camera movement and timeline. Replace the park with a neon-lit Tokyo side street at night: wet asphalt reflecting pink and cyan signs, steam from a ramen shop vent, vending machines glowing in the background. His shadow and reflections must match the new lighting. Audio: wheels on wet asphalt, distant city hum, no music.\n\n· Edit 2 — change the time and weather:\nKeep everything identical, but move the scene to golden hour on a beachfront promenade: low orange sun, palm-tree shadows striping the concrete, ocean visible on the left, seagulls overhead. Warm rim light on the skater's hoodie. Audio: wheels, waves, gulls.\n\n· Edit 3 — change the outfit only:\nKeep the park, camera and timeline exactly the same. Change only his outfit to a vintage 90s look: oversized white graphic tee, baggy cargo shorts, chunky skate shoes and a backwards cap. Face, body, board and movements must not change at all.",
+  "chars": 2241,
+  "seconds": 22,
+  "aspect": "16:9",
+  "needs_reference": null,
+  "model_version": "Muse Video 2.0",
+  "version_basis": "author stated: \"Muse Video 2 is insane at video editing here are the prompts I've used\""
+ },
+ {
+  "id": "MV2-009",
+  "title_en": "Micro-expressions: 8 generations with bridge clips",
+  "title_zh": "微表情：8 段生成 + 桥接片段",
+  "category": "muse-video-2-showcase",
+  "category_en": "Muse Video 2.0 showcase",
+  "category_zh": "Muse Video 2.0 示例",
+  "language": "English",
+  "author": "@second_bassoon",
+  "author_url": "https://x.com/second_bassoon",
+  "url": "https://x.com/second_bassoon/status/2133697799141146822",
+  "date": "2026-12-18",
+  "video_url": null,
+  "poster_url": null,
+  "text": "Clip 1: Extreme close-up of an elderly man's face against a plain dark background, soft window light from the left. He stares blankly, exhausted, eyes unfocused. Very slowly, his eyebrows lift a fraction as if hearing a distant familiar voice. Real skin texture, every wrinkle and pore visible, shallow depth of field. No camera movement. Silence except faint room tone.\n\nClip 2 (bridge): Same man, same framing and lighting, identical face and grey sweater. The faint recognition fades; his gaze drops down and to the side, jaw tightening, holding back emotion. A single slow blink. Nothing else moves.\n\nClip 3: Same setup. He looks back up, eyes now wet and shining. His lips part slightly, then press together as he fights a tremble. A tear gathers but does not fall. Breathing becomes audible, shaky.\n\nClip 4 (bridge): Same man and framing. He closes his eyes for two full seconds, exhales slowly through his nose, shoulders dropping as grief settles. When his eyes open, they are red-rimmed but calmer.\n\nClip 5: Same setup. A memory seems to reach him: the corners of his mouth twitch upward against his will, a fragile, surprised half-smile through tears. He gives one small, disbelieving shake of the head.\n\nClip 6 (bridge): Same man, same light. The half-smile softens into something grateful; he wants to speak but only manages a whispered, broken 'thank you', lips trembling, eyes locked on someone just off camera.\n\nClip 7: Same framing. He lifts one wrinkled hand slowly into frame and presses it flat over his heart, fingers spreading, holding it there. His expression settles into quiet peace, tears finally rolling down both cheeks.\n\nClip 8: Same setup, final beat. He lowers his hand, looks directly into the lens with clear, calm eyes, and gives a single slow nod, as if saying goodbye. Hold on his face for two seconds, then fade to black. No text, no music, only his breathing and faint room tone throughout all clips.\n\nConsistency rules for every clip: identical face, age, grey sweater, background, lighting direction and camera position; photorealistic skin; no morphing; no extra people; no captions.",
+  "chars": 2123,
+  "seconds": 43,
+  "aspect": "16:9",
+  "needs_reference": null,
+  "model_version": "Muse Video 2.0",
+  "version_basis": "author frames it as 8 separate generations with bridge clips; quoted Dec 17 post names Muse Video 2"
+ },
+ {
+  "id": "MV2-010",
+  "title_en": "Café selfie face-lock test",
+  "title_zh": "咖啡馆自拍锁脸测试",
+  "category": "muse-video-2-showcase",
+  "category_en": "Muse Video 2.0 showcase",
+  "category_zh": "Muse Video 2.0 示例",
+  "language": "Chinese",
+  "author": "@Lonely__MH",
+  "author_url": "https://x.com/Lonely__MH",
+  "url": "https://x.com/Lonely__MH/status/2133468463574528289",
+  "date": "2026-12-17",
+  "video_url": null,
+  "poster_url": null,
+  "text": "竖屏9:16，15秒，实写实拍质感。用@Image1的人物参考图生成视频，全程严格锁定同一张脸：五官、脸型、发型、发色、肤色、年龄感完全一致，不许换脸、不许变年轻或变老、不许美颜磨皮，保留真实皮肤纹理和毛孔。\n\n人物：参考图中的年轻女性，长发，穿浅色针织开衫和牛仔裤。\n场景：明亮的咖啡馆靠窗位置，午后自然光，背景有虚化的绿植和木质桌椅。\n镜头：手机前置摄像头自拍视角，轻微手持晃动，一镜到底，无剪辑。\n\n动作与台词：\n0-4秒：她对着镜头笑，挥手打招呼：'嗨，今天带你们来我最喜欢的咖啡馆。'\n4-9秒：她端起拿铁，凑近镜头展示拉花，眨眨眼：'看这个拉花，是不是超可爱？'\n9-15秒：她喝一小口，满足地眯起眼睛，点点头：'嗯，还是那个味道。你们一定要来试试。'\n\n声音：她本人清晰自然的中文原声，咖啡馆环境音轻微垫底，无背景音乐。\n禁止：换脸、五官漂移、手指畸形、多余人物、服装变化、背景跳变、字幕和文字贴纸、动画感、CG感。",
+  "chars": 415,
+  "seconds": 15,
+  "aspect": "9:16",
+  "needs_reference": null,
+  "model_version": "Muse Video 2.0",
+  "version_basis": "author stated: \"使用 Muse Video 2 即可…直接被 muse video 2 解决了\""
+ },
+ {
   "id": "MV022",
   "title_en": "Pillow-side selfie from a new angle",
   "title_zh": "枕边自拍·新视角",
@@ -17,7 +237,9 @@
   "chars": 760,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV001",
@@ -37,7 +259,9 @@
   "chars": 853,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV014",
@@ -57,7 +281,9 @@
   "chars": 900,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV002",
@@ -77,7 +303,9 @@
   "chars": 1001,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV020",
@@ -97,7 +325,9 @@
   "chars": 1348,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV028",
@@ -117,7 +347,9 @@
   "chars": 2119,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV007",
@@ -137,7 +369,9 @@
   "chars": 1422,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV004",
@@ -157,7 +391,9 @@
   "chars": 1474,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV023",
@@ -177,7 +413,9 @@
   "chars": 1523,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV024",
@@ -197,7 +435,9 @@
   "chars": 1792,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV017",
@@ -217,7 +457,9 @@
   "chars": 1805,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV008",
@@ -237,7 +479,9 @@
   "chars": 1830,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV030",
@@ -257,7 +501,9 @@
   "chars": 1860,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV010",
@@ -277,7 +523,9 @@
   "chars": 1904,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV031",
@@ -297,7 +545,9 @@
   "chars": 1950,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV006",
@@ -317,7 +567,9 @@
   "chars": 1965,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV012",
@@ -337,7 +589,9 @@
   "chars": 2050,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV025",
@@ -357,7 +611,9 @@
   "chars": 2060,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV005",
@@ -377,7 +633,9 @@
   "chars": 2151,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV003",
@@ -397,7 +655,9 @@
   "chars": 2183,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV018",
@@ -417,7 +677,9 @@
   "chars": 2188,
   "seconds": 10,
   "aspect": "4:3",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV019",
@@ -437,7 +699,9 @@
   "chars": 2206,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV015",
@@ -457,7 +721,9 @@
   "chars": 2209,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV029",
@@ -477,7 +743,9 @@
   "chars": 2273,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV070",
@@ -497,7 +765,9 @@
   "chars": 200,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV048",
@@ -517,7 +787,9 @@
   "chars": 312,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV055",
@@ -537,7 +809,9 @@
   "chars": 318,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV053",
@@ -557,7 +831,9 @@
   "chars": 321,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV047",
@@ -577,7 +853,9 @@
   "chars": 323,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV052",
@@ -597,7 +875,9 @@
   "chars": 325,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV050",
@@ -617,7 +897,9 @@
   "chars": 102,
   "seconds": null,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV049",
@@ -637,7 +919,9 @@
   "chars": 330,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV044",
@@ -657,7 +941,9 @@
   "chars": 332,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV058",
@@ -677,7 +963,9 @@
   "chars": 343,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV051",
@@ -697,7 +985,9 @@
   "chars": 345,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV046",
@@ -717,7 +1007,9 @@
   "chars": 351,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV054",
@@ -737,7 +1029,9 @@
   "chars": 353,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV056",
@@ -757,7 +1051,9 @@
   "chars": 359,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV043",
@@ -777,7 +1073,9 @@
   "chars": 377,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV045",
@@ -797,7 +1095,9 @@
   "chars": 378,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV041",
@@ -817,7 +1117,9 @@
   "chars": 492,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV042",
@@ -837,7 +1139,9 @@
   "chars": 508,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV040",
@@ -857,7 +1161,9 @@
   "chars": 528,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV039",
@@ -877,7 +1183,9 @@
   "chars": 571,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV057",
@@ -897,7 +1205,9 @@
   "chars": 664,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV038",
@@ -917,7 +1227,9 @@
   "chars": 676,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV033",
@@ -937,7 +1249,9 @@
   "chars": 960,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV032",
@@ -957,7 +1271,9 @@
   "chars": 963,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV034",
@@ -977,7 +1293,9 @@
   "chars": 1128,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV093",
@@ -997,7 +1315,9 @@
   "chars": 389,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV075",
@@ -1017,7 +1337,9 @@
   "chars": 403,
   "seconds": null,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV081",
@@ -1037,7 +1359,9 @@
   "chars": 707,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV083",
@@ -1057,7 +1381,9 @@
   "chars": 1341,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV086",
@@ -1077,7 +1403,9 @@
   "chars": 94,
   "seconds": null,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV091",
@@ -1097,7 +1425,9 @@
   "chars": 141,
   "seconds": null,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV101",
@@ -1117,7 +1447,9 @@
   "chars": 430,
   "seconds": 9,
   "aspect": null,
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV103",
@@ -1137,7 +1469,9 @@
   "chars": 673,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV100",
@@ -1157,7 +1491,9 @@
   "chars": 712,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV099",
@@ -1177,7 +1513,9 @@
   "chars": 808,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV115",
@@ -1197,7 +1535,9 @@
   "chars": 521,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV113",
@@ -1217,7 +1557,9 @@
   "chars": 1969,
   "seconds": 15,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV124",
@@ -1237,7 +1579,9 @@
   "chars": 4640,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV123",
@@ -1257,7 +1601,9 @@
   "chars": 5146,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV146",
@@ -1277,7 +1623,9 @@
   "chars": 402,
   "seconds": 43,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV149",
@@ -1297,7 +1645,9 @@
   "chars": 412,
   "seconds": 60,
   "aspect": null,
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV141",
@@ -1317,7 +1667,9 @@
   "chars": 424,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV142",
@@ -1337,7 +1689,9 @@
   "chars": 435,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV144",
@@ -1357,7 +1711,9 @@
   "chars": 443,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV143",
@@ -1377,7 +1733,9 @@
   "chars": 445,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV140",
@@ -1397,7 +1755,9 @@
   "chars": 448,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV130",
@@ -1417,7 +1777,9 @@
   "chars": 806,
   "seconds": null,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV132",
@@ -1437,7 +1799,9 @@
   "chars": 75,
   "seconds": 45,
   "aspect": "16:9",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV145",
@@ -1457,7 +1821,9 @@
   "chars": 449,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV138",
@@ -1477,7 +1843,9 @@
   "chars": 962,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV135",
@@ -1497,7 +1865,9 @@
   "chars": 965,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV139",
@@ -1517,7 +1887,9 @@
   "chars": 988,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV134",
@@ -1537,7 +1909,9 @@
   "chars": 1134,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV131",
@@ -1557,7 +1931,9 @@
   "chars": 1543,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV205",
@@ -1577,7 +1953,9 @@
   "chars": 1958,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV159",
@@ -1597,7 +1975,9 @@
   "chars": 667,
   "seconds": 5,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV157",
@@ -1617,7 +1997,9 @@
   "chars": 670,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV154",
@@ -1637,7 +2019,9 @@
   "chars": 719,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV152",
@@ -1657,7 +2041,9 @@
   "chars": 72,
   "seconds": null,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV173",
@@ -1677,7 +2063,9 @@
   "chars": 233,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV170",
@@ -1697,7 +2085,9 @@
   "chars": 239,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV169",
@@ -1717,7 +2107,9 @@
   "chars": 245,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV166",
@@ -1737,7 +2129,9 @@
   "chars": 820,
   "seconds": 15,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV167",
@@ -1757,7 +2151,9 @@
   "chars": 1051,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV172",
@@ -1777,7 +2173,9 @@
   "chars": 1942,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV129",
@@ -1797,7 +2195,9 @@
   "chars": 455,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV125",
@@ -1817,7 +2217,9 @@
   "chars": 1362,
   "seconds": 15,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV128",
@@ -1837,7 +2239,9 @@
   "chars": 4813,
   "seconds": 10,
   "aspect": "16:9",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV127",
@@ -1857,7 +2261,9 @@
   "chars": 6063,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV180",
@@ -1877,7 +2283,9 @@
   "chars": 446,
   "seconds": 15,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV190",
@@ -1897,7 +2305,9 @@
   "chars": 996,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV188",
@@ -1917,7 +2327,9 @@
   "chars": 1934,
   "seconds": 90,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV182",
@@ -1937,7 +2349,9 @@
   "chars": 2345,
   "seconds": 30,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV199",
@@ -1957,7 +2371,9 @@
   "chars": 19,
   "seconds": null,
   "aspect": null,
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV195",
@@ -1977,7 +2393,9 @@
   "chars": 25,
   "seconds": null,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV202",
@@ -1997,7 +2415,9 @@
   "chars": 31,
   "seconds": null,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV193",
@@ -2017,7 +2437,9 @@
   "chars": 34,
   "seconds": 180,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV197",
@@ -2037,7 +2459,9 @@
   "chars": 39,
   "seconds": null,
   "aspect": null,
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV198",
@@ -2057,7 +2481,9 @@
   "chars": 43,
   "seconds": null,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV203",
@@ -2077,7 +2503,9 @@
   "chars": 52,
   "seconds": 10,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV194",
@@ -2097,7 +2525,9 @@
   "chars": 57,
   "seconds": null,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV204",
@@ -2117,7 +2547,9 @@
   "chars": 59,
   "seconds": null,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV200",
@@ -2137,7 +2569,9 @@
   "chars": 71,
   "seconds": 60,
   "aspect": null,
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV201",
@@ -2157,7 +2591,9 @@
   "chars": 100,
   "seconds": 180,
   "aspect": null,
-  "needs_reference": true
+  "needs_reference": true,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV175",
@@ -2177,7 +2613,9 @@
   "chars": 244,
   "seconds": 10,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  },
  {
   "id": "MV176",
@@ -2197,6 +2635,8 @@
   "chars": 984,
   "seconds": 8,
   "aspect": "9:16",
-  "needs_reference": false
+  "needs_reference": false,
+  "model_version": "Muse Video 1 (preview era)",
+  "version_basis": "post date before 2026-12-16 (2.0 release)"
  }
 ]

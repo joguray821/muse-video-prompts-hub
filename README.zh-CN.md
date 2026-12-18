@@ -3,8 +3,8 @@
 [English](README.md) | [简体中文](README.zh-CN.md) | [可搜索画廊](index.html)
 
 直接展示的 Muse 视频提示词合集：每条都有作品封面或原帖，点开看完整
-提示词、作者和来源。共 120 条、14 个分类，
-每条都标注模型版本：**10 条 Muse Video 2.0**（作者明说，2026-12-16
+提示词、作者和来源。共 137 条、14 个分类，
+每条都标注模型版本：**27 条 Muse Video 2.0**（作者明说，2026-12-16
 发布后从 X 搜集）+ **110 条 Muse Video 1 预览期**（2026 年 9–11 月
 发帖，2.0 发布前，按发帖日期标注）。
 
@@ -16,7 +16,7 @@
 
 ## 画廊
 
-### Muse Video 2.0 示例 (10)
+### Muse Video 2.0 示例 (27)
 
 | 示例 | 作者 | 版本 | 时长 |
 |---|---|---|---|
@@ -30,6 +30,23 @@
 | [滑板公园原片 + 3 种编辑变体](prompts/muse-video-2-showcase/MV2-008.md) | @techhalla | Muse Video 2.0 | 22s · 16:9 |
 | [微表情：8 段生成 + 桥接片段](prompts/muse-video-2-showcase/MV2-009.md) | @second_bassoon | Muse Video 2.0 | 43s · 16:9 |
 | [咖啡馆自拍锁脸测试](prompts/muse-video-2-showcase/MV2-010.md) | @Lonely__MH | Muse Video 2.0 | 15s · 9:16 |
+| [《火影忍者》一句话直出](prompts/muse-video-2-showcase/MV2-011.md) | @leaf_sanren | Muse Video 2.0 | 9s · 16:9 |
+| [《进击的巨人》一句话直出](prompts/muse-video-2-showcase/MV2-012.md) | @leaf_sanren | Muse Video 2.0 | 20s · 16:9 |
+| [《鬼灭之刃》一句话直出](prompts/muse-video-2-showcase/MV2-013.md) | @SUOHA_AI | Muse Video 2.0 | 20s · 16:9 |
+| [1938年11月10日土耳其一句话](prompts/muse-video-2-showcase/MV2-014.md) | @WolfRiccardo | Muse Video 2.0 | 20s · 21:9 |
+| [橄榄球采访认错人](prompts/muse-video-2-showcase/MV2-015.md) | @gokayfem | Muse Video 2.0 | 30s · None |
+| [记者与鸽子](prompts/muse-video-2-showcase/MV2-016.md) | @gokayfem | Muse Video 2.0 | 30s · None |
+| [雅典屋顶吉他](prompts/muse-video-2-showcase/MV2-017.md) | @gokayfem | Muse Video 2.0 | 30s · None |
+| [西部片买马谈判](prompts/muse-video-2-showcase/MV2-018.md) | @gokayfem | Muse Video 2.0 | 30s · 16:9 |
+| [拉力赛事故对峙](prompts/muse-video-2-showcase/MV2-019.md) | @gokayfem | Muse Video 2.0 | 30s · 16:9 |
+| [西西里杏子果园](prompts/muse-video-2-showcase/MV2-020.md) | @gokayfem | Muse Video 2.0 | 30s · None |
+| [祖母误拍自拍](prompts/muse-video-2-showcase/MV2-021.md) | @gokayfem | Muse Video 2.0 | 30s · 16:9 |
+| [香水广告 THE BLOOM 五镜头](prompts/muse-video-2-showcase/MV2-022.md) | @badxstudio | Muse Video 2.0 | 15s · None |
+| [黏土动画老鼠偷奶酪](prompts/muse-video-2-showcase/MV2-023.md) | @AngryTomtweets | Muse Video 2.0 | 20s · None |
+| [18 套服装切换时尚混剪](prompts/muse-video-2-showcase/MV2-024.md) | @jarvis11x | Muse Video 2.0 | 30s · 16:9 |
+| [女仆咖啡动漫 MV（日语）](prompts/muse-video-2-showcase/MV2-025.md) | @Eris_Create_Lab | Muse Video 2.0 | 15s · 16:9 |
+| [护发油 UGC 广告印度版](prompts/muse-video-2-showcase/MV2-026.md) | @mukuarchives | Muse Video 2.0 | 30s · 9:16 |
+| [护发油 UGC 广告中国女生版](prompts/muse-video-2-showcase/MV2-027.md) | @mukuarchives | Muse Video 2.0 | 30s · 9:16 |
 
 ### 多镜头卡点（参考图模板） (24)
 

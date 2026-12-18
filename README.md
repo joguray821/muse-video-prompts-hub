@@ -4,8 +4,8 @@
 
 A display-first collection of Muse video prompts with their resulting
 clips: click any poster to see the full prompt, the author, and the
-original post. 120 examples across 14 categories,
-each labeled by model version: **10 × Muse Video 2.0** (author-stated,
+original post. 137 examples across 14 categories,
+each labeled by model version: **27 × Muse Video 2.0** (author-stated,
 collected from X posts after the 2026-12-16 release) and
 **110 × Muse Video 1 preview era** (posted Sep–Nov 2026, before 2.0;
 labeled by post date).
@@ -19,7 +19,7 @@ labeled by post date).
 
 ## Gallery
 
-### Muse Video 2.0 showcase (10)
+### Muse Video 2.0 showcase (27)
 
 | Example | Author | Version | Length |
 |---|---|---|---|
@@ -33,6 +33,23 @@ labeled by post date).
 | [Skate park original + 3 edit variants](prompts/muse-video-2-showcase/MV2-008.md) | @techhalla | Muse Video 2.0 | 22s · 16:9 |
 | [Micro-expressions: 8 generations with bridge clips](prompts/muse-video-2-showcase/MV2-009.md) | @second_bassoon | Muse Video 2.0 | 43s · 16:9 |
 | [Café selfie face-lock test](prompts/muse-video-2-showcase/MV2-010.md) | @Lonely__MH | Muse Video 2.0 | 15s · 9:16 |
+| [Naruto showcase, one-sentence prompt](prompts/muse-video-2-showcase/MV2-011.md) | @leaf_sanren | Muse Video 2.0 | 9s · 16:9 |
+| [Attack on Titan showcase, one-sentence prompt](prompts/muse-video-2-showcase/MV2-012.md) | @leaf_sanren | Muse Video 2.0 | 20s · 16:9 |
+| [Demon Slayer showcase, one-sentence prompt](prompts/muse-video-2-showcase/MV2-013.md) | @SUOHA_AI | Muse Video 2.0 | 20s · 16:9 |
+| [Türkiye, November 10 1938 — one-line prompt](prompts/muse-video-2-showcase/MV2-014.md) | @WolfRiccardo | Muse Video 2.0 | 20s · 21:9 |
+| [The rugby interview — mistaken identity](prompts/muse-video-2-showcase/MV2-015.md) | @gokayfem | Muse Video 2.0 | 30s · None |
+| [The reporter and the pigeon](prompts/muse-video-2-showcase/MV2-016.md) | @gokayfem | Muse Video 2.0 | 30s · None |
+| [The rooftop guitar — Athens family](prompts/muse-video-2-showcase/MV2-017.md) | @gokayfem | Muse Video 2.0 | 30s · None |
+| [The Western — horse bargaining](prompts/muse-video-2-showcase/MV2-018.md) | @gokayfem | Muse Video 2.0 | 30s · 16:9 |
+| [The rally crash reckoning](prompts/muse-video-2-showcase/MV2-019.md) | @gokayfem | Muse Video 2.0 | 30s · 16:9 |
+| [The apricot orchard — Sicily](prompts/muse-video-2-showcase/MV2-020.md) | @gokayfem | Muse Video 2.0 | 30s · None |
+| [The accidental selfie — grandmother](prompts/muse-video-2-showcase/MV2-021.md) | @gokayfem | Muse Video 2.0 | 30s · 16:9 |
+| [THE BLOOM perfume film, 5 shots](prompts/muse-video-2-showcase/MV2-022.md) | @badxstudio | Muse Video 2.0 | 15s · None |
+| [Claymation mice steal cheese (storyboard)](prompts/muse-video-2-showcase/MV2-023.md) | @AngryTomtweets | Muse Video 2.0 | 20s · None |
+| [18 outfit swaps, mixed-media fashion reel](prompts/muse-video-2-showcase/MV2-024.md) | @jarvis11x | Muse Video 2.0 | 30s · 16:9 |
+| [Maid-café anime MV (Japanese, R2V-style)](prompts/muse-video-2-showcase/MV2-025.md) | @Eris_Create_Lab | Muse Video 2.0 | 15s · 16:9 |
+| [Hair-oil UGC ad, India version](prompts/muse-video-2-showcase/MV2-026.md) | @mukuarchives | Muse Video 2.0 | 30s · 9:16 |
+| [Hair-oil UGC ad, Chinese creator variation](prompts/muse-video-2-showcase/MV2-027.md) | @mukuarchives | Muse Video 2.0 | 30s · 9:16 |
 
 ### Multi-shot beat cut (reference-sheet template) (24)
 

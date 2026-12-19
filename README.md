@@ -188,6 +188,14 @@
 - **[templates/](templates/)** — original templates in English / 中文 / 日本語
 - **[AGENTS.md](AGENTS.md)** — how an agent should select and adapt prompts here
 
+## 🎭 Related project
+
+Need a consistent face reference for character-locked generation?
+**[OpenCastingFaces](https://github.com/joguray821/OpenCastingFaces)** —
+160 geometry-aligned synthetic casting portraits (1024×1536, CC BY 4.0)
+plus a YuNet/SFace identity-consistency toolkit for PuLID / IP-Adapter /
+InstantID / LoRA workflows. All identities are fictional; no real people.
+
 ## 🤝 Contributing
 
 Found a great Muse video? Submit the prompt + resulting clip + original

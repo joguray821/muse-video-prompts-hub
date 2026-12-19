@@ -187,6 +187,14 @@
 - **[templates/](templates/)**——English / 中文 / 日本語原创模板
 - **[AGENTS.md](AGENTS.md)**——Agent 如何选提示词并改写
 
+## 🎭 相关项目
+
+做角色锁定时需要稳定的人脸参考？
+**[OpenCastingFaces](https://github.com/joguray821/OpenCastingFaces)**——
+160 张几何对齐的合成选角肖像（1024×1536，CC BY 4.0），附 YuNet/SFace
+身份一致性工具包，适用于 PuLID / IP-Adapter / InstantID / LoRA 工作流。
+全部为虚构身份，不涉及真实人物。
+
 ## 🤝 贡献
 
 看到好的 Muse 视频？提交提示词 + 成片 + 原作者 + 来源链接 + 模型版本，

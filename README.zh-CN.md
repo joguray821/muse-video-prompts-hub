@@ -4,8 +4,8 @@
 
 **真实提示词，真实成片。点封面，复制提示词，做出你自己的。**
 
-[![示例](https://img.shields.io/badge/examples-138-blue)](data/prompts.json)
-[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-28%20examples-purple)](#-muse-video-20-示例-28)
+[![示例](https://img.shields.io/badge/examples-143-blue)](data/prompts.json)
+[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-33%20examples-purple)](#-muse-video-20-示例-28)
 [![画廊](https://img.shields.io/badge/▶%20live%20gallery-open-green)](https://joguray821.github.io/muse-video-prompts-hub/)
 [![每日更新](https://img.shields.io/badge/updated-daily-orange)](#-画廊)
 
@@ -29,7 +29,7 @@
 
 | | 数量 | 说明 |
 |---|---:|---|
-| 🆕 Muse Video 2.0 | **28** | 4–30 秒、同步声音、对白、编辑与参考锁定 |
+| 🆕 Muse Video 2.0 | **33** | 4–30 秒、同步声音、对白、编辑与参考锁定 |
 | 🎞️ Muse Video 1 预览期 | **110** | 2026 年 9–11 月那波定义了提示词风格的作品 |
 | 🗂️ 分类 | **14** | UGC、Vlog、舞蹈、时尚、动漫、电影感、ASMR… |
 
@@ -71,6 +71,11 @@
 | [护发油 UGC 广告印度版](prompts/muse-video-2-showcase/MV2-026.md) | @mukuarchives | Muse Video 2.0 | 30s · 9:16 |
 | [护发油 UGC 广告中国女生版](prompts/muse-video-2-showcase/MV2-027.md) | @mukuarchives | Muse Video 2.0 | 30s · 9:16 |
 | [比特币刚诞生时做蠢事一句话](prompts/muse-video-2-showcase/MV2-028.md) | @WolfRiccardo | Muse Video 2.0 | 15s |
+| [邦迪海滩圣诞暴雪——路人手机实拍感](prompts/muse-video-2-showcase/MV2-029.md) | @jerrod_lew | Muse Video 2.0 | — |
+| [夜晚公寓自拍——安静emo感，竖屏一镜到底](prompts/muse-video-2-showcase/MV2-030.md) | @liukx348306 | Muse Video 2.0 | 8s · 9:16 |
+| [8秒情绪演技测试——忍住眼泪然后笑出来](prompts/muse-video-2-showcase/MV2-031.md) | @Segmind_ai | Muse Video 2.0 | 8s |
+| [一句话复刻视频——给外星人换个样式](prompts/muse-video-2-showcase/MV2-032.md) | @Gooda6ii | Muse Video 2.0 | — |
+| [方块堆叠逻辑谜题——7步有序移动，一镜到底](prompts/muse-video-2-showcase/MV2-033.md) | @Gdgtify | Muse Video 2.0 | — |
 
 ### 多镜头卡点（参考图模板） (24)
 

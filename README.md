@@ -4,8 +4,8 @@
 
 **Real prompts. Real results. Click a cover, copy the prompt, make your own.**
 
-[![Examples](https://img.shields.io/badge/examples-143-blue)](data/prompts.json)
-[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-33%20examples-purple)](#-muse-video-20-showcase-33)
+[![Examples](https://img.shields.io/badge/examples-150-blue)](data/prompts.json)
+[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-40%20examples-purple)](#-muse-video-20-showcase-40)
 [![Gallery](https://img.shields.io/badge/▶%20live%20gallery-open-green)](https://joguray821.github.io/muse-video-prompts-hub/)
 [![Updated daily](https://img.shields.io/badge/updated-daily-orange)](#-gallery)
 
@@ -22,14 +22,14 @@
 ## ✨ Why this repo
 
 - 🖼️ **Show, don't tell** — entries pair the prompt with its resulting clip cover where available, and always link the original post (2.0 cards link out to X for the clip)
-- 🏷️ **Version-labeled** — **33 × Muse Video 2.0** (author-stated, collected from X after the 2026-12-16 release) and **110 × Muse Video 1 preview era** (Sep–Nov 2026, labeled by post date)
+- 🏷️ **Version-labeled** — **40 × Muse Video 2.0** (author-stated, collected from X after the 2026-12-16 release) and **110 × Muse Video 1 preview era** (Sep–Nov 2026, labeled by post date)
 - 🌏 **Multilingual** — prompts in Chinese, English, and Japanese, as their authors wrote them
 - 🤖 **Agent-ready** — [`data/prompts.json`](data/prompts.json) + [`AGENTS.md`](AGENTS.md): hand this repo to your agent and ask it to pick and adapt a prompt
 - 🔄 **Updated daily** — new Muse Video 2.0 examples are collected from X every day
 
 | | Count | What it is |
 |---|---:|---|
-| 🆕 Muse Video 2.0 | **33** | 4–30s, synced audio, dialogue, editing & reference lock |
+| 🆕 Muse Video 2.0 | **40** | 4–30s, synced audio, dialogue, editing & reference lock |
 | 🎞️ Muse Video 1 preview | **110** | The Sep–Nov 2026 wave that defined the prompt styles |
 | 🗂️ Categories | **14** | UGC, vlog, dance, fashion, anime, cinematic, ASMR… |
 
@@ -40,7 +40,7 @@
 
 ## 🖼️ Gallery
 
-### Muse Video 2.0 showcase (33)
+### Muse Video 2.0 showcase (40)
 
 | Example | Author | Version | Length |
 |---|---|---|---|
@@ -77,6 +77,13 @@
 | [8-second emotional acting test — holding back tears, then laughing](prompts/muse-video-2-showcase/MV2-031.md) | @Segmind_ai | Muse Video 2.0 | 8s |
 | [One-line video replication — restyle the alien](prompts/muse-video-2-showcase/MV2-032.md) | @Gooda6ii | Muse Video 2.0 | — |
 | [Cube-stacking logic puzzle — 7 ordered moves, one continuous shot](prompts/muse-video-2-showcase/MV2-033.md) | @Gdgtify | Muse Video 2.0 | — |
+| [Sparkling drink macro — snow you can drink, 28s vertical ad](prompts/muse-video-2-showcase/MV2-034.md) | @0hearl | Muse Video 2.0 | 28s · 9:16 |
+| [Snowy rooftop runner — sportswear commercial, 30s vertical](prompts/muse-video-2-showcase/MV2-035.md) | @0hearl | Muse Video 2.0 | 30s · 9:16 |
+| [Japanese dialogue lip-sync test — exact lines, 10s vertical](prompts/muse-video-2-showcase/MV2-036.md) | @daiusami | Muse Video 2.0 | 10s · 9:16 |
+| [Perfume bottle shatter and golden droplets — luxury ad, 30s vertical](prompts/muse-video-2-showcase/MV2-037.md) | @0hearl | Muse Video 2.0 | 30s · 9:16 |
+| [Sunrise beach one-take — Mandarin dialogue, 30s landscape](prompts/muse-video-2-showcase/MV2-038.md) | @Cameronuw5t | Muse Video 2.0 | 30s · 16:9 |
+| [Snowfall over Jiangnan — water town storyboard, 30s landscape](prompts/muse-video-2-showcase/MV2-039.md) | @chinagt1 | Muse Video 2.0 | 30s · 16:9 |
+| [Orange cat runs for the can — 6s animation from a photo](prompts/muse-video-2-showcase/MV2-040.md) | @xoyif63862452 | Muse Video 2.0 | 6s · 16:9 |
 
 ### Multi-shot beat cut (reference-sheet template) (24)
 

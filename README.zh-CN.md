@@ -4,8 +4,8 @@
 
 **真实提示词，真实成片。点封面，复制提示词，做出你自己的。**
 
-[![示例](https://img.shields.io/badge/examples-143-blue)](data/prompts.json)
-[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-33%20examples-purple)](#-muse-video-20-示例-28)
+[![示例](https://img.shields.io/badge/examples-150-blue)](data/prompts.json)
+[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-40%20examples-purple)](#-muse-video-20-示例-28)
 [![画廊](https://img.shields.io/badge/▶%20live%20gallery-open-green)](https://joguray821.github.io/muse-video-prompts-hub/)
 [![每日更新](https://img.shields.io/badge/updated-daily-orange)](#-画廊)
 
@@ -29,7 +29,7 @@
 
 | | 数量 | 说明 |
 |---|---:|---|
-| 🆕 Muse Video 2.0 | **33** | 4–30 秒、同步声音、对白、编辑与参考锁定 |
+| 🆕 Muse Video 2.0 | **40** | 4–30 秒、同步声音、对白、编辑与参考锁定 |
 | 🎞️ Muse Video 1 预览期 | **110** | 2026 年 9–11 月那波定义了提示词风格的作品 |
 | 🗂️ 分类 | **14** | UGC、Vlog、舞蹈、时尚、动漫、电影感、ASMR… |
 
@@ -76,6 +76,13 @@
 | [8秒情绪演技测试——忍住眼泪然后笑出来](prompts/muse-video-2-showcase/MV2-031.md) | @Segmind_ai | Muse Video 2.0 | 8s |
 | [一句话复刻视频——给外星人换个样式](prompts/muse-video-2-showcase/MV2-032.md) | @Gooda6ii | Muse Video 2.0 | — |
 | [方块堆叠逻辑谜题——7步有序移动，一镜到底](prompts/muse-video-2-showcase/MV2-033.md) | @Gdgtify | Muse Video 2.0 | — |
+| [气泡水微距广告：能喝的雪，28秒竖屏](prompts/muse-video-2-showcase/MV2-034.md) | @0hearl | Muse Video 2.0 | 28s · 9:16 |
+| [雪地屋顶跑者：运动品牌广告，30秒竖屏](prompts/muse-video-2-showcase/MV2-035.md) | @0hearl | Muse Video 2.0 | 30s · 9:16 |
+| [日语对话口型测试：逐字台词锁定，10秒竖屏](prompts/muse-video-2-showcase/MV2-036.md) | @daiusami | Muse Video 2.0 | 10s · 9:16 |
+| [香水瓶碎裂与金色液滴：奢侈品广告，30秒竖屏](prompts/muse-video-2-showcase/MV2-037.md) | @0hearl | Muse Video 2.0 | 30s · 9:16 |
+| [海边日出一镜到底：中文原声台词，30秒横屏](prompts/muse-video-2-showcase/MV2-038.md) | @Cameronuw5t | Muse Video 2.0 | 30s · 16:9 |
+| [雪泊江南：水乡雪夜分镜，30秒横屏](prompts/muse-video-2-showcase/MV2-039.md) | @chinagt1 | Muse Video 2.0 | 30s · 16:9 |
+| [橘猫冲向罐头：照片变6秒动画](prompts/muse-video-2-showcase/MV2-040.md) | @xoyif63862452 | Muse Video 2.0 | 6s · 16:9 |
 
 ### 多镜头卡点（参考图模板） (24)
 

@@ -4,8 +4,8 @@
 
 **真实提示词，真实成片。点封面，复制提示词，做出你自己的。**
 
-[![示例](https://img.shields.io/badge/examples-150-blue)](data/prompts.json)
-[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-40%20examples-purple)](#-muse-video-20-示例-28)
+[![示例](https://img.shields.io/badge/examples-151-blue)](data/prompts.json)
+[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-41%20examples-purple)](#-muse-video-20-示例-28)
 [![画廊](https://img.shields.io/badge/▶%20live%20gallery-open-green)](https://joguray821.github.io/muse-video-prompts-hub/)
 [![每日更新](https://img.shields.io/badge/updated-daily-orange)](#-画廊)
 
@@ -29,7 +29,7 @@
 
 | | 数量 | 说明 |
 |---|---:|---|
-| 🆕 Muse Video 2.0 | **40** | 4–30 秒、同步声音、对白、编辑与参考锁定 |
+| 🆕 Muse Video 2.0 | **41** | 4–30 秒、同步声音、对白、编辑与参考锁定 |
 | 🎞️ Muse Video 1 预览期 | **110** | 2026 年 9–11 月那波定义了提示词风格的作品 |
 | 🗂️ 分类 | **14** | UGC、Vlog、舞蹈、时尚、动漫、电影感、ASMR… |
 
@@ -83,6 +83,7 @@
 | [海边日出一镜到底：中文原声台词，30秒横屏](prompts/muse-video-2-showcase/MV2-038.md) | @Cameronuw5t | Muse Video 2.0 | 30s · 16:9 |
 | [雪泊江南：水乡雪夜分镜，30秒横屏](prompts/muse-video-2-showcase/MV2-039.md) | @chinagt1 | Muse Video 2.0 | 30s · 16:9 |
 | [橘猫冲向罐头：照片变6秒动画](prompts/muse-video-2-showcase/MV2-040.md) | @xoyif63862452 | Muse Video 2.0 | 6s · 16:9 |
+| [樱花小道漫步：皮夹克美女，手机随手拍质感，10秒竖屏](prompts/muse-video-2-showcase/MV2-041.md) | @ke_yi85889 | Muse Video 2.0 | 10s · 9:16 |
 
 ### 多镜头卡点（参考图模板） (24)
 

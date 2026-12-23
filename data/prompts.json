@@ -3598,5 +3598,29 @@
     "version_basis": "Author states: Meta 的 Muse 免费额度; post date on/after 2026-12-16 (2.0 release)",
     "title_ja": "缶に向かって走る茶トラ猫：写真から6秒アニメ",
     "title_ko": "캔을 향해 달리는 치즈냥: 사진으로 6초 애니메이션"
+  },
+  {
+    "id": "MV2-041",
+    "title_en": "Cherry-blossom path walk — leather jacket, phone-shot realism, 10s vertical",
+    "title_zh": "樱花小道漫步：皮夹克美女，手机随手拍质感，10秒竖屏",
+    "category": "muse-video-2-showcase",
+    "category_en": "Muse Video 2.0 showcase",
+    "category_zh": "Muse Video 2.0 示例",
+    "language": "zh",
+    "author": "@ke_yi85889",
+    "author_url": "https://x.com/ke_yi85889",
+    "url": "https://x.com/ke_yi85889/status/2135542733708386813",
+    "date": "2026-12-23",
+    "video_url": null,
+    "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135542635226148864/img/PziOW-KfqhACJgJs.jpg?name=orig",
+    "text": "提示词（Muse 文生视频，10 秒 9:16）： 23岁年轻美女，慵懒低盘发垂落几缕碎发、天鹅颈、温柔气质、眼眸有光，淡妆，穿黑色短款皮夹克内搭白T恤和直筒牛仔裤，酷飒又好看。场景：春天开满淡粉色樱花的公园林荫小道，阳光透过花瓣洒下斑驳光影。全程 1 倍速实时，手机随手拍质感+自然柔光+哑光皮肤微噪点，负面：网红脸、塑料皮肤、慢动作、变脸。",
+    "chars": 172,
+    "seconds": 10,
+    "aspect": "9:16",
+    "needs_reference": false,
+    "model_version": "Muse Video 2.0",
+    "version_basis": "post date on/after 2026-12-16 (2.0 release)",
+    "title_ja": "桜並木の散歩：レザージャケット、スマホ撮影の質感、10秒縦型",
+    "title_ko": "벚꽃길 산책: 가죽 재킷, 폰 촬영 질감, 10초 세로"
   }
 ]

@@ -4,8 +4,8 @@
 
 **真实提示词，真实成片。点封面，复制提示词，做出你自己的。**
 
-[![示例](https://img.shields.io/badge/examples-159-blue)](data/prompts.json)
-[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-49%20examples-purple)](#muse-video-20-示例-49)
+[![示例](https://img.shields.io/badge/examples-162-blue)](data/prompts.json)
+[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-52%20examples-purple)](#muse-video-20-示例-52)
 [![画廊](https://img.shields.io/badge/▶%20live%20gallery-open-green)](https://joguray821.github.io/muse-video-prompts-hub/)
 [![最近更新](https://img.shields.io/badge/updated-2027--01--01-orange)](#-画廊)
 
@@ -22,14 +22,14 @@
 ## ✨ 这个仓库有什么
 
 - 🖼️ **直接展示**——每条提示词都链回原帖；点封面播放，缺少直链时打开原帖
-- 🏷️ **标注版本**——**49 条 Muse Video 2.0**（版本依据见各条目）+ **110 条 Muse Video 1 预览期**（2026 年 9–11 月，按发帖日期标注）
+- 🏷️ **标注版本**——**52 条 Muse Video 2.0**（版本依据见各条目）+ **110 条 Muse Video 1 预览期**（2026 年 9–11 月，按发帖日期标注）
 - 🌏 **多语言**——中文 / English / 日本語提示词，保留作者原文
 - 🤖 **Agent 可用**——[`data/prompts.json`](data/prompts.json) + [`AGENTS.md`](AGENTS.md)，把仓库给你的 Agent，让它选提示词并改写
-- 🆕 **本次新增**——[灰模动作迁移](prompts/muse-video-2-showcase/MV2-048.md)、[八人拜年接拍](prompts/muse-video-2-showcase/MV2-046.md)、[水墨特效](prompts/muse-video-2-showcase/MV2-044.md)等 6 条。标有“节选”的条目只展示作者公开的部分指令。
+- 🆕 **最近收录**　[街头自拍，推近退远与拨发（动作节选）](prompts/muse-video-2-showcase/MV2-052.md) · [圆镜前整理粉发，三段手持运镜](prompts/muse-video-2-showcase/MV2-051.md) · [仙本那旅行短片，23 镜通用公式（节选）](prompts/muse-video-2-showcase/MV2-050.md)
 
 | | 数量 | 说明 |
 |---|---:|---|
-| 🆕 Muse Video 2.0 | **49** | 对白、动作迁移、视频续写与参考图控制 |
+| 🆕 Muse Video 2.0 | **52** | 对白、动作迁移、视频续写与参考图控制 |
 | 🎞️ Muse Video 1 预览期 | **110** | 2026 年 9–11 月那波定义了提示词风格的作品 |
 | 🗂️ 分类 | **14** | UGC、Vlog、舞蹈、时尚、动漫、电影感、ASMR… |
 
@@ -39,10 +39,13 @@
 
 ## 🖼️ 画廊
 
-### Muse Video 2.0 示例 (49)
+### Muse Video 2.0 示例 (52)
 
 | 示例 | 作者 | 版本 | 时长 |
 |---|---|---|---|
+| [街头自拍，推近退远与拨发（动作节选）](prompts/muse-video-2-showcase/MV2-052.md) | @0xmomonifty | Muse Video 2.0 | 10s · 9:16 |
+| [圆镜前整理粉发，三段手持运镜](prompts/muse-video-2-showcase/MV2-051.md) | @entyper | Muse Video 2.0 | 10s · 9:16 |
+| [仙本那旅行短片，23 镜通用公式（节选）](prompts/muse-video-2-showcase/MV2-050.md) | @nima2qisi2 | Muse Video 2.0 | 29s · 16:9 |
 | [新年振袖舞，羊耳和袖摆的时间差（节选）](prompts/muse-video-2-showcase/MV2-049.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
 | [灰模走位转真人，分两步迁移动作](prompts/muse-video-2-showcase/MV2-048.md) | @reapi_api | Muse Video 2.0 | 8s · 16:9 |
 | [粉色亮片裙，电梯里的四拍动作](prompts/muse-video-2-showcase/MV2-047.md) | @entyper | Muse Video 2.0 | 8s · 9:16 |

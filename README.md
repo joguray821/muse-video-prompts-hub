@@ -4,8 +4,8 @@
 
 **Real prompts. Real results. Click a cover, copy the prompt, make your own.**
 
-[![Examples](https://img.shields.io/badge/examples-159-blue)](data/prompts.json)
-[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-49%20examples-purple)](#muse-video-20-showcase-49)
+[![Examples](https://img.shields.io/badge/examples-162-blue)](data/prompts.json)
+[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-52%20examples-purple)](#muse-video-20-showcase-52)
 [![Gallery](https://img.shields.io/badge/▶%20live%20gallery-open-green)](https://joguray821.github.io/muse-video-prompts-hub/)
 [![Last update](https://img.shields.io/badge/updated-2027--01--01-orange)](#-gallery)
 
@@ -22,14 +22,14 @@
 ## ✨ Why this repo
 
 - 🖼️ **Show, don't tell** — entries pair the prompt with its resulting clip cover where available, and always link the original post
-- 🏷️ **Version-labeled** — **49 × Muse Video 2.0** (see the version notes on each entry) and **110 × Muse Video 1 preview era** (Sep–Nov 2026, labeled by post date)
+- 🏷️ **Version-labeled** — **52 × Muse Video 2.0** (see the version notes on each entry) and **110 × Muse Video 1 preview era** (Sep–Nov 2026, labeled by post date)
 - 🌏 **Multilingual** — prompts in Chinese, English, and Japanese, as their authors wrote them
 - 🤖 **Agent-ready** — [`data/prompts.json`](data/prompts.json) + [`AGENTS.md`](AGENTS.md): hand this repo to your agent and ask it to pick and adapt a prompt
-- 🆕 **Six new examples** include [motion transfer](prompts/muse-video-2-showcase/MV2-048.md), [multi-speaker continuity](prompts/muse-video-2-showcase/MV2-046.md) and [ink effects](prompts/muse-video-2-showcase/MV2-044.md). Entries marked “excerpt” contain only part of the author’s instructions.
+- 🆕 **Recent additions**  [Street selfie with a push-in and a hair tuck (motion excerpt)](prompts/muse-video-2-showcase/MV2-052.md) · [Pink hair in a backlit mirror, three handheld beats](prompts/muse-video-2-showcase/MV2-051.md) · [Semporna travel film, a 23-shot template (excerpt)](prompts/muse-video-2-showcase/MV2-050.md)
 
 | | Count | What it is |
 |---|---:|---|
-| 🆕 Muse Video 2.0 | **49** | Dialogue, motion transfer, video continuation and image references |
+| 🆕 Muse Video 2.0 | **52** | Dialogue, motion transfer, video continuation and image references |
 | 🎞️ Muse Video 1 preview | **110** | The Sep–Nov 2026 wave that defined the prompt styles |
 | 🗂️ Categories | **14** | UGC, vlog, dance, fashion, anime, cinematic, ASMR… |
 
@@ -40,10 +40,13 @@
 
 ## 🖼️ Gallery
 
-### Muse Video 2.0 showcase (49)
+### Muse Video 2.0 showcase (52)
 
 | Example | Author | Version | Length |
 |---|---|---|---|
+| [Street selfie with a push-in and a hair tuck (motion excerpt)](prompts/muse-video-2-showcase/MV2-052.md) | @0xmomonifty | Muse Video 2.0 | 10s · 9:16 |
+| [Pink hair in a backlit mirror, three handheld beats](prompts/muse-video-2-showcase/MV2-051.md) | @entyper | Muse Video 2.0 | 10s · 9:16 |
+| [Semporna travel film, a 23-shot template (excerpt)](prompts/muse-video-2-showcase/MV2-050.md) | @nima2qisi2 | Muse Video 2.0 | 29s · 16:9 |
 | [New Year dance with delayed ear and sleeve motion (excerpt)](prompts/muse-video-2-showcase/MV2-049.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
 | [Clay mannequin to live action in two steps](prompts/muse-video-2-showcase/MV2-048.md) | @reapi_api | Muse Video 2.0 | 8s · 16:9 |
 | [Pink sequin dress in an elevator, four beats](prompts/muse-video-2-showcase/MV2-047.md) | @entyper | Muse Video 2.0 | 8s · 9:16 |

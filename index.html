@@ -25,7 +25,7 @@ input{flex:1;min-width:200px}
 .card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#222}
 .body{padding:10px}.title{font-weight:600;font-size:13.5px;margin-bottom:3px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .meta{color:#9aa3af;font-size:12px;margin-bottom:10px}
-.row{display:flex;gap:6px;flex-wrap:nowrap}
+.row{display:flex;gap:6px;flex-wrap:wrap}.cpy:disabled{white-space:normal;cursor:default}
 button,a.btn{background:#242b38;color:#e8eaed;border:1px solid #333c4d;border-radius:8px;padding:6px 8px;font-size:12.5px;cursor:pointer;text-decoration:none;white-space:nowrap} .prompt{scrollbar-width:thin;scrollbar-color:#3a4356 transparent} .prompt::-webkit-scrollbar{width:8px} .prompt::-webkit-scrollbar-thumb{background:#3a4356;border-radius:4px}
 button:hover,a.btn:hover{background:#2d3647}
 dialog{background:#171b22;color:#e8eaed;border:1px solid #333c4d;border-radius:14px;max-width:760px;width:92vw;max-height:88vh}
@@ -49,12 +49,23 @@ const I18N={
  ko:{h1:'🎬 Muse Video 프롬프트 & 예시',sub:'실제 프롬프트와 실제 결과물. 커버를 클릭해 재생하고, 프롬프트를 복사해 나만의 작품을 만들어 보세요.',q:'제목, 작성자, 프롬프트 검색…',allCat:'모든 카테고리',allVer:'모든 버전',prompt:'프롬프트',copy:'복사',copied:'복사됨 ✓',orig:'원본 게시물 ↗',watchX:'X에서 보기',chip:'개 예시|Muse Video 2.0|1.0 프리뷰|한국어 / 中文 / EN / 日本語|2027-01-01 업데이트',gh:'GitHub 저장소',cta:'⭐ GitHub에서 보기 / Star 주기',foot:'프롬프트와 커버의 권리는 원작자에게 있습니다 — <a href="https://github.com/joguray821/muse-video-prompts-hub/blob/main/ATTRIBUTION.md">출처 표기</a> · 데이터 <a href="https://github.com/joguray821/muse-video-prompts-hub/blob/main/data/prompts.json">prompts.json</a> · <a href="https://github.com/joguray821/muse-video-prompts-hub">GitHub</a><br>AI 생성 콘텐츠 게시 시 플랫폼 표시 규정을 따르세요.'}};
 let LANG=localStorage.getItem('lang')||(['zh','ja','ko'].find(l=>(navigator.language||'').startsWith(l))||'en');
 const T=()=>I18N[LANG];
+const notices={
+ zh:['复制失败，请手动复制','GoatCounter 统计复制成功、站内播放和分类选择次数。不会发送提示词正文、剪贴板内容或站内搜索词。'],
+ en:['Select text to copy','GoatCounter counts successful copies, in-page plays and category selections. Prompt text, clipboard contents and gallery searches are excluded.'],
+ ja:['手動でコピーしてください','GoatCounter でコピー成功、ページ内再生、カテゴリ選択を集計します。プロンプト本文、クリップボードの内容、検索語は送信しません。'],
+ ko:['직접 복사해 주세요','GoatCounter로 복사 성공, 페이지 내 재생, 카테고리 선택을 집계합니다. 프롬프트 본문, 클립보드 내용, 검색어는 보내지 않습니다.']
+};
+function showNotice(){
+ const note=document.createElement('small');
+ note.textContent=notices[LANG][1];
+ document.getElementById('foot').append(document.createElement('br'),note);
+}
 const CATI18N={'muse-video-2-showcase':['Muse Video 2.0 作例','Muse Video 2.0 예시'],'multi-shot-reference':['マルチショット・ビートカット（参照シート）','멀티샷 비트컷 (참조 시트)'],'boyfriend-pov':['彼氏POV','남자친구 POV'],'selfie-vlog':['セルフィー / Vlog','셀피 / 브이로그'],'dance':['ダンス','댄스'],'fashion-portrait':['ファッション・ポートレート','패션 인물'],'period-historical':['中国時代劇 / 歴史','중국 사극 / 역사'],'fantasy-animation':['ファンタジー / アニメ CG','판타지 / 애니메이션 CG'],'documentary-landscape':['ドキュメンタリー / 風景','다큐멘터리 / 풍경'],'transitions':['トランジション / 衣装チェンジ','전환 / 의상 교체'],'cinematic-story':['シネマティック / ストーリー','시네마틱 / 스토리'],'long-form':['長編 / マルチクリップ台本','장편 / 멀티클립 대본'],'one-liners':['一文 / チャット指示','한 문장 / 채팅 지시'],'asmr':['ASMR','ASMR']};
 const catName=x=>LANG==='zh'?x.category_zh:LANG==='ja'?(CATI18N[x.category]||[])[0]||x.category_en:LANG==='ko'?(CATI18N[x.category]||[])[1]||x.category_en:x.category_en;
 const titleOf=x=>x['title_'+LANG]||x.title_en;
 function setLang(l){LANG=l;localStorage.setItem('lang',l);document.documentElement.lang={zh:'zh-CN',en:'en',ja:'ja',ko:'ko'}[l];
  document.getElementById('h1').textContent=T().h1;document.getElementById('sub').textContent=T().sub;
- document.getElementById('foot').innerHTML=T().foot;q.placeholder=T().q;const c=T().chip.split('|'),n2=DATA.filter(x=>x.model_version==='Muse Video 2.0').length;
+ document.getElementById('foot').innerHTML=T().foot;showNotice();q.placeholder=T().q;const c=T().chip.split('|'),n2=DATA.filter(x=>x.model_version==='Muse Video 2.0').length;
  document.getElementById('chips').innerHTML=`<span class="chip">🎬 <b>${DATA.length}</b> ${c[0]}</span><span class="chip">🆕 <b>${n2}</b> ${c[1]}</span><span class="chip">🎞️ <b>${DATA.length-n2}</b> ${c[2]}</span><span class="chip">🌏 ${c[3]}</span><span class="chip">🔄 ${c[4]}</span>`;
  document.getElementById('ghBtn').innerHTML='<span class=star>★</span> '+T().gh;document.getElementById('ghCta').textContent=T().cta;
  ['Zh','En','Ja','Ko'].forEach(k=>document.getElementById('lang'+k).style.background=l===k.toLowerCase()?'#7c5cff':'#242b38');
@@ -74,6 +85,49 @@ function matches(x,kw,c,v){
     .some(field=>field?.toLowerCase().includes(kw)));
 }
 const newest=[...DATA].sort((a,b)=>(b.date||'').localeCompare(a.date||'')||b.id.localeCompare(a.id));
+// Use stable catalog keys across languages. Never include search or clipboard data.
+const pendingEvents=[];
+function sendEvent(event){
+ try{window.goatcounter.count(event);}catch{ /* Analytics must not block the gallery. */ }
+}
+function track(action,item){
+ const category=action==='category';
+ const key=category?item.category:item.id;
+ const label=category?item.category_zh:item.title_zh;
+ const event={event:true,no_session:true,path:action+'-'+key,
+   title:({copy:'复制',play:'播放',category:'分类'})[action]+' · '+key+' · '+label,referrer:''};
+ if(typeof window.goatcounter?.count==='function')sendEvent(event);
+ else if(pendingEvents.length<50)pendingEvents.push(event);
+}
+function flushEvents(){
+ pendingEvents.splice(0).forEach(sendEvent);
+}
+function selectCategory(){
+ const item=DATA.find(x=>x.category===cat.value);
+ if(item)track('category',item);
+ render();
+}
+async function copyPrompt(x,card,button){
+ if(button.disabled)return;
+ button.disabled=true;
+ try{
+   await navigator.clipboard.writeText(x.text);
+   button.textContent=T().copied;
+   track('copy',x);
+ }catch{
+   card.classList.add('open');
+   button.textContent=notices[LANG][0];
+ }
+ setTimeout(()=>{button.textContent=T().copy;button.disabled=false;},1500);
+}
+function countPlays(video,x){
+ // Buffering, seeking and pause/resume can each fire another playing event.
+ let counted=false;
+ video.addEventListener('playing',()=>{
+   if(!counted && video.isConnected){counted=true;track('play',x);}
+ });
+ video.addEventListener('ended',()=>{counted=false;});
+}
 function render(){
  const kw=q.value.trim().toLowerCase(), c=cat.value, v=ver.value;
  grid.innerHTML='';
@@ -87,7 +141,8 @@ function render(){
    <div class="prompt"></div>`;
   d.querySelector('.prompt').textContent=x.text;
   d.querySelector('.tog').onclick=()=>d.classList.toggle('open');
-  d.querySelector('.cpy').onclick=async e=>{await navigator.clipboard.writeText(x.text);e.target.textContent=T().copied;setTimeout(()=>e.target.textContent=T().copy,1500);};
+  const copy=d.querySelector('.cpy');
+  copy.onclick=()=>copyPrompt(x,d,copy);
   const m=d.querySelector('.media');
   function original(){window.open(x.url,'_blank','noopener');}
   function fallback(){
@@ -108,7 +163,7 @@ function render(){
         document.querySelectorAll('.media video').forEach(v=>v.pause());
         const video=document.createElement('video');
         video.controls=true;video.autoplay=true;video.playsInline=true;
-        video.poster=x.poster_url;video.onerror=fallback;
+        video.poster=x.poster_url;video.onerror=fallback;countPlays(video,x);
         m.replaceChildren(video);video.src=x.video_url;
       };
     }else m.onclick=original;
@@ -116,5 +171,5 @@ function render(){
   grid.appendChild(d);
  });
 }
-q.oninput=render;cat.onchange=render;ver.onchange=render;setLang(LANG);
-</script><script data-goatcounter="https://muse-video-prompts-hub.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
+q.oninput=render;cat.onchange=selectCategory;ver.onchange=render;setLang(LANG);
+</script><script data-goatcounter="https://muse-video-prompts-hub.goatcounter.com/count" async onload="flushEvents()" onerror="pendingEvents.length=0" src="https://gc.zgo.at/count.js"></script></body></html>

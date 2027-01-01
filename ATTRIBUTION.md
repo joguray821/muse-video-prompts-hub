@@ -14,9 +14,10 @@ are by post date (Sep–Nov 2026, before the Muse Video 2.0 release on
 
 ## Muse Video 2.0 examples
 
-Collected directly from the authors' X posts (Dec 16–18, 2026), each entry
-crediting the author, quoting their version wording in `version_basis`,
-and linking to the original post where the example video lives. Prompt
+Each entry credits the author, records the basis for the model label in
+`version_basis`, and links to the original X post. Some posts show edited
+comparisons or excerpts. Duration and aspect refer to the posted clip
+for these examples. See the individual notes for generation settings. Prompt
 text is reproduced for curation/indexing with attribution; rights remain
 with the original authors — contact them for reuse beyond fair-use
 quotation.

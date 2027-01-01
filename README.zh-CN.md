@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,50:3b2d63,100:4a9eff&height=150&section=header&text=Muse%20Video%20Prompts&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=%E6%8F%90%E7%A4%BA%E8%AF%8D%20%2B%20%E6%88%90%E7%89%87%E7%A4%BA%E4%BE%8B%20%C2%B7%202.0%20%26%201.0%20%C2%B7%20%E6%AF%8F%E5%A4%9B%E6%9B%B4%E6%96%B0&descSize=15&descAlignY=56" width="100%" alt="Muse Video Prompts"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,50:3b2d63,100:4a9eff&height=150&section=header&text=Muse%20Video%20Prompts&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=%E6%8F%90%E7%A4%BA%E8%AF%8D%20%2B%20%E6%88%90%E7%89%87%E7%A4%BA%E4%BE%8B%20%C2%B7%202.0%20%26%201.0&descSize=15&descAlignY=56" width="100%" alt="Muse Video Prompts"/>
 
 **真实提示词，真实成片。点封面，复制提示词，做出你自己的。**
 
-[![示例](https://img.shields.io/badge/examples-153-blue)](data/prompts.json)
-[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-43%20examples-purple)](#-muse-video-20-示例-28)
+[![示例](https://img.shields.io/badge/examples-159-blue)](data/prompts.json)
+[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-49%20examples-purple)](#muse-video-20-示例-49)
 [![画廊](https://img.shields.io/badge/▶%20live%20gallery-open-green)](https://joguray821.github.io/muse-video-prompts-hub/)
-[![每日更新](https://img.shields.io/badge/updated-daily-orange)](#-画廊)
+[![最近更新](https://img.shields.io/badge/updated-2027--01--01-orange)](#-画廊)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [▶ 可搜索画廊](https://joguray821.github.io/muse-video-prompts-hub/)
 
@@ -21,15 +21,15 @@
 
 ## ✨ 这个仓库有什么
 
-- 🖼️ **直接展示**——每条提示词都链回原帖；有封面的直接展示，2.0 示例点开原帖看成片
-- 🏷️ **标注版本**——**28 条 Muse Video 2.0**（作者明说，2026-12-16 发布后从 X 搜集）+ **110 条 Muse Video 1 预览期**（2026 年 9–11 月，按发帖日期标注）
+- 🖼️ **直接展示**——每条提示词都链回原帖；点封面播放，缺少直链时打开原帖
+- 🏷️ **标注版本**——**49 条 Muse Video 2.0**（版本依据见各条目）+ **110 条 Muse Video 1 预览期**（2026 年 9–11 月，按发帖日期标注）
 - 🌏 **多语言**——中文 / English / 日本語提示词，保留作者原文
 - 🤖 **Agent 可用**——[`data/prompts.json`](data/prompts.json) + [`AGENTS.md`](AGENTS.md)，把仓库给你的 Agent，让它选提示词并改写
-- 🔄 **每日更新**——每天从 X 搜集新的 Muse Video 2.0 示例
+- 🆕 **本次新增**——[灰模动作迁移](prompts/muse-video-2-showcase/MV2-048.md)、[八人拜年接拍](prompts/muse-video-2-showcase/MV2-046.md)、[水墨特效](prompts/muse-video-2-showcase/MV2-044.md)等 6 条。标有“节选”的条目只展示作者公开的部分指令。
 
 | | 数量 | 说明 |
 |---|---:|---|
-| 🆕 Muse Video 2.0 | **43** | 4–30 秒、同步声音、对白、编辑与参考锁定 |
+| 🆕 Muse Video 2.0 | **49** | 对白、动作迁移、视频续写与参考图控制 |
 | 🎞️ Muse Video 1 预览期 | **110** | 2026 年 9–11 月那波定义了提示词风格的作品 |
 | 🗂️ 分类 | **14** | UGC、Vlog、舞蹈、时尚、动漫、电影感、ASMR… |
 
@@ -39,10 +39,16 @@
 
 ## 🖼️ 画廊
 
-### Muse Video 2.0 示例 (28)
+### Muse Video 2.0 示例 (49)
 
 | 示例 | 作者 | 版本 | 时长 |
 |---|---|---|---|
+| [新年振袖舞，羊耳和袖摆的时间差（节选）](prompts/muse-video-2-showcase/MV2-049.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [灰模走位转真人，分两步迁移动作](prompts/muse-video-2-showcase/MV2-048.md) | @reapi_api | Muse Video 2.0 | 8s · 16:9 |
+| [粉色亮片裙，电梯里的四拍动作](prompts/muse-video-2-showcase/MV2-047.md) | @entyper | Muse Video 2.0 | 8s · 9:16 |
+| [八人拜年，两段接拍与轮流对白](prompts/muse-video-2-showcase/MV2-046.md) | @AJCreatesAI | Muse Video 2.0 | 31s · 9:16 |
+| [冬夜摩天轮，第一人称动画（节选）](prompts/muse-video-2-showcase/MV2-045.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [游戏战斗水墨拖尾（风格片段）](prompts/muse-video-2-showcase/MV2-044.md) | @mikewty | Muse Video 2.0 | 29s · 1:1 |
 | [浴室精华 UGC 种草](prompts/muse-video-2-showcase/MV2-001.md) | @arcads_ai | Muse Video 2.0 | 30s · 9:16 |
 | [晨间日常生活 Vlog](prompts/muse-video-2-showcase/MV2-002.md) | @johnAGI168 | Muse Video 2.0 | 30s · 9:16 |
 | [《停摆的钟》港式犯罪短片](prompts/muse-video-2-showcase/MV2-003.md) | @joshesye | Muse Video 2.0 | 30s · 16:9 |
@@ -85,7 +91,7 @@
 | [橘猫冲向罐头：照片变6秒动画](prompts/muse-video-2-showcase/MV2-040.md) | @xoyif63862452 | Muse Video 2.0 | 6s · 16:9 |
 | [樱花小道漫步：皮夹克美女，手机随手拍质感，10秒竖屏](prompts/muse-video-2-showcase/MV2-041.md) | @ke_yi85889 | Muse Video 2.0 | 10s · 9:16 |
 | [豪华酒店镜前时尚展示](prompts/muse-video-2-showcase/MV2-042.md) | @SophieNavarrett | Muse Video 2.0 | 15s · 9:16 |
-| [深夜困倦嗓音演绎](prompts/muse-video-2-showcase/MV2-043.md) | @kumo0x | Muse Video 2.0 | — |
+| [深夜困倦嗓音演绎](prompts/muse-video-2-showcase/MV2-043.md) | @kumo0x | Muse Video 2.0 | 10s · 16:9 |
 
 ### 多镜头卡点（参考图模板） (24)
 

@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,50:3b2d63,100:4a9eff&height=150&section=header&text=Muse%20Video%20Prompts&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=prompts%20%2B%20example%20clips%20%C2%B7%202.0%20%26%201.0%20%C2%B7%20updated%20daily&descSize=15&descAlignY=56" width="100%" alt="Muse Video Prompts"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,50:3b2d63,100:4a9eff&height=150&section=header&text=Muse%20Video%20Prompts&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=prompts%20%2B%20example%20clips%20%C2%B7%202.0%20%26%201.0&descSize=15&descAlignY=56" width="100%" alt="Muse Video Prompts"/>
 
 **Real prompts. Real results. Click a cover, copy the prompt, make your own.**
 
-[![Examples](https://img.shields.io/badge/examples-153-blue)](data/prompts.json)
-[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-43%20examples-purple)](#-muse-video-20-showcase-43)
+[![Examples](https://img.shields.io/badge/examples-159-blue)](data/prompts.json)
+[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-49%20examples-purple)](#muse-video-20-showcase-49)
 [![Gallery](https://img.shields.io/badge/▶%20live%20gallery-open-green)](https://joguray821.github.io/muse-video-prompts-hub/)
-[![Updated daily](https://img.shields.io/badge/updated-daily-orange)](#-gallery)
+[![Last update](https://img.shields.io/badge/updated-2027--01--01-orange)](#-gallery)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [▶ Searchable gallery](https://joguray821.github.io/muse-video-prompts-hub/)
 
@@ -21,15 +21,15 @@
 
 ## ✨ Why this repo
 
-- 🖼️ **Show, don't tell** — entries pair the prompt with its resulting clip cover where available, and always link the original post (2.0 cards link out to X for the clip)
-- 🏷️ **Version-labeled** — **43 × Muse Video 2.0** (author-stated, collected from X after the 2026-12-16 release) and **110 × Muse Video 1 preview era** (Sep–Nov 2026, labeled by post date)
+- 🖼️ **Show, don't tell** — entries pair the prompt with its resulting clip cover where available, and always link the original post
+- 🏷️ **Version-labeled** — **49 × Muse Video 2.0** (see the version notes on each entry) and **110 × Muse Video 1 preview era** (Sep–Nov 2026, labeled by post date)
 - 🌏 **Multilingual** — prompts in Chinese, English, and Japanese, as their authors wrote them
 - 🤖 **Agent-ready** — [`data/prompts.json`](data/prompts.json) + [`AGENTS.md`](AGENTS.md): hand this repo to your agent and ask it to pick and adapt a prompt
-- 🔄 **Updated daily** — new Muse Video 2.0 examples are collected from X every day
+- 🆕 **Six new examples** include [motion transfer](prompts/muse-video-2-showcase/MV2-048.md), [multi-speaker continuity](prompts/muse-video-2-showcase/MV2-046.md) and [ink effects](prompts/muse-video-2-showcase/MV2-044.md). Entries marked “excerpt” contain only part of the author’s instructions.
 
 | | Count | What it is |
 |---|---:|---|
-| 🆕 Muse Video 2.0 | **43** | 4–30s, synced audio, dialogue, editing & reference lock |
+| 🆕 Muse Video 2.0 | **49** | Dialogue, motion transfer, video continuation and image references |
 | 🎞️ Muse Video 1 preview | **110** | The Sep–Nov 2026 wave that defined the prompt styles |
 | 🗂️ Categories | **14** | UGC, vlog, dance, fashion, anime, cinematic, ASMR… |
 
@@ -40,10 +40,16 @@
 
 ## 🖼️ Gallery
 
-### Muse Video 2.0 showcase (43)
+### Muse Video 2.0 showcase (49)
 
 | Example | Author | Version | Length |
 |---|---|---|---|
+| [New Year dance with delayed ear and sleeve motion (excerpt)](prompts/muse-video-2-showcase/MV2-049.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [Clay mannequin to live action in two steps](prompts/muse-video-2-showcase/MV2-048.md) | @reapi_api | Muse Video 2.0 | 8s · 16:9 |
+| [Pink sequin dress in an elevator, four beats](prompts/muse-video-2-showcase/MV2-047.md) | @entyper | Muse Video 2.0 | 8s · 9:16 |
+| [Eight New Year greetings in two takes](prompts/muse-video-2-showcase/MV2-046.md) | @AJCreatesAI | Muse Video 2.0 | 31s · 9:16 |
+| [Winter Ferris wheel in first person (excerpt)](prompts/muse-video-2-showcase/MV2-045.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [Ink brush trails for game combat (style excerpt)](prompts/muse-video-2-showcase/MV2-044.md) | @mikewty | Muse Video 2.0 | 29s · 1:1 |
 | [Bathroom serum UGC testimonial](prompts/muse-video-2-showcase/MV2-001.md) | @arcads_ai | Muse Video 2.0 | 30s · 9:16 |
 | [Morning routine lifestyle vlog](prompts/muse-video-2-showcase/MV2-002.md) | @johnAGI168 | Muse Video 2.0 | 30s · 9:16 |
 | [The Stopped Clock — Hong Kong crime short](prompts/muse-video-2-showcase/MV2-003.md) | @joshesye | Muse Video 2.0 | 30s · 16:9 |
@@ -86,7 +92,7 @@
 | [Orange cat runs for the can — 6s animation from a photo](prompts/muse-video-2-showcase/MV2-040.md) | @xoyif63862452 | Muse Video 2.0 | 6s · 16:9 |
 | [Cherry-blossom path walk — leather jacket, phone-shot realism, 10s vertical](prompts/muse-video-2-showcase/MV2-041.md) | @ke_yi85889 | Muse Video 2.0 | 10s · 9:16 |
 | [Luxury hotel mirror fashion showcase](prompts/muse-video-2-showcase/MV2-042.md) | @SophieNavarrett | Muse Video 2.0 | 15s · 9:16 |
-| [Sleepy late-night voice delivery](prompts/muse-video-2-showcase/MV2-043.md) | @kumo0x | Muse Video 2.0 | — |
+| [Sleepy late-night voice delivery](prompts/muse-video-2-showcase/MV2-043.md) | @kumo0x | Muse Video 2.0 | 10s · 16:9 |
 
 ### Multi-shot beat cut (reference-sheet template) (24)
 

@@ -22,6 +22,7 @@
 ## ✨ 这个仓库有什么
 
 - 🖼️ **直接展示**——每条提示词都链回原帖；点封面播放，缺少直链时打开原帖
+- **按[题材和技法](data/tags.json)筛选**，例如[商业广告＋运镜](https://joguray821.github.io/muse-video-prompts-hub/#tags=ads,camera)、[人物表演＋一镜到底](https://joguray821.github.io/muse-video-prompts-hub/#tags=acting,one-take)。多选时只显示同时包含这些标签的案例。
 - 🏷️ **标注版本**——**90 条 Muse Video 2.0**（版本依据见各条目）+ **110 条 Muse Video 1 预览期**（2026 年 9–11 月，按发帖日期标注）
 - 🌏 **多语言**——中文 / English / 日本語提示词，保留作者原文
 - 🤖 **Agent 可用**——[`data/prompts.json`](data/prompts.json) + [`AGENTS.md`](AGENTS.md)，把仓库给你的 Agent，让它选提示词并改写

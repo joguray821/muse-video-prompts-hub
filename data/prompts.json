@@ -21,7 +21,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"Muse 2 Video just went #1 on five of six video leaderboards\"",
     "title_ja": "バスルームで美容液UGCレビュー",
-    "title_ko": "욕실 세럼 UGC 리뷰"
+    "title_ko": "욕실 세럼 UGC 리뷰",
+    "tags": [
+      "ads",
+      "vlog",
+      "dialogue"
+    ]
   },
   {
     "id": "MV2-002",
@@ -45,7 +50,11 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"MUSE VIDEO 2 / REALISTIC LIFESTYLE VLOG DIRECTOR PROMPT\"",
     "title_ja": "朝のルーティン・ライフスタイルVlog",
-    "title_ko": "아침 루틴 라이프스타일 브이로그"
+    "title_ko": "아침 루틴 라이프스타일 브이로그",
+    "tags": [
+      "vlog",
+      "editing"
+    ]
   },
   {
     "id": "MV2-003",
@@ -69,7 +78,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"Muse Video 2 生成…30秒一镜到底的香港犯罪片\"",
     "title_ja": "止まった時計 ― 香港クライム短編",
-    "title_ko": "멈춘 시계 — 홍콩 범죄 단편"
+    "title_ko": "멈춘 시계 — 홍콩 범죄 단편",
+    "tags": [
+      "story",
+      "camera",
+      "editing"
+    ]
   },
   {
     "id": "MV2-004",
@@ -93,7 +107,11 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"Muse Video 2 ・Muse Image 2 で画像や動画生成に使えます\"",
     "title_ja": "夜市セルフィー散歩（日本語プロンプト）",
-    "title_ko": "야시장 셀피 산책 (일본어 프롬프트)"
+    "title_ko": "야시장 셀피 산책 (일본어 프롬프트)",
+    "tags": [
+      "vlog",
+      "travel"
+    ]
   },
   {
     "id": "MV2-005",
@@ -117,7 +135,13 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"Testing Muse Video 2 again\"",
     "title_ja": "海辺の遊歩道と麦わら帽子（参照画像から）",
-    "title_ko": "해변 산책로와 밀짚모자 (참조 이미지)"
+    "title_ko": "해변 산책로와 밀짚모자 (참조 이미지)",
+    "tags": [
+      "portrait",
+      "camera",
+      "one-take",
+      "reference"
+    ]
   },
   {
     "id": "MV2-006",
@@ -141,7 +165,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"SJinn Muse Video 2 プロンプト公開\" (author notes this prompt partly failed on image references)",
     "title_ja": "エッフェル塔で6人、3ショット（作者申告の失敗例）",
-    "title_ko": "에펠탑에서 6명, 3컷 (작성자가 밝힌 실패 사례)"
+    "title_ko": "에펠탑에서 6명, 3컷 (작성자가 밝힌 실패 사례)",
+    "tags": [
+      "travel",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV2-007",
@@ -165,7 +194,11 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"After making videos back-to-back with Muse Video 2 all day…\" (main video is presented as an unintended output of this prompt)",
     "title_ja": "コーヒー・セルフィーVlog（意図しないリュック出力）",
-    "title_ko": "커피 셀피 브이로그 (의도치 않은 배낭 출력)"
+    "title_ko": "커피 셀피 브이로그 (의도치 않은 배낭 출력)",
+    "tags": [
+      "vlog",
+      "dialogue"
+    ]
   },
   {
     "id": "MV2-008",
@@ -189,7 +222,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"Muse Video 2 is insane at video editing here are the prompts I've used\"",
     "title_ja": "スケートパーク原版＋編集バリエーション3種",
-    "title_ko": "스케이트파크 원본 + 편집 변형 3종"
+    "title_ko": "스케이트파크 원본 + 편집 변형 3종",
+    "tags": [
+      "action",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV2-009",
@@ -213,7 +251,11 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author frames it as 8 separate generations with bridge clips; quoted Dec 17 post names Muse Video 2",
     "title_ja": "微表情：ブリッジクリップ付き8回生成",
-    "title_ko": "미세 표정: 브리지 클립 포함 8회 생성"
+    "title_ko": "미세 표정: 브리지 클립 포함 8회 생성",
+    "tags": [
+      "acting",
+      "editing"
+    ]
   },
   {
     "id": "MV2-010",
@@ -237,7 +279,13 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"使用 Muse Video 2 即可…直接被 muse video 2 解决了\"",
     "title_ja": "カフェ・セルフィーの顔固定テスト",
-    "title_ko": "카페 셀피 얼굴 고정 테스트"
+    "title_ko": "카페 셀피 얼굴 고정 테스트",
+    "tags": [
+      "portrait",
+      "vlog",
+      "one-take",
+      "reference"
+    ]
   },
   {
     "id": "MV2-011",
@@ -261,7 +309,11 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"Muse video 2 确实是一句话直出！！！提示词就下面这句话。\"",
     "title_ja": "NARUTOショーケース、一文プロンプト",
-    "title_ko": "나루토 쇼케이스, 한 문장 프롬프트"
+    "title_ko": "나루토 쇼케이스, 한 문장 프롬프트",
+    "tags": [
+      "action",
+      "animation"
+    ]
   },
   {
     "id": "MV2-012",
@@ -285,7 +337,11 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author did not state version in own text; posted 2026-12-17 after 2.0 release, quoted post names Muse Video 2",
     "title_ja": "進撃の巨人ショーケース、一文プロンプト",
-    "title_ko": "진격의 거인 쇼케이스, 한 문장 프롬프트"
+    "title_ko": "진격의 거인 쇼케이스, 한 문장 프롬프트",
+    "tags": [
+      "action",
+      "animation"
+    ]
   },
   {
     "id": "MV2-013",
@@ -309,7 +365,11 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author did not state version in own text (\"纯 Muse 自己做的\"); posted 2026-12-17, quoted announcement is Muse Video 2",
     "title_ja": "鬼滅の刃ショーケース、一文プロンプト",
-    "title_ko": "귀멸의 칼날 쇼케이스, 한 문장 프롬프트"
+    "title_ko": "귀멸의 칼날 쇼케이스, 한 문장 프롬프트",
+    "tags": [
+      "action",
+      "animation"
+    ]
   },
   {
     "id": "MV2-014",
@@ -333,7 +393,10 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"I tested Muse Video 2 with just one simple prompt.\"",
     "title_ja": "トルコ、1938年11月10日 ― 一行プロンプト",
-    "title_ko": "튀르키예, 1938년 11월 10일 — 한 줄 프롬프트"
+    "title_ko": "튀르키예, 1938년 11월 10일 — 한 줄 프롬프트",
+    "tags": [
+      "period"
+    ]
   },
   {
     "id": "MV2-015",
@@ -357,7 +420,13 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author article: \"Meta Muse Video 2 Prompt Guide for Realism\"",
     "title_ja": "ラグビーインタビュー ― 人違い",
-    "title_ko": "럭비 인터뷰 — 사람 착각"
+    "title_ko": "럭비 인터뷰 — 사람 착각",
+    "tags": [
+      "story",
+      "action",
+      "acting",
+      "dialogue"
+    ]
   },
   {
     "id": "MV2-016",
@@ -381,7 +450,13 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author article: \"Meta Muse Video 2 Prompt Guide for Realism\"",
     "title_ja": "レポーターと鳩",
-    "title_ko": "리포터와 비둘기"
+    "title_ko": "리포터와 비둘기",
+    "tags": [
+      "story",
+      "animals",
+      "acting",
+      "dialogue"
+    ]
   },
   {
     "id": "MV2-017",
@@ -405,7 +480,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author article: \"Meta Muse Video 2 Prompt Guide for Realism\"",
     "title_ja": "屋上ギター ― アテネの家族",
-    "title_ko": "옥상 기타 — 아테네 가족"
+    "title_ko": "옥상 기타 — 아테네 가족",
+    "tags": [
+      "music",
+      "travel",
+      "camera"
+    ]
   },
   {
     "id": "MV2-018",
@@ -429,7 +509,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author article: \"Meta Muse Video 2 Prompt Guide for Realism\"",
     "title_ja": "西部劇 ― 馬の値切り",
-    "title_ko": "서부극 — 말 흥정"
+    "title_ko": "서부극 — 말 흥정",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue"
+    ]
   },
   {
     "id": "MV2-019",
@@ -453,7 +538,13 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author article: \"Meta Muse Video 2 Prompt Guide for Realism\"",
     "title_ja": "ラリー事故の清算",
-    "title_ko": "랠리 사고의 대가"
+    "title_ko": "랠리 사고의 대가",
+    "tags": [
+      "story",
+      "action",
+      "acting",
+      "dialogue"
+    ]
   },
   {
     "id": "MV2-020",
@@ -477,7 +568,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author article: \"Meta Muse Video 2 Prompt Guide for Realism\"",
     "title_ja": "杏の果樹園 ― シチリア",
-    "title_ko": "살구 과수원 — 시칠리아"
+    "title_ko": "살구 과수원 — 시칠리아",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue"
+    ]
   },
   {
     "id": "MV2-021",
@@ -501,7 +597,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author article: \"Meta Muse Video 2 Prompt Guide for Realism\"",
     "title_ja": "偶然のセルフィー ― おばあちゃん",
-    "title_ko": "우연한 셀피 — 할머니"
+    "title_ko": "우연한 셀피 — 할머니",
+    "tags": [
+      "story",
+      "vlog",
+      "acting"
+    ]
   },
   {
     "id": "MV2-022",
@@ -525,7 +626,13 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"Muse Video 2 just came out… we tested it ourselves with a perfume ad\"",
     "title_ja": "THE BLOOM 香水フィルム、5ショット",
-    "title_ko": "THE BLOOM 향수 필름, 5컷"
+    "title_ko": "THE BLOOM 향수 필름, 5컷",
+    "tags": [
+      "ads",
+      "camera",
+      "editing",
+      "sound"
+    ]
   },
   {
     "id": "MV2-023",
@@ -549,7 +656,13 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"Muse Image 2 + Muse Video 2\"",
     "title_ja": "粘土アニメのネズミがチーズを盗む（絵コンテ）",
-    "title_ko": "클레이 애니 쥐들의 치즈 도둑질 (스토리보드)"
+    "title_ko": "클레이 애니 쥐들의 치즈 도둑질 (스토리보드)",
+    "tags": [
+      "story",
+      "animation",
+      "animals",
+      "reference"
+    ]
   },
   {
     "id": "MV2-024",
@@ -573,7 +686,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"Muse video 2在人物一致性的表现也非常突出…同一个人做18套服装切换展示\"",
     "title_ja": "衣装チェンジ18回、ミックスメディア・ファッションリール",
-    "title_ko": "의상 교체 18회, 믹스미디어 패션 릴"
+    "title_ko": "의상 교체 18회, 믹스미디어 패션 릴",
+    "tags": [
+      "portrait",
+      "editing",
+      "transition"
+    ]
   },
   {
     "id": "MV2-025",
@@ -597,7 +715,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"MuseVideo2がGrok疑似R2Vプロンプトそのまま使えるので\"",
     "title_ja": "メイドカフェ・アニメMV（日本語、R2V風）",
-    "title_ko": "메이드 카페 애니 MV (일본어, R2V 스타일)"
+    "title_ko": "메이드 카페 애니 MV (일본어, R2V 스타일)",
+    "tags": [
+      "music",
+      "animation",
+      "reference"
+    ]
   },
   {
     "id": "MV2-026",
@@ -621,7 +744,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author article: \"how to make hyper realistic AI UGC Ads with Muse Video 2\"",
     "title_ja": "ヘアオイルUGC広告、インド版",
-    "title_ko": "헤어오일 UGC 광고, 인도 버전"
+    "title_ko": "헤어오일 UGC 광고, 인도 버전",
+    "tags": [
+      "ads",
+      "vlog",
+      "dialogue"
+    ]
   },
   {
     "id": "MV2-027",
@@ -645,7 +773,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author article: \"how to make hyper realistic AI UGC Ads with Muse Video 2\"",
     "title_ja": "ヘアオイルUGC広告、中国クリエイター版",
-    "title_ko": "헤어오일 UGC 광고, 중국 크리에이터 버전"
+    "title_ko": "헤어오일 UGC 광고, 중국 크리에이터 버전",
+    "tags": [
+      "ads",
+      "vlog",
+      "dialogue"
+    ]
   },
   {
     "id": "MV2-028",
@@ -669,7 +802,10 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author stated: \"I gave Muse Video 2 just one simple prompt.\"",
     "title_ja": "ビットコイン黎明期 ― 一行プロンプト",
-    "title_ko": "비트코인 초기 — 한 줄 프롬프트"
+    "title_ko": "비트코인 초기 — 한 줄 프롬프트",
+    "tags": [
+      "story"
+    ]
   },
   {
     "id": "MV022",
@@ -693,7 +829,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "新しい角度の枕元セルフィー",
-    "title_ko": "새로운 각도의 베개 옆 셀피"
+    "title_ko": "새로운 각도의 베개 옆 셀피",
+    "tags": [
+      "portrait",
+      "vlog",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV001",
@@ -717,7 +859,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "自宅の午後：姿見と黒猫",
-    "title_ko": "집에서의 오후: 전신 거울과 검은 고양이"
+    "title_ko": "집에서의 오후: 전신 거울과 검은 고양이",
+    "tags": [
+      "portrait",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV014",
@@ -741,7 +888,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "高架下：ワンテイクの立ち姿ショーケース",
-    "title_ko": "고가 아래: 원테이크 스탠딩 쇼케이스"
+    "title_ko": "고가 아래: 원테이크 스탠딩 쇼케이스",
+    "tags": [
+      "portrait",
+      "camera",
+      "one-take",
+      "reference"
+    ]
   },
   {
     "id": "MV002",
@@ -765,7 +918,14 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "高架下のゴールデンアワー",
-    "title_ko": "고가 아래 골든아워"
+    "title_ko": "고가 아래 골든아워",
+    "tags": [
+      "portrait",
+      "camera",
+      "one-take",
+      "transition",
+      "reference"
+    ]
   },
   {
     "id": "MV020",
@@ -789,7 +949,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "古い階段と下から見たバルコニー",
-    "title_ko": "오래된 계단과 아래에서 본 발코니"
+    "title_ko": "오래된 계단과 아래에서 본 발코니",
+    "tags": [
+      "portrait",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV028",
@@ -813,7 +978,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "ファッションモデル・シネマティック短編",
-    "title_ko": "패션모델 시네마틱 단편"
+    "title_ko": "패션모델 시네마틱 단편",
+    "tags": [
+      "portrait",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV007",
@@ -837,7 +1007,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "ラグに寝転ぶ床レベル・セルフィー",
-    "title_ko": "러그에 누운 바닥 레벨 셀피"
+    "title_ko": "러그에 누운 바닥 레벨 셀피",
+    "tags": [
+      "portrait",
+      "vlog",
+      "one-take",
+      "reference"
+    ]
   },
   {
     "id": "MV004",
@@ -861,7 +1037,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "高級住宅地の広場",
-    "title_ko": "고급 주택단지 광장"
+    "title_ko": "고급 주택단지 광장",
+    "tags": [
+      "portrait",
+      "one-take",
+      "reference"
+    ]
   },
   {
     "id": "MV023",
@@ -885,7 +1066,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "ブルーアワーのフラッシュ・ポートレート",
-    "title_ko": "블루아워 플래시 인물 사진"
+    "title_ko": "블루아워 플래시 인물 사진",
+    "tags": [
+      "portrait",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV024",
@@ -909,7 +1095,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "夜のバーとカクテル",
-    "title_ko": "밤의 바와 칵테일"
+    "title_ko": "밤의 바와 칵테일",
+    "tags": [
+      "portrait",
+      "camera",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV017",
@@ -933,7 +1125,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "白タイルの廊下、冷たい光",
-    "title_ko": "흰 타일 복도, 차가운 빛"
+    "title_ko": "흰 타일 복도, 차가운 빛",
+    "tags": [
+      "portrait",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV008",
@@ -957,7 +1154,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "午後の木漏れ日の団地小道",
-    "title_ko": "오후 나뭇잎 그림자의 단지 오솔길"
+    "title_ko": "오후 나뭇잎 그림자의 단지 오솔길",
+    "tags": [
+      "portrait",
+      "one-take",
+      "reference"
+    ]
   },
   {
     "id": "MV030",
@@ -981,7 +1183,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "走る電車、4ショット",
-    "title_ko": "달리는 기차, 4컷"
+    "title_ko": "달리는 기차, 4컷",
+    "tags": [
+      "portrait",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV010",
@@ -1005,7 +1212,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "暖炉のある欧風リビング",
-    "title_ko": "벽난로가 있는 유럽풍 거실"
+    "title_ko": "벽난로가 있는 유럽풍 거실",
+    "tags": [
+      "portrait",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV031",
@@ -1029,7 +1241,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "丘の上の木製手すり、晴天の広角",
-    "title_ko": "언덕 위 나무 난간, 맑은 하늘 광각"
+    "title_ko": "언덕 위 나무 난간, 맑은 하늘 광각",
+    "tags": [
+      "portrait",
+      "camera",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV006",
@@ -1053,7 +1271,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "マンションのリビング、ソファの隅B",
-    "title_ko": "아파트 거실, 소파 코너 B"
+    "title_ko": "아파트 거실, 소파 코너 B",
+    "tags": [
+      "portrait",
+      "camera",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV012",
@@ -1077,7 +1301,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "地下鉄の車内",
-    "title_ko": "지하철 객차"
+    "title_ko": "지하철 객차",
+    "tags": [
+      "portrait",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV025",
@@ -1101,7 +1330,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "夕暮れキャンプ場の西部カウガール",
-    "title_ko": "황혼 캠프장의 서부 카우걸"
+    "title_ko": "황혼 캠프장의 서부 카우걸",
+    "tags": [
+      "portrait",
+      "editing",
+      "transition",
+      "reference"
+    ]
   },
   {
     "id": "MV005",
@@ -1125,7 +1360,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "自宅キッチンからリビングへ",
-    "title_ko": "집 주방에서 거실로"
+    "title_ko": "집 주방에서 거실로",
+    "tags": [
+      "vlog",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV003",
@@ -1149,7 +1389,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "マンションのリビング、ソファの隅A",
-    "title_ko": "아파트 거실, 소파 코너 A"
+    "title_ko": "아파트 거실, 소파 코너 A",
+    "tags": [
+      "portrait",
+      "camera",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV018",
@@ -1173,7 +1419,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "冷たい光の地下駐車場",
-    "title_ko": "차가운 빛의 지하 주차장"
+    "title_ko": "차가운 빛의 지하 주차장",
+    "tags": [
+      "portrait",
+      "editing",
+      "transition",
+      "reference"
+    ]
   },
   {
     "id": "MV019",
@@ -1197,7 +1449,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "夜の駐車場とUNO +2カード",
-    "title_ko": "밤 주차장과 UNO +2 카드"
+    "title_ko": "밤 주차장과 UNO +2 카드",
+    "tags": [
+      "portrait",
+      "camera",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV015",
@@ -1221,7 +1479,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "工業ビル、黒ボディスーツ、8ショット",
-    "title_ko": "산업 건물, 검은 바디수트, 8컷"
+    "title_ko": "산업 건물, 검은 바디수트, 8컷",
+    "tags": [
+      "portrait",
+      "editing",
+      "transition",
+      "reference"
+    ]
   },
   {
     "id": "MV029",
@@ -1245,7 +1509,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "全面窓のモダンベッドルーム",
-    "title_ko": "전면 창 모던 침실"
+    "title_ko": "전면 창 모던 침실",
+    "tags": [
+      "portrait",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV070",
@@ -1269,7 +1538,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "ベッドルームのキスショット",
-    "title_ko": "침실 키스 장면"
+    "title_ko": "침실 키스 장면",
+    "tags": [
+      "story",
+      "camera",
+      "acting",
+      "pov"
+    ]
   },
   {
     "id": "MV048",
@@ -1293,7 +1568,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "雪の中の赤いドレス",
-    "title_ko": "눈 속의 빨간 드레스"
+    "title_ko": "눈 속의 빨간 드레스",
+    "tags": [
+      "story",
+      "portrait",
+      "camera",
+      "pov"
+    ]
   },
   {
     "id": "MV055",
@@ -1317,7 +1598,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "ビーチで振り返る",
-    "title_ko": "해변에서 돌아보기"
+    "title_ko": "해변에서 돌아보기",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV053",
@@ -1341,7 +1628,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "蛍",
-    "title_ko": "반딧불이"
+    "title_ko": "반딧불이",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV047",
@@ -1365,7 +1658,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "ドレッサーで髪を梳く",
-    "title_ko": "화장대에서 머리 빗기"
+    "title_ko": "화장대에서 머리 빗기",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV052",
@@ -1389,7 +1688,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "屋上の夕風",
-    "title_ko": "옥상의 저녁 바람"
+    "title_ko": "옥상의 저녁 바람",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV050",
@@ -1413,7 +1718,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "朝のキッチンで渡すトースト",
-    "title_ko": "아침 주방에서 건네는 토스트"
+    "title_ko": "아침 주방에서 건네는 토스트",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV049",
@@ -1437,7 +1748,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "屋上の夕日",
-    "title_ko": "옥상의 노을"
+    "title_ko": "옥상의 노을",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV044",
@@ -1461,7 +1778,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "夜市の灯りとタンフールー",
-    "title_ko": "야시장 불빛과 탕후루"
+    "title_ko": "야시장 불빛과 탕후루",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV058",
@@ -1485,7 +1808,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "簪の花",
-    "title_ko": "비녀 꽃"
+    "title_ko": "비녀 꽃",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV051",
@@ -1509,7 +1838,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "口紅の跡",
-    "title_ko": "립스틱 자국"
+    "title_ko": "립스틱 자국",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV046",
@@ -1533,7 +1868,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "ビーチでびしょ濡れ（第108話）",
-    "title_ko": "해변에서 흠뻑 젖음 (108화)"
+    "title_ko": "해변에서 흠뻑 젖음 (108화)",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV054",
@@ -1557,7 +1898,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "一瞥",
-    "title_ko": "한 번의 눈길"
+    "title_ko": "한 번의 눈길",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV056",
@@ -1581,7 +1928,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "アート・ポートレート",
-    "title_ko": "아트 포트레이트"
+    "title_ko": "아트 포트레이트",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV043",
@@ -1605,7 +1958,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "ダンスからNGへ",
-    "title_ko": "댄스에서 NG로"
+    "title_ko": "댄스에서 NG로",
+    "tags": [
+      "story",
+      "dance",
+      "acting",
+      "pov"
+    ]
   },
   {
     "id": "MV045",
@@ -1629,7 +1988,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "川辺の夕風（第94話）",
-    "title_ko": "강가의 저녁 바람 (94화)"
+    "title_ko": "강가의 저녁 바람 (94화)",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV041",
@@ -1653,7 +2018,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "出かける前に靴のバックルを留める",
-    "title_ko": "나가기 전 신발 버클 채우기"
+    "title_ko": "나가기 전 신발 버클 채우기",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV042",
@@ -1677,7 +2048,14 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "犬に嫉妬",
-    "title_ko": "개에게 질투"
+    "title_ko": "개에게 질투",
+    "tags": [
+      "story",
+      "animals",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV040",
@@ -1701,7 +2079,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "白シャツの朝",
-    "title_ko": "흰 셔츠의 아침"
+    "title_ko": "흰 셔츠의 아침",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV039",
@@ -1725,7 +2109,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "足の上でリビング・ダンス",
-    "title_ko": "발 위에서 거실 댄스"
+    "title_ko": "발 위에서 거실 댄스",
+    "tags": [
+      "story",
+      "dance",
+      "acting",
+      "pov"
+    ]
   },
   {
     "id": "MV057",
@@ -1749,7 +2139,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "結婚初夜",
-    "title_ko": "결혼 첫날밤"
+    "title_ko": "결혼 첫날밤",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV038",
@@ -1773,7 +2169,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "雨の中で傘を分け合う",
-    "title_ko": "비 속에서 우산 나눠 쓰기"
+    "title_ko": "비 속에서 우산 나눠 쓰기",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV033",
@@ -1797,7 +2199,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "深夜リビング：ザリガニの夜",
-    "title_ko": "심야 거실: 가재의 밤"
+    "title_ko": "심야 거실: 가재의 밤",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV032",
@@ -1821,7 +2229,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "ドアで待つ",
-    "title_ko": "문에서 기다리기"
+    "title_ko": "문에서 기다리기",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV034",
@@ -1845,7 +2259,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "夜食後の三本勝負",
-    "title_ko": "야식 후 삼세판"
+    "title_ko": "야식 후 삼세판",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "pov"
+    ]
   },
   {
     "id": "MV093",
@@ -1869,7 +2289,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "わざと下手なセルフィー、逆解析プロンプト",
-    "title_ko": "일부러 못 찍은 셀피, 역설계 프롬프트"
+    "title_ko": "일부러 못 찍은 셀피, 역설계 프롬프트",
+    "tags": [
+      "portrait",
+      "vlog"
+    ]
   },
   {
     "id": "MV075",
@@ -1893,7 +2317,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "万能スマホ・セルフィー・テンプレート",
-    "title_ko": "만능 폰 셀피 템플릿"
+    "title_ko": "만능 폰 셀피 템플릿",
+    "tags": [
+      "portrait",
+      "vlog"
+    ]
   },
   {
     "id": "MV081",
@@ -1917,7 +2345,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "ピンクの寝室でおしゃべり",
-    "title_ko": "핑크 침실에서 수다"
+    "title_ko": "핑크 침실에서 수다",
+    "tags": [
+      "vlog",
+      "acting",
+      "dialogue"
+    ]
   },
   {
     "id": "MV083",
@@ -1941,7 +2374,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "日本人少女のフロントカメラ・セルフィー",
-    "title_ko": "일본 소녀 전면 카메라 셀피"
+    "title_ko": "일본 소녀 전면 카메라 셀피",
+    "tags": [
+      "portrait",
+      "vlog"
+    ]
   },
   {
     "id": "MV086",
@@ -1965,7 +2402,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "画像から動画：振り向いて微笑む",
-    "title_ko": "이미지에서 영상으로: 돌아보며 미소"
+    "title_ko": "이미지에서 영상으로: 돌아보며 미소",
+    "tags": [
+      "portrait",
+      "acting",
+      "reference"
+    ]
   },
   {
     "id": "MV091",
@@ -1989,7 +2431,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "ベーカリー外のアイスコーヒー、いたずらなウィンク",
-    "title_ko": "베이커리 밖 아이스커피, 장난스러운 윙크"
+    "title_ko": "베이커리 밖 아이스커피, 장난스러운 윙크",
+    "tags": [
+      "portrait",
+      "acting",
+      "reference"
+    ]
   },
   {
     "id": "MV101",
@@ -2013,7 +2460,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "参照を真似たシフォン漢服ダンス",
-    "title_ko": "참조를 따라 한 시폰 한푸 댄스"
+    "title_ko": "참조를 따라 한 시폰 한푸 댄스",
+    "tags": [
+      "dance",
+      "period",
+      "reference"
+    ]
   },
   {
     "id": "MV103",
@@ -2037,7 +2489,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "ウォークインクローゼットで腰振りダンス",
-    "title_ko": "드레스룸에서 골반 댄스"
+    "title_ko": "드레스룸에서 골반 댄스",
+    "tags": [
+      "dance",
+      "editing"
+    ]
   },
   {
     "id": "MV100",
@@ -2061,7 +2517,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "コーラルオレンジ・モデル、スタジオダンス",
-    "title_ko": "코랄 오렌지 모델, 스튜디오 댄스"
+    "title_ko": "코랄 오렌지 모델, 스튜디오 댄스",
+    "tags": [
+      "portrait",
+      "dance",
+      "camera",
+      "one-take"
+    ]
   },
   {
     "id": "MV099",
@@ -2085,7 +2547,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "白壁の前でビートカット手ダンス",
-    "title_ko": "흰 벽 앞 비트컷 손 댄스"
+    "title_ko": "흰 벽 앞 비트컷 손 댄스",
+    "tags": [
+      "dance",
+      "editing"
+    ]
   },
   {
     "id": "MV115",
@@ -2109,7 +2575,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "コーラルオレンジ・モデル、スタジオポートレート",
-    "title_ko": "코랄 오렌지 모델, 스튜디오 인물"
+    "title_ko": "코랄 오렌지 모델, 스튜디오 인물",
+    "tags": [
+      "portrait",
+      "camera",
+      "one-take",
+      "reference"
+    ]
   },
   {
     "id": "MV113",
@@ -2133,7 +2605,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "モーターショーのファッション・ポートレート",
-    "title_ko": "모터쇼 패션 인물"
+    "title_ko": "모터쇼 패션 인물",
+    "tags": [
+      "portrait",
+      "camera"
+    ]
   },
   {
     "id": "MV124",
@@ -2157,7 +2633,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "夜の街ポートレート、近距離キャンディッド",
-    "title_ko": "밤거리 인물, 근거리 캔디드"
+    "title_ko": "밤거리 인물, 근거리 캔디드",
+    "tags": [
+      "portrait",
+      "camera"
+    ]
   },
   {
     "id": "MV123",
@@ -2181,7 +2661,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "夜の街で手ジェスチャー・ポートレート",
-    "title_ko": "밤거리 손 제스처 인물"
+    "title_ko": "밤거리 손 제스처 인물",
+    "tags": [
+      "portrait",
+      "acting",
+      "one-take"
+    ]
   },
   {
     "id": "MV146",
@@ -2205,7 +2690,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "清明上河図を43秒でアニメ化",
-    "title_ko": "청명상하도를 43초 애니메이션으로"
+    "title_ko": "청명상하도를 43초 애니메이션으로",
+    "tags": [
+      "period",
+      "animation",
+      "camera",
+      "editing"
+    ]
   },
   {
     "id": "MV149",
@@ -2229,7 +2720,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "北宋・汴梁の夜市、POV",
-    "title_ko": "북송 변경의 야시장, POV"
+    "title_ko": "북송 변경의 야시장, POV",
+    "tags": [
+      "period",
+      "travel",
+      "pov"
+    ]
   },
   {
     "id": "MV141",
@@ -2253,7 +2749,14 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "時代劇ロマンス：ブランコ（第3話）",
-    "title_ko": "사극 로맨스: 그네 (3화)"
+    "title_ko": "사극 로맨스: 그네 (3화)",
+    "tags": [
+      "story",
+      "period",
+      "acting",
+      "dialogue",
+      "reference"
+    ]
   },
   {
     "id": "MV142",
@@ -2277,7 +2780,14 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "時代劇ロマンス：嫉妬（第4話）",
-    "title_ko": "사극 로맨스: 질투 (4화)"
+    "title_ko": "사극 로맨스: 질투 (4화)",
+    "tags": [
+      "story",
+      "period",
+      "acting",
+      "dialogue",
+      "reference"
+    ]
   },
   {
     "id": "MV144",
@@ -2301,7 +2811,14 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "時代劇ロマンス：盗みキス（第6話）",
-    "title_ko": "사극 로맨스: 몰래 키스 (6화)"
+    "title_ko": "사극 로맨스: 몰래 키스 (6화)",
+    "tags": [
+      "story",
+      "period",
+      "acting",
+      "dialogue",
+      "reference"
+    ]
   },
   {
     "id": "MV143",
@@ -2325,7 +2842,14 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "時代劇ロマンス：採寸（第5話）",
-    "title_ko": "사극 로맨스: 치수 재기 (5화)"
+    "title_ko": "사극 로맨스: 치수 재기 (5화)",
+    "tags": [
+      "story",
+      "period",
+      "acting",
+      "dialogue",
+      "reference"
+    ]
   },
   {
     "id": "MV140",
@@ -2349,7 +2873,14 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "時代劇ロマンス：夏夜の提灯の下",
-    "title_ko": "사극 로맨스: 여름밤 등불 아래"
+    "title_ko": "사극 로맨스: 여름밤 등불 아래",
+    "tags": [
+      "story",
+      "period",
+      "acting",
+      "dialogue",
+      "reference"
+    ]
   },
   {
     "id": "MV130",
@@ -2373,7 +2904,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "竹林テラスで白衣の剣舞",
-    "title_ko": "대나무 숲 테라스에서 백의 검무"
+    "title_ko": "대나무 숲 테라스에서 백의 검무",
+    "tags": [
+      "dance",
+      "action",
+      "period",
+      "camera"
+    ]
   },
   {
     "id": "MV132",
@@ -2397,7 +2934,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "将進酒：唐の宴を45秒で",
-    "title_ko": "장진주: 당나라 연회를 45초로"
+    "title_ko": "장진주: 당나라 연회를 45초로",
+    "tags": [
+      "period",
+      "camera",
+      "editing"
+    ]
   },
   {
     "id": "MV145",
@@ -2421,7 +2963,14 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "時代劇ロマンス：水袖（第7話）",
-    "title_ko": "사극 로맨스: 수소매 (7화)"
+    "title_ko": "사극 로맨스: 수소매 (7화)",
+    "tags": [
+      "story",
+      "dance",
+      "period",
+      "acting",
+      "dialogue"
+    ]
   },
   {
     "id": "MV138",
@@ -2445,7 +2994,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "二人の女剣士：元宵節",
-    "title_ko": "두 여검사: 원소절"
+    "title_ko": "두 여검사: 원소절",
+    "tags": [
+      "period",
+      "fantasy",
+      "camera",
+      "one-take"
+    ]
   },
   {
     "id": "MV135",
@@ -2469,7 +3024,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "二人の女剣士：黄金の雲海",
-    "title_ko": "두 여검사: 황금 운해"
+    "title_ko": "두 여검사: 황금 운해",
+    "tags": [
+      "period",
+      "fantasy",
+      "camera",
+      "one-take"
+    ]
   },
   {
     "id": "MV139",
@@ -2493,7 +3054,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "二人の女剣士：月明かりの金木犀林",
-    "title_ko": "두 여검사: 달빛 아래 목서 숲"
+    "title_ko": "두 여검사: 달빛 아래 목서 숲",
+    "tags": [
+      "period",
+      "fantasy",
+      "camera",
+      "one-take"
+    ]
   },
   {
     "id": "MV134",
@@ -2517,7 +3084,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "二人の女剣士：崖と軒",
-    "title_ko": "두 여검사: 절벽과 처마"
+    "title_ko": "두 여검사: 절벽과 처마",
+    "tags": [
+      "period",
+      "fantasy",
+      "camera",
+      "one-take"
+    ]
   },
   {
     "id": "MV131",
@@ -2541,7 +3114,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "咸陽の東楼、水墨詩5部作",
-    "title_ko": "함양 동루, 수묵시 5부작"
+    "title_ko": "함양 동루, 수묵시 5부작",
+    "tags": [
+      "period",
+      "camera",
+      "editing"
+    ]
   },
   {
     "id": "MV205",
@@ -2565,7 +3143,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "竹海を駆ける二人の女剣士",
-    "title_ko": "죽해를 달리는 두 여검사"
+    "title_ko": "죽해를 달리는 두 여검사",
+    "tags": [
+      "period",
+      "fantasy",
+      "camera",
+      "one-take"
+    ]
   },
   {
     "id": "MV159",
@@ -2589,7 +3173,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "ちび三姉妹のおはよう",
-    "title_ko": "치비 세 자매의 아침 인사"
+    "title_ko": "치비 세 자매의 아침 인사",
+    "tags": [
+      "animation",
+      "acting",
+      "dialogue"
+    ]
   },
   {
     "id": "MV157",
@@ -2613,7 +3202,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "エメラルド洞窟の光る錦鯉の泉",
-    "title_ko": "에메랄드 동굴의 빛나는 비단잉어 샘"
+    "title_ko": "에메랄드 동굴의 빛나는 비단잉어 샘",
+    "tags": [
+      "fantasy",
+      "camera",
+      "one-take"
+    ]
   },
   {
     "id": "MV154",
@@ -2637,7 +3231,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "雲上の目隠し白衣の仙人",
-    "title_ko": "구름 위 눈가리개 백의 신선"
+    "title_ko": "구름 위 눈가리개 백의 신선",
+    "tags": [
+      "period",
+      "fantasy",
+      "camera"
+    ]
   },
   {
     "id": "MV152",
@@ -2661,7 +3260,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "ゴッホ『星月夜』アニメ化",
-    "title_ko": "고흐 '별이 빛나는 밤' 애니메이션"
+    "title_ko": "고흐 '별이 빛나는 밤' 애니메이션",
+    "tags": [
+      "animation",
+      "vfx"
+    ]
   },
   {
     "id": "MV173",
@@ -2685,7 +3288,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "エチオピアの長老、ドキュメンタリー・クローズアップ",
-    "title_ko": "에티오피아 노인, 다큐멘터리 클로즈업"
+    "title_ko": "에티오피아 노인, 다큐멘터리 클로즈업",
+    "tags": [
+      "portrait",
+      "travel",
+      "one-take"
+    ]
   },
   {
     "id": "MV170",
@@ -2709,7 +3317,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "北西高原で羊を追う牧民",
-    "title_ko": "북서 고원에서 양을 모는 목동"
+    "title_ko": "북서 고원에서 양을 모는 목동",
+    "tags": [
+      "travel",
+      "animals",
+      "camera",
+      "one-take"
+    ]
   },
   {
     "id": "MV169",
@@ -2733,7 +3347,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "古いチベットの町と黒ヤク",
-    "title_ko": "오래된 티베트 마을과 검은 야크"
+    "title_ko": "오래된 티베트 마을과 검은 야크",
+    "tags": [
+      "travel",
+      "animals",
+      "camera",
+      "one-take"
+    ]
   },
   {
     "id": "MV166",
@@ -2757,7 +3377,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "小雨の田畑、南方の田舎",
-    "title_ko": "이슬비 내리는 들판, 남방 시골"
+    "title_ko": "이슬비 내리는 들판, 남방 시골",
+    "tags": [
+      "travel",
+      "camera",
+      "one-take"
+    ]
   },
   {
     "id": "MV167",
@@ -2781,7 +3406,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "荒野建築テンプレート",
-    "title_ko": "황야 건축 템플릿"
+    "title_ko": "황야 건축 템플릿",
+    "tags": [
+      "travel",
+      "editing"
+    ]
   },
   {
     "id": "MV172",
@@ -2805,7 +3434,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "サヘルの夜明け：牧民",
-    "title_ko": "사헬의 새벽: 목동"
+    "title_ko": "사헬의 새벽: 목동",
+    "tags": [
+      "travel",
+      "animals",
+      "camera",
+      "one-take"
+    ]
   },
   {
     "id": "MV129",
@@ -2829,7 +3464,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "商店街で衣装チェンジ",
-    "title_ko": "상점가에서 의상 교체"
+    "title_ko": "상점가에서 의상 교체",
+    "tags": [
+      "portrait",
+      "editing",
+      "transition"
+    ]
   },
   {
     "id": "MV125",
@@ -2853,7 +3493,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "15秒ファッション・ルックブックMV",
-    "title_ko": "15초 패션 룩북 MV"
+    "title_ko": "15초 패션 룩북 MV",
+    "tags": [
+      "portrait",
+      "music",
+      "editing",
+      "transition"
+    ]
   },
   {
     "id": "MV128",
@@ -2877,7 +3523,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "階段、二つのショットとハードカット",
-    "title_ko": "계단, 두 컷과 하드 컷"
+    "title_ko": "계단, 두 컷과 하드 컷",
+    "tags": [
+      "portrait",
+      "editing",
+      "transition"
+    ]
   },
   {
     "id": "MV127",
@@ -2901,7 +3552,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "隠しカットのスマホ変身トランジション",
-    "title_ko": "숨은 컷의 폰 메이크오버 전환"
+    "title_ko": "숨은 컷의 폰 메이크오버 전환",
+    "tags": [
+      "portrait",
+      "editing",
+      "transition"
+    ]
   },
   {
     "id": "MV180",
@@ -2925,7 +3581,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "小さな劇場コンサートの民謡",
-    "title_ko": "작은 극장 콘서트의 민요"
+    "title_ko": "작은 극장 콘서트의 민요",
+    "tags": [
+      "music",
+      "camera",
+      "one-take",
+      "sound"
+    ]
   },
   {
     "id": "MV190",
@@ -2949,7 +3611,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "長いダウンヒル・スケボー、10秒クリップ積み重ね",
-    "title_ko": "긴 다운힐 스케이트보드, 10초 클립 쌓기"
+    "title_ko": "긴 다운힐 스케이트보드, 10초 클립 쌓기",
+    "tags": [
+      "action",
+      "camera",
+      "editing"
+    ]
   },
   {
     "id": "MV188",
@@ -2973,7 +3640,13 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "聊斎短編『画皮』",
-    "title_ko": "요재 단편 '화피'"
+    "title_ko": "요재 단편 '화피'",
+    "tags": [
+      "story",
+      "period",
+      "fantasy",
+      "vfx"
+    ]
   },
   {
     "id": "MV182",
@@ -2997,7 +3670,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "30秒ハロウィン、3クリップ",
-    "title_ko": "30초 할로윈, 3클립"
+    "title_ko": "30초 할로윈, 3클립",
+    "tags": [
+      "story",
+      "fantasy",
+      "editing"
+    ]
   },
   {
     "id": "MV199",
@@ -3021,7 +3699,10 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "投稿の画像を動画に変える",
-    "title_ko": "게시물 이미지를 영상으로 바꾸기"
+    "title_ko": "게시물 이미지를 영상으로 바꾸기",
+    "tags": [
+      "reference"
+    ]
   },
   {
     "id": "MV195",
@@ -3045,7 +3726,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "おとぎの町を自転車で走る少女",
-    "title_ko": "동화 마을을 자전거로 달리는 소녀"
+    "title_ko": "동화 마을을 자전거로 달리는 소녀",
+    "tags": [
+      "action",
+      "fantasy"
+    ]
   },
   {
     "id": "MV202",
@@ -3069,7 +3754,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "抖音クリップ風に動画10本をリメイク",
-    "title_ko": "도우인 클립 스타일로 영상 10개 리메이크"
+    "title_ko": "도우인 클립 스타일로 영상 10개 리메이크",
+    "tags": [
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV193",
@@ -3093,7 +3782,10 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "火星で生き延びる、180秒短編",
-    "title_ko": "화성에서 살아남기, 180초 단편"
+    "title_ko": "화성에서 살아남기, 180초 단편",
+    "tags": [
+      "fantasy"
+    ]
   },
   {
     "id": "MV197",
@@ -3117,7 +3809,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "動画の人物を入れ替える",
-    "title_ko": "영상 속 인물 교체하기"
+    "title_ko": "영상 속 인물 교체하기",
+    "tags": [
+      "vfx",
+      "reference"
+    ]
   },
   {
     "id": "MV198",
@@ -3141,7 +3837,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "レンズに寄る可愛いセルフィー",
-    "title_ko": "렌즈에 바짝 붙은 귀여운 셀피"
+    "title_ko": "렌즈에 바짝 붙은 귀여운 셀피",
+    "tags": [
+      "vlog",
+      "acting",
+      "dialogue"
+    ]
   },
   {
     "id": "MV203",
@@ -3165,7 +3866,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "宋の女性の朝仕事",
-    "title_ko": "송나라 여인의 아침 일과"
+    "title_ko": "송나라 여인의 아침 일과",
+    "tags": [
+      "vlog",
+      "period"
+    ]
   },
   {
     "id": "MV194",
@@ -3189,7 +3894,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "アーユボーワンと言うスリランカの人",
-    "title_ko": "아유보완이라 말하는 스리랑카 사람"
+    "title_ko": "아유보완이라 말하는 스리랑카 사람",
+    "tags": [
+      "acting",
+      "dialogue"
+    ]
   },
   {
     "id": "MV204",
@@ -3213,7 +3922,10 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "前代未聞のバイク",
-    "title_ko": "전례 없는 오토바이"
+    "title_ko": "전례 없는 오토바이",
+    "tags": [
+      "action"
+    ]
   },
   {
     "id": "MV200",
@@ -3237,7 +3949,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "宋詩シリーズ、60秒",
-    "title_ko": "송시 시리즈, 60초"
+    "title_ko": "송시 시리즈, 60초",
+    "tags": [
+      "period",
+      "camera"
+    ]
   },
   {
     "id": "MV201",
@@ -3261,7 +3977,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "参照画像1枚から3分ティーザー",
-    "title_ko": "참조 이미지 1장으로 3분 티저"
+    "title_ko": "참조 이미지 1장으로 3분 티저",
+    "tags": [
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV175",
@@ -3285,7 +4005,11 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "川辺ピクニックマットの小石、ASMR",
-    "title_ko": "강가 피크닉 매트의 조약돌, ASMR"
+    "title_ko": "강가 피크닉 매트의 조약돌, ASMR",
+    "tags": [
+      "vlog",
+      "sound"
+    ]
   },
   {
     "id": "MV176",
@@ -3309,7 +4033,12 @@
     "model_version": "Muse Video 1 (preview era)",
     "version_basis": "post date before 2026-12-16 (2.0 release)",
     "title_ja": "清の宮殿・蓮池の夜雨、ASMR",
-    "title_ko": "청나라 궁전 연못의 밤비, ASMR"
+    "title_ko": "청나라 궁전 연못의 밤비, ASMR",
+    "tags": [
+      "period",
+      "animals",
+      "sound"
+    ]
   },
   {
     "id": "MV2-029",
@@ -3333,7 +4062,11 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "Author's reply states: \"Video prompt to try with Muse Video 2.0\" (prompt in reply https://x.com/jerrod_lew/status/2134615000417206754, video in parent post).",
     "title_ja": "ボンダイビーチのクリスマス大雪——通行人のスマホ撮影風",
-    "title_ko": "본다이 비치 크리스마스 폭설 — 행인 휴대폰 촬영 느낌"
+    "title_ko": "본다이 비치 크리스마스 폭설 — 행인 휴대폰 촬영 느낌",
+    "tags": [
+      "travel",
+      "vfx"
+    ]
   },
   {
     "id": "MV2-030",
@@ -3357,7 +4090,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "Collected from X Muse Video 2.0 prompt posts after the 2026-12-16 release; full prompt posted by the author in her reply https://x.com/liukx348306/status/2134853186175565838.",
     "title_ja": "夜のアパート自撮り——静かなエモい雰囲気、縦型ワンテイク",
-    "title_ko": "밤 아파트 셀피 — 조용한 이모 감성, 세로 원테이크"
+    "title_ko": "밤 아파트 셀피 — 조용한 이모 감성, 세로 원테이크",
+    "tags": [
+      "vlog",
+      "acting",
+      "one-take"
+    ]
   },
   {
     "id": "MV2-031",
@@ -3381,7 +4119,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "Author states: \"Seedance 2.6 vs Muse Video 2. Same prompt, first take each.\"",
     "title_ja": "8秒の感情演技テスト——涙をこらえて、笑う",
-    "title_ko": "8초 감정 연기 테스트 — 눈물을 참다 웃기"
+    "title_ko": "8초 감정 연기 테스트 — 눈물을 참다 웃기",
+    "tags": [
+      "story",
+      "acting",
+      "sound"
+    ]
   },
   {
     "id": "MV2-032",
@@ -3405,7 +4148,11 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "Author states only one sentence was used: \"没有复杂的提示词，只需一句话就行 我只说了一句：复刻这个视频，外星人重新换个样式\" (needs a source video as reference).",
     "title_ja": "一文で動画を複製——エイリアンのスタイル変更",
-    "title_ko": "한 줄로 영상 복제 — 외계인 스타일 변경"
+    "title_ko": "한 줄로 영상 복제 — 외계인 스타일 변경",
+    "tags": [
+      "fantasy",
+      "reference"
+    ]
   },
   {
     "id": "MV2-033",
@@ -3429,7 +4176,10 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "Collected from X Muse Video 2.0 prompt posts after the 2026-12-16 release (posted 2026-12-19).",
     "title_ja": "キューブ積みロジックパズル——7手の順序移動、ワンショット",
-    "title_ko": "큐브 쌓기 로직 퍼즐 — 7단계 순서 이동, 원테이크"
+    "title_ko": "큐브 쌓기 로직 퍼즐 — 7단계 순서 이동, 원테이크",
+    "tags": [
+      "one-take"
+    ]
   },
   {
     "id": "MV2-034",
@@ -3453,7 +4203,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "Author states: Muse Video 2.0",
     "title_ja": "炭酸ドリンクのマクロCM：飲める雪、28秒縦型",
-    "title_ko": "스파클링 음료 매크로 광고: 마시는 눈, 28초 세로"
+    "title_ko": "스파클링 음료 매크로 광고: 마시는 눈, 28초 세로",
+    "tags": [
+      "ads",
+      "dialogue",
+      "sound"
+    ]
   },
   {
     "id": "MV2-035",
@@ -3477,7 +4232,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "Author states: Muse Video 2.0",
     "title_ja": "雪の屋上ランナー：スポーツウェアCM、30秒縦型",
-    "title_ko": "눈 덮인 옥상 러너: 스포츠웨어 광고, 30초 세로"
+    "title_ko": "눈 덮인 옥상 러너: 스포츠웨어 광고, 30초 세로",
+    "tags": [
+      "ads",
+      "action",
+      "camera"
+    ]
   },
   {
     "id": "MV2-036",
@@ -3501,7 +4261,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "Author states: Model: Muse Video 2.0 via Higgsfield (9:16, 10s, 720p, 10 credits)",
     "title_ja": "日本語セリフ口パクテスト：完全一致指定、10秒縦型",
-    "title_ko": "일본어 대사 립싱크 테스트: 정확한 대사 고정, 10초 세로"
+    "title_ko": "일본어 대사 립싱크 테스트: 정확한 대사 고정, 10초 세로",
+    "tags": [
+      "acting",
+      "dialogue",
+      "reference"
+    ]
   },
   {
     "id": "MV2-037",
@@ -3525,7 +4290,11 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "Author states: Muse Video 2.0",
     "title_ja": "香水瓶の破砕と金の雫：ラグジュアリーCM、30秒縦型",
-    "title_ko": "향수병 파열과 황금 방울: 럭셔리 광고, 30초 세로"
+    "title_ko": "향수병 파열과 황금 방울: 럭셔리 광고, 30초 세로",
+    "tags": [
+      "ads",
+      "vfx"
+    ]
   },
   {
     "id": "MV2-038",
@@ -3549,7 +4318,13 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "Author states: Muse Video 2",
     "title_ja": "日の出の浜辺ワンテイク：中国語セリフ、30秒横型",
-    "title_ko": "일출 해변 원테이크: 중국어 대사, 30초 가로"
+    "title_ko": "일출 해변 원테이크: 중국어 대사, 30초 가로",
+    "tags": [
+      "camera",
+      "acting",
+      "dialogue",
+      "one-take"
+    ]
   },
   {
     "id": "MV2-039",
@@ -3573,7 +4348,13 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "Author states: Muse 30s直出; post date on/after 2026-12-16 (2.0 release)",
     "title_ja": "雪泊江南：水郷の雪夜ストーリーボード、30秒横型",
-    "title_ko": "설박강남: 수향 설야 스토리보드, 30초 가로"
+    "title_ko": "설박강남: 수향 설야 스토리보드, 30초 가로",
+    "tags": [
+      "period",
+      "travel",
+      "camera",
+      "editing"
+    ]
   },
   {
     "id": "MV2-040",
@@ -3597,7 +4378,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "Author states: Meta 的 Muse 免费额度; post date on/after 2026-12-16 (2.0 release)",
     "title_ja": "缶に向かって走る茶トラ猫：写真から6秒アニメ",
-    "title_ko": "캔을 향해 달리는 치즈냥: 사진으로 6초 애니메이션"
+    "title_ko": "캔을 향해 달리는 치즈냥: 사진으로 6초 애니메이션",
+    "tags": [
+      "animation",
+      "animals",
+      "reference"
+    ]
   },
   {
     "id": "MV2-041",
@@ -3621,7 +4407,10 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "post date on/after 2026-12-16 (2.0 release)",
     "title_ja": "桜並木の散歩：レザージャケット、スマホ撮影の質感、10秒縦型",
-    "title_ko": "벚꽃길 산책: 가죽 재킷, 폰 촬영 질감, 10초 세로"
+    "title_ko": "벚꽃길 산책: 가죽 재킷, 폰 촬영 질감, 10초 세로",
+    "tags": [
+      "portrait"
+    ]
   },
   {
     "id": "MV2-042",
@@ -3645,7 +4434,11 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author states Muse Video 2.0",
     "title_ja": "ラグジュアリーホテルの鏡前ファッション",
-    "title_ko": "럭셔리 호텔 거울 패션 쇼케이스"
+    "title_ko": "럭셔리 호텔 거울 패션 쇼케이스",
+    "tags": [
+      "portrait",
+      "reference"
+    ]
   },
   {
     "id": "MV2-043",
@@ -3669,7 +4462,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author states Muse Video 2.0",
     "title_ja": "深夜の眠そうな声の演技",
-    "title_ko": "늦은 밤 졸린 목소리 연기"
+    "title_ko": "늦은 밤 졸린 목소리 연기",
+    "tags": [
+      "acting",
+      "dialogue",
+      "sound"
+    ]
   },
   {
     "id": "MV2-044",
@@ -3693,7 +4491,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author states Muse Video 2",
     "title_ja": "ゲームの攻撃に墨の軌跡を加える（抜粋）",
-    "title_ko": "게임 전투의 먹물 궤적 효과 (발췌)"
+    "title_ko": "게임 전투의 먹물 궤적 효과 (발췌)",
+    "tags": [
+      "action",
+      "animation",
+      "vfx"
+    ]
   },
   {
     "id": "MV2-045",
@@ -3717,7 +4520,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author states Muse Video 2（Power）",
     "title_ja": "一人称で冬の観覧車へ（抜粋）",
-    "title_ko": "겨울 관람차 1인칭 애니메이션 (발췌)"
+    "title_ko": "겨울 관람차 1인칭 애니메이션 (발췌)",
+    "tags": [
+      "music",
+      "animation",
+      "pov"
+    ]
   },
   {
     "id": "MV2-046",
@@ -3741,7 +4549,13 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author states #MuseVideo2",
     "title_ja": "8人の新年の挨拶を2テイクでつなぐ",
-    "title_ko": "여덟 명의 새해 인사와 두 장면 이어 찍기"
+    "title_ko": "여덟 명의 새해 인사와 두 장면 이어 찍기",
+    "tags": [
+      "story",
+      "dialogue",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV2-047",
@@ -3765,7 +4579,11 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author states Muse Video 2",
     "title_ja": "ピンクのドレスでエレベーターを降りる",
-    "title_ko": "분홍색 드레스를 입고 엘리베이터에서 내리기"
+    "title_ko": "분홍색 드레스를 입고 엘리베이터에서 내리기",
+    "tags": [
+      "portrait",
+      "acting"
+    ]
   },
   {
     "id": "MV2-048",
@@ -3789,7 +4607,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author states Muse Video 2.0",
     "title_ja": "クレイ人形の動きを実写に移す2ステップ",
-    "title_ko": "클레이 마네킹 동작을 실사로 옮기는 두 단계"
+    "title_ko": "클레이 마네킹 동작을 실사로 옮기는 두 단계",
+    "tags": [
+      "animation",
+      "vfx",
+      "reference"
+    ]
   },
   {
     "id": "MV2-049",
@@ -3813,7 +4636,12 @@
     "model_version": "Muse Video 2.0",
     "version_basis": "author states Muse Video 2（Power）",
     "title_ja": "未年の初踊り、耳と袖の時間差（抜粋）",
-    "title_ko": "새해 춤의 귀와 소매 움직임 시차 (발췌)"
+    "title_ko": "새해 춤의 귀와 소매 움직임 시차 (발췌)",
+    "tags": [
+      "dance",
+      "period",
+      "animation"
+    ]
   },
   {
     "id": "MV2-050",
@@ -3837,7 +4665,11 @@
     "aspect": "16:9",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse 2.0"
+    "version_basis": "author states Muse 2.0",
+    "tags": [
+      "travel",
+      "editing"
+    ]
   },
   {
     "id": "MV2-051",
@@ -3861,7 +4693,12 @@
     "aspect": "9:16",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states muse video 2"
+    "version_basis": "author states muse video 2",
+    "tags": [
+      "portrait",
+      "vlog",
+      "camera"
+    ]
   },
   {
     "id": "MV2-052",
@@ -3885,7 +4722,14 @@
     "aspect": "9:16",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse video 2"
+    "version_basis": "author states Muse video 2",
+    "tags": [
+      "portrait",
+      "vlog",
+      "camera",
+      "one-take",
+      "sound"
+    ]
   },
   {
     "id": "MV2-053",
@@ -3909,7 +4753,12 @@
     "aspect": "9:16",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "action",
+      "camera",
+      "pov"
+    ]
   },
   {
     "id": "MV2-054",
@@ -3933,7 +4782,13 @@
     "aspect": "16:9",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "dance",
+      "action",
+      "camera",
+      "editing"
+    ]
   },
   {
     "id": "MV2-055",
@@ -3957,7 +4812,11 @@
     "aspect": "16:9",
     "needs_reference": false,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "action",
+      "animals"
+    ]
   },
   {
     "id": "MV2-056",
@@ -3981,7 +4840,13 @@
     "aspect": "9:16",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "ads",
+      "story",
+      "dialogue",
+      "editing"
+    ]
   },
   {
     "id": "MV2-057",
@@ -4005,7 +4870,14 @@
     "aspect": "16:9",
     "needs_reference": false,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "action",
+      "animals",
+      "camera",
+      "one-take",
+      "sound"
+    ]
   },
   {
     "id": "MV2-058",
@@ -4029,7 +4901,13 @@
     "aspect": "7:3",
     "needs_reference": null,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "portrait",
+      "camera",
+      "acting",
+      "one-take"
+    ]
   },
   {
     "id": "MV2-059",
@@ -4053,7 +4931,13 @@
     "aspect": "9:16",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue",
+      "reference"
+    ]
   },
   {
     "id": "MV2-060",
@@ -4077,7 +4961,14 @@
     "aspect": "8:9",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "story",
+      "fantasy",
+      "acting",
+      "dialogue",
+      "one-take"
+    ]
   },
   {
     "id": "MV2-061",
@@ -4101,7 +4992,13 @@
     "aspect": "8:9",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "story",
+      "camera",
+      "acting",
+      "one-take"
+    ]
   },
   {
     "id": "MV2-062",
@@ -4125,7 +5022,14 @@
     "aspect": "9:16",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "portrait",
+      "period",
+      "camera",
+      "acting",
+      "one-take"
+    ]
   },
   {
     "id": "MV2-063",
@@ -4149,7 +5053,13 @@
     "aspect": "9:16",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "portrait",
+      "music",
+      "camera",
+      "editing"
+    ]
   },
   {
     "id": "MV2-064",
@@ -4173,7 +5083,13 @@
     "aspect": "9:16",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "portrait",
+      "camera",
+      "transition",
+      "vfx"
+    ]
   },
   {
     "id": "MV2-065",
@@ -4197,7 +5113,12 @@
     "aspect": "16:9",
     "needs_reference": false,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states muse video 2"
+    "version_basis": "author states muse video 2",
+    "tags": [
+      "story",
+      "acting",
+      "dialogue"
+    ]
   },
   {
     "id": "MV2-066",
@@ -4221,7 +5142,13 @@
     "aspect": "16:9",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "story",
+      "action",
+      "camera",
+      "editing"
+    ]
   },
   {
     "id": "MV2-067",
@@ -4245,7 +5172,12 @@
     "aspect": "4:5",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "fantasy",
+      "animation",
+      "editing"
+    ]
   },
   {
     "id": "MV2-068",
@@ -4269,7 +5201,11 @@
     "aspect": "3:4",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "music",
+      "camera"
+    ]
   },
   {
     "id": "MV2-069",
@@ -4293,7 +5229,13 @@
     "aspect": "3:4",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states muse video 2"
+    "version_basis": "author states muse video 2",
+    "tags": [
+      "ads",
+      "camera",
+      "editing",
+      "reference"
+    ]
   },
   {
     "id": "MV2-070",
@@ -4317,7 +5259,11 @@
     "aspect": "9:16",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "ads",
+      "dialogue"
+    ]
   },
   {
     "id": "MV2-071",
@@ -4341,7 +5287,13 @@
     "aspect": "3:4",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "fantasy",
+      "animals",
+      "camera",
+      "editing"
+    ]
   },
   {
     "id": "MV2-072",
@@ -4365,7 +5317,12 @@
     "aspect": "16:9",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "ads",
+      "camera",
+      "transition"
+    ]
   },
   {
     "id": "MV2-073",
@@ -4389,7 +5346,13 @@
     "aspect": "3:4",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "animation",
+      "animals",
+      "camera",
+      "editing"
+    ]
   },
   {
     "id": "MV2-074",
@@ -4413,7 +5376,10 @@
     "aspect": "9:16",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "action"
+    ]
   },
   {
     "id": "MV2-075",
@@ -4437,7 +5403,12 @@
     "aspect": "25:22",
     "needs_reference": null,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "ads",
+      "acting",
+      "dialogue"
+    ]
   },
   {
     "id": "MV2-076",
@@ -4461,7 +5432,13 @@
     "aspect": "9:16",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse video 2"
+    "version_basis": "author states Muse video 2",
+    "tags": [
+      "dance",
+      "period",
+      "camera",
+      "one-take"
+    ]
   },
   {
     "id": "MV2-077",
@@ -4485,7 +5462,12 @@
     "aspect": "3:4",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "action",
+      "camera",
+      "editing"
+    ]
   },
   {
     "id": "MV2-078",
@@ -4509,7 +5491,12 @@
     "aspect": "9:16",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "animation",
+      "editing",
+      "transition"
+    ]
   },
   {
     "id": "MV2-079",
@@ -4533,7 +5520,13 @@
     "aspect": "3:4",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "animation",
+      "camera",
+      "acting",
+      "sound"
+    ]
   },
   {
     "id": "MV2-080",
@@ -4557,7 +5550,11 @@
     "aspect": "144:245",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states muse video 2"
+    "version_basis": "author states muse video 2",
+    "tags": [
+      "dance",
+      "music"
+    ]
   },
   {
     "id": "MV2-081",
@@ -4581,7 +5578,13 @@
     "aspect": "16:9",
     "needs_reference": null,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states muse video 2"
+    "version_basis": "author states muse video 2",
+    "tags": [
+      "ads",
+      "vlog",
+      "dialogue",
+      "sound"
+    ]
   },
   {
     "id": "MV2-082",
@@ -4605,7 +5608,10 @@
     "aspect": "4:7",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states muse video 2"
+    "version_basis": "author states muse video 2",
+    "tags": [
+      "dance"
+    ]
   },
   {
     "id": "MV2-083",
@@ -4629,7 +5635,14 @@
     "aspect": "8:9",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "story",
+      "fantasy",
+      "acting",
+      "dialogue",
+      "one-take"
+    ]
   },
   {
     "id": "MV2-084",
@@ -4653,7 +5666,11 @@
     "aspect": "16:9",
     "needs_reference": false,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "action",
+      "camera"
+    ]
   },
   {
     "id": "MV2-085",
@@ -4677,7 +5694,11 @@
     "aspect": "3:4",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "dance",
+      "camera"
+    ]
   },
   {
     "id": "MV2-086",
@@ -4701,7 +5722,10 @@
     "aspect": "144:239",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states muse video 2"
+    "version_basis": "author states muse video 2",
+    "tags": [
+      "dance"
+    ]
   },
   {
     "id": "MV2-087",
@@ -4725,7 +5749,13 @@
     "aspect": "9:16",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "portrait",
+      "vlog",
+      "acting",
+      "one-take"
+    ]
   },
   {
     "id": "MV2-088",
@@ -4749,7 +5779,13 @@
     "aspect": "16:9",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states Muse Video 2"
+    "version_basis": "author states Muse Video 2",
+    "tags": [
+      "fantasy",
+      "one-take",
+      "vfx",
+      "reference"
+    ]
   },
   {
     "id": "MV2-089",
@@ -4773,7 +5809,10 @@
     "aspect": "9:16",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states muse video 2"
+    "version_basis": "author states muse video 2",
+    "tags": [
+      "dance"
+    ]
   },
   {
     "id": "MV2-090",
@@ -4797,6 +5836,10 @@
     "aspect": "16:9",
     "needs_reference": true,
     "model_version": "Muse Video 2.0",
-    "version_basis": "author states muse video 2"
+    "version_basis": "author states muse video 2",
+    "tags": [
+      "vlog",
+      "dialogue"
+    ]
   }
 ]

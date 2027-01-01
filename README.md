@@ -22,6 +22,7 @@
 ## ✨ Why this repo
 
 - 🖼️ **Show, don't tell** — entries pair the prompt with its resulting clip cover where available, and always link the original post
+- **Filter by [topic and technique](data/tags.json)** in the gallery. Try [ads with camera movement](https://joguray821.github.io/muse-video-prompts-hub/#tags=ads,camera) or [acting in one take](https://joguray821.github.io/muse-video-prompts-hub/#tags=acting,one-take). Results match every selected tag.
 - 🏷️ **Version-labeled** — **90 × Muse Video 2.0** (see the version notes on each entry) and **110 × Muse Video 1 preview era** (Sep–Nov 2026, labeled by post date)
 - 🌏 **Multilingual** — prompts in Chinese, English, and Japanese, as their authors wrote them
 - 🤖 **Agent-ready** — [`data/prompts.json`](data/prompts.json) + [`AGENTS.md`](AGENTS.md): hand this repo to your agent and ask it to pick and adapt a prompt

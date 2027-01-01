@@ -1,0 +1,156 @@
+{
+  "ads": {
+    "group": "topic",
+    "zh": "商业广告",
+    "en": "Advertising",
+    "ja": "広告",
+    "ko": "광고"
+  },
+  "story": {
+    "group": "topic",
+    "zh": "剧情",
+    "en": "Story",
+    "ja": "ドラマ",
+    "ko": "드라마"
+  },
+  "portrait": {
+    "group": "topic",
+    "zh": "时尚人像",
+    "en": "Fashion & portraits",
+    "ja": "ファッション・人物",
+    "ko": "패션·인물"
+  },
+  "vlog": {
+    "group": "topic",
+    "zh": "自拍日常",
+    "en": "Selfie & vlog",
+    "ja": "自撮り・日常",
+    "ko": "셀피·일상"
+  },
+  "dance": {
+    "group": "topic",
+    "zh": "舞蹈",
+    "en": "Dance",
+    "ja": "ダンス",
+    "ko": "댄스"
+  },
+  "music": {
+    "group": "topic",
+    "zh": "音乐舞台",
+    "en": "Music & stage",
+    "ja": "音楽・舞台",
+    "ko": "음악·무대"
+  },
+  "action": {
+    "group": "topic",
+    "zh": "运动动作",
+    "en": "Sports & action",
+    "ja": "スポーツ・アクション",
+    "ko": "스포츠·액션"
+  },
+  "period": {
+    "group": "topic",
+    "zh": "古风历史",
+    "en": "Period & history",
+    "ja": "時代劇・歴史",
+    "ko": "시대극·역사"
+  },
+  "fantasy": {
+    "group": "topic",
+    "zh": "科幻奇幻",
+    "en": "Sci-fi & fantasy",
+    "ja": "SF・幻想",
+    "ko": "SF·판타지"
+  },
+  "animation": {
+    "group": "topic",
+    "zh": "动画",
+    "en": "Animation",
+    "ja": "アニメ",
+    "ko": "애니메이션"
+  },
+  "travel": {
+    "group": "topic",
+    "zh": "旅行纪实",
+    "en": "Travel & documentary",
+    "ja": "旅・記録",
+    "ko": "여행·다큐"
+  },
+  "animals": {
+    "group": "topic",
+    "zh": "动物",
+    "en": "Animals",
+    "ja": "動物",
+    "ko": "동물"
+  },
+  "camera": {
+    "group": "technique",
+    "zh": "运镜",
+    "en": "Camera moves",
+    "ja": "カメラワーク",
+    "ko": "카메라 무빙"
+  },
+  "acting": {
+    "group": "technique",
+    "zh": "人物表演",
+    "en": "Acting",
+    "ja": "演技",
+    "ko": "연기"
+  },
+  "dialogue": {
+    "group": "technique",
+    "zh": "对白口播",
+    "en": "Dialogue & speech",
+    "ja": "セリフ・トーク",
+    "ko": "대사·토크"
+  },
+  "one-take": {
+    "group": "technique",
+    "zh": "一镜到底",
+    "en": "One take",
+    "ja": "ワンカット",
+    "ko": "원테이크"
+  },
+  "pov": {
+    "group": "technique",
+    "zh": "第一人称",
+    "en": "POV",
+    "ja": "一人称視点",
+    "ko": "1인칭"
+  },
+  "editing": {
+    "group": "technique",
+    "zh": "分镜剪辑",
+    "en": "Shots & editing",
+    "ja": "絵コンテ・編集",
+    "ko": "콘티·편집"
+  },
+  "transition": {
+    "group": "technique",
+    "zh": "转场变装",
+    "en": "Transitions",
+    "ja": "場面転換・変身",
+    "ko": "장면 전환·변신"
+  },
+  "vfx": {
+    "group": "technique",
+    "zh": "特效",
+    "en": "VFX",
+    "ja": "視覚効果",
+    "ko": "시각 효과"
+  },
+  "reference": {
+    "group": "technique",
+    "zh": "参考图与复刻",
+    "en": "Reference & remake",
+    "ja": "参照・再現",
+    "ko": "참조·재현"
+  },
+  "sound": {
+    "group": "technique",
+    "zh": "声音设计",
+    "en": "Sound design",
+    "ja": "音響設計",
+    "ko": "사운드 디자인"
+  }
+}

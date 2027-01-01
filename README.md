@@ -4,8 +4,8 @@
 
 **Real prompts. Real results. Click a cover, copy the prompt, make your own.**
 
-[![Examples](https://img.shields.io/badge/examples-162-blue)](data/prompts.json)
-[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-52%20examples-purple)](#muse-video-20-showcase-52)
+[![Examples](https://img.shields.io/badge/examples-200-blue)](data/prompts.json)
+[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-90%20examples-purple)](#muse-video-20-showcase-90)
 [![Gallery](https://img.shields.io/badge/▶%20live%20gallery-open-green)](https://joguray821.github.io/muse-video-prompts-hub/)
 [![Last update](https://img.shields.io/badge/updated-2027--01--01-orange)](#-gallery)
 
@@ -22,14 +22,14 @@
 ## ✨ Why this repo
 
 - 🖼️ **Show, don't tell** — entries pair the prompt with its resulting clip cover where available, and always link the original post
-- 🏷️ **Version-labeled** — **52 × Muse Video 2.0** (see the version notes on each entry) and **110 × Muse Video 1 preview era** (Sep–Nov 2026, labeled by post date)
+- 🏷️ **Version-labeled** — **90 × Muse Video 2.0** (see the version notes on each entry) and **110 × Muse Video 1 preview era** (Sep–Nov 2026, labeled by post date)
 - 🌏 **Multilingual** — prompts in Chinese, English, and Japanese, as their authors wrote them
 - 🤖 **Agent-ready** — [`data/prompts.json`](data/prompts.json) + [`AGENTS.md`](AGENTS.md): hand this repo to your agent and ask it to pick and adapt a prompt
-- 🆕 **Recent additions**  [Street selfie with a push-in and a hair tuck (motion excerpt)](prompts/muse-video-2-showcase/MV2-052.md) · [Pink hair in a backlit mirror, three handheld beats](prompts/muse-video-2-showcase/MV2-051.md) · [Semporna travel film, a 23-shot template (excerpt)](prompts/muse-video-2-showcase/MV2-050.md)
+- 🆕 **Recent additions**  [Fixed phone framing at a bathroom sink (excerpt)](prompts/muse-video-2-showcase/MV2-090.md) · [Low tripod, wide stance and a step forward](prompts/muse-video-2-showcase/MV2-089.md) · [A tar creature rises and melts back into a puddle](prompts/muse-video-2-showcase/MV2-088.md)
 
 | | Count | What it is |
 |---|---:|---|
-| 🆕 Muse Video 2.0 | **52** | Dialogue, motion transfer, video continuation and image references |
+| 🆕 Muse Video 2.0 | **90** | Dialogue, motion transfer, video continuation and image references |
 | 🎞️ Muse Video 1 preview | **110** | The Sep–Nov 2026 wave that defined the prompt styles |
 | 🗂️ Categories | **14** | UGC, vlog, dance, fashion, anime, cinematic, ASMR… |
 
@@ -40,10 +40,48 @@
 
 ## 🖼️ Gallery
 
-### Muse Video 2.0 showcase (52)
+### Muse Video 2.0 showcase (90)
 
 | Example | Author | Version | Length |
 |---|---|---|---|
+| [Fixed phone framing at a bathroom sink (excerpt)](prompts/muse-video-2-showcase/MV2-090.md) | @heyitskevinai | Muse Video 2.0 | 10s · 16:9 |
+| [Low tripod, wide stance and a step forward](prompts/muse-video-2-showcase/MV2-089.md) | @entyper | Muse Video 2.0 | 14s · 9:16 |
+| [A tar creature rises and melts back into a puddle](prompts/muse-video-2-showcase/MV2-088.md) | @sakisuta_ | Muse Video 2.0 | 81s · 16:9 |
+| [One phone take, from a crooked frame to a stuck zipper (excerpt)](prompts/muse-video-2-showcase/MV2-087.md) | @lopez_gillopez | Muse Video 2.0 | 30s · 9:16 |
+| [Sink-side camera, shoulder and arm rhythm](prompts/muse-video-2-showcase/MV2-086.md) | @entyper | Muse Video 2.0 | 8s · 144:239 |
+| [Floor-level breakdance freeze (excerpt)](prompts/muse-video-2-showcase/MV2-085.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [Forest rally car through a puddle (excerpt)](prompts/muse-video-2-showcase/MV2-084.md) | @rmncore7 | Muse Video 2.0 | 10s · 16:9 |
+| [Listening post, a signal forty years late (excerpt)](prompts/muse-video-2-showcase/MV2-083.md) | @maxescu | Muse Video 2.0 | 25s · 8:9 |
+| [Arm waves against a gray wall](prompts/muse-video-2-showcase/MV2-082.md) | @entyper | Muse Video 2.0 | 14s · 4:7 |
+| [Bathroom skincare demo, phone audio and lip sync (excerpt)](prompts/muse-video-2-showcase/MV2-081.md) | @kumo0x | Muse Video 2.0 | 10s · 16:9 |
+| [Cherry print pajamas against a glitter wall](prompts/muse-video-2-showcase/MV2-080.md) | @entyper | Muse Video 2.0 | 10s · 144:245 |
+| [Café greeting with a bow and hand heart (excerpt)](prompts/muse-video-2-showcase/MV2-079.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [Pastel character intro in six cuts (excerpt)](prompts/muse-video-2-showcase/MV2-078.md) | @yoshi_na04 | Muse Video 2.0 | 10s · 9:16 |
+| [Winter archery, from draw to target (excerpt)](prompts/muse-video-2-showcase/MV2-077.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [Garden dance from a wooden deck to a bamboo raft (excerpt)](prompts/muse-video-2-showcase/MV2-076.md) | @0xbawan | Muse Video 2.0 | 20s · 9:16 |
+| [Lipstick pitch, directing an awkward pause (excerpt)](prompts/muse-video-2-showcase/MV2-075.md) | @lopez_gillopez | Muse Video 2.0 | 42s · 25:22 |
+| [Indoor golf swing from a locked tripod (excerpt)](prompts/muse-video-2-showcase/MV2-074.md) | @AJCreatesAI | Muse Video 2.0 | 15s · 9:16 |
+| [A magic hat and an unexpected reveal (excerpt)](prompts/muse-video-2-showcase/MV2-073.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [Eyewear commercial, chrome to amber glass (excerpt)](prompts/muse-video-2-showcase/MV2-072.md) | @rovvmut_ | Muse Video 2.0 | 12s · 16:9 |
+| [A sky train passes a cloud whale (excerpt)](prompts/muse-video-2-showcase/MV2-071.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [Giant dumpling stress toy demo](prompts/muse-video-2-showcase/MV2-070.md) | @entyper | Muse Video 2.0 | 20s · 9:16 |
+| [Two-reference product review in five beats (excerpt)](prompts/muse-video-2-showcase/MV2-069.md) | @heyitskevinai | Muse Video 2.0 | 15s · 3:4 |
+| [Looking through guitar strings on stage (excerpt)](prompts/muse-video-2-showcase/MV2-068.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [Watercolor harbor with a lighthouse and airship (excerpt)](prompts/muse-video-2-showcase/MV2-067.md) | @sandmrk | Muse Video 2.0 | 15s · 4:5 |
+| [Western showdown, blocking and match cuts (excerpt)](prompts/muse-video-2-showcase/MV2-066.md) | @sandmrk | Muse Video 2.0 | 24s · 16:9 |
+| [In-car monologue, performance before dialogue (excerpt)](prompts/muse-video-2-showcase/MV2-065.md) | @kumo0x | Muse Video 2.0 | 9s · 16:9 |
+| [White runway to a black laser stage (excerpt)](prompts/muse-video-2-showcase/MV2-064.md) | @songguoxiansen | Muse Video 2.0 | 15s · 9:16 |
+| [Fisheye fashion cuts at 160 BPM (excerpt)](prompts/muse-video-2-showcase/MV2-063.md) | @sandmrk | Muse Video 2.0 | 15s · 9:16 |
+| [A ten-second smile in extreme close-up (excerpt)](prompts/muse-video-2-showcase/MV2-062.md) | @sandmrk | Muse Video 2.0 | 10s · 9:16 |
+| [One slow push toward a guarded face (excerpt)](prompts/muse-video-2-showcase/MV2-061.md) | @maxescu | Muse Video 2.0 | 25s · 8:9 |
+| [A memory clinic with no storage left (excerpt)](prompts/muse-video-2-showcase/MV2-060.md) | @maxescu | Muse Video 2.0 | 25s · 8:9 |
+| [Parked car dialogue, two seats and a pizza box (excerpt)](prompts/muse-video-2-showcase/MV2-059.md) | @VibloAI | Muse Video 2.0 | 20s · 9:16 |
+| [Blue-hour courtyard, a ten-second turn (excerpt)](prompts/muse-video-2-showcase/MV2-058.md) | @alin_zone | Muse Video 2.0 | 10s · 7:3 |
+| [Dog sled chase, the opening ten seconds (excerpt)](prompts/muse-video-2-showcase/MV2-057.md) | @techhalla | Muse Video 2.0 | 60s · 16:9 |
+| [Lipstick microdrama, from product insert to punchline (excerpt)](prompts/muse-video-2-showcase/MV2-056.md) | @VibloAI | Muse Video 2.0 | 25s · 9:16 |
+| [A tabby cat in a televised diving final (excerpt)](prompts/muse-video-2-showcase/MV2-055.md) | @techhalla | Muse Video 2.0 | 20s · 16:9 |
+| [Arena dance cam, cutting between fans (excerpt)](prompts/muse-video-2-showcase/MV2-054.md) | @techhalla | Muse Video 2.0 | 30s · 16:9 |
+| [Rooftop BMX chase with a fisheye camera](prompts/muse-video-2-showcase/MV2-053.md) | @sakisuta_ | Muse Video 2.0 | 10s · 9:16 |
 | [Street selfie with a push-in and a hair tuck (motion excerpt)](prompts/muse-video-2-showcase/MV2-052.md) | @0xmomonifty | Muse Video 2.0 | 10s · 9:16 |
 | [Pink hair in a backlit mirror, three handheld beats](prompts/muse-video-2-showcase/MV2-051.md) | @entyper | Muse Video 2.0 | 10s · 9:16 |
 | [Semporna travel film, a 23-shot template (excerpt)](prompts/muse-video-2-showcase/MV2-050.md) | @nima2qisi2 | Muse Video 2.0 | 29s · 16:9 |

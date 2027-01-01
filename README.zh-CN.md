@@ -4,8 +4,8 @@
 
 **真实提示词，真实成片。点封面，复制提示词，做出你自己的。**
 
-[![示例](https://img.shields.io/badge/examples-162-blue)](data/prompts.json)
-[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-52%20examples-purple)](#muse-video-20-示例-52)
+[![示例](https://img.shields.io/badge/examples-200-blue)](data/prompts.json)
+[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-90%20examples-purple)](#muse-video-20-示例-90)
 [![画廊](https://img.shields.io/badge/▶%20live%20gallery-open-green)](https://joguray821.github.io/muse-video-prompts-hub/)
 [![最近更新](https://img.shields.io/badge/updated-2027--01--01-orange)](#-画廊)
 
@@ -22,14 +22,14 @@
 ## ✨ 这个仓库有什么
 
 - 🖼️ **直接展示**——每条提示词都链回原帖；点封面播放，缺少直链时打开原帖
-- 🏷️ **标注版本**——**52 条 Muse Video 2.0**（版本依据见各条目）+ **110 条 Muse Video 1 预览期**（2026 年 9–11 月，按发帖日期标注）
+- 🏷️ **标注版本**——**90 条 Muse Video 2.0**（版本依据见各条目）+ **110 条 Muse Video 1 预览期**（2026 年 9–11 月，按发帖日期标注）
 - 🌏 **多语言**——中文 / English / 日本語提示词，保留作者原文
 - 🤖 **Agent 可用**——[`data/prompts.json`](data/prompts.json) + [`AGENTS.md`](AGENTS.md)，把仓库给你的 Agent，让它选提示词并改写
-- 🆕 **最近收录**　[街头自拍，推近退远与拨发（动作节选）](prompts/muse-video-2-showcase/MV2-052.md) · [圆镜前整理粉发，三段手持运镜](prompts/muse-video-2-showcase/MV2-051.md) · [仙本那旅行短片，23 镜通用公式（节选）](prompts/muse-video-2-showcase/MV2-050.md)
+- 🆕 **最近收录**　[洗手池旁的固定机位，边准备边口播（节选）](prompts/muse-video-2-showcase/MV2-090.md) · [低机位全身舞，交叉手臂后靠近镜头](prompts/muse-video-2-showcase/MV2-089.md) · [黑色黏液怪，从水洼出现再融化](prompts/muse-video-2-showcase/MV2-088.md)
 
 | | 数量 | 说明 |
 |---|---:|---|
-| 🆕 Muse Video 2.0 | **52** | 对白、动作迁移、视频续写与参考图控制 |
+| 🆕 Muse Video 2.0 | **90** | 对白、动作迁移、视频续写与参考图控制 |
 | 🎞️ Muse Video 1 预览期 | **110** | 2026 年 9–11 月那波定义了提示词风格的作品 |
 | 🗂️ 分类 | **14** | UGC、Vlog、舞蹈、时尚、动漫、电影感、ASMR… |
 
@@ -39,10 +39,48 @@
 
 ## 🖼️ 画廊
 
-### Muse Video 2.0 示例 (52)
+### Muse Video 2.0 示例 (90)
 
 | 示例 | 作者 | 版本 | 时长 |
 |---|---|---|---|
+| [洗手池旁的固定机位，边准备边口播（节选）](prompts/muse-video-2-showcase/MV2-090.md) | @heyitskevinai | Muse Video 2.0 | 10s · 16:9 |
+| [低机位全身舞，交叉手臂后靠近镜头](prompts/muse-video-2-showcase/MV2-089.md) | @entyper | Muse Video 2.0 | 14s · 9:16 |
+| [黑色黏液怪，从水洼出现再融化](prompts/muse-video-2-showcase/MV2-088.md) | @sakisuta_ | Muse Video 2.0 | 81s · 16:9 |
+| [手机一镜到底，从摆歪机位到拉链卡住（节选）](prompts/muse-video-2-showcase/MV2-087.md) | @lopez_gillopez | Muse Video 2.0 | 30s · 9:16 |
+| [洗手台固定镜头，肩部与手臂节拍](prompts/muse-video-2-showcase/MV2-086.md) | @entyper | Muse Video 2.0 | 8s · 144:239 |
+| [街舞定格，贴地机位与鞋底透视（节选）](prompts/muse-video-2-showcase/MV2-085.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [雨中森林拉力赛，低机位水花追焦（节选）](prompts/muse-video-2-showcase/MV2-084.md) | @rmncore7 | Muse Video 2.0 | 10s · 16:9 |
+| [监听站，迟到四十年的信号（节选）](prompts/muse-video-2-showcase/MV2-083.md) | @maxescu | Muse Video 2.0 | 25s · 8:9 |
+| [灰墙前手臂波浪，衣袖与投影](prompts/muse-video-2-showcase/MV2-082.md) | @entyper | Muse Video 2.0 | 14s · 4:7 |
+| [浴室护肤口播，手机收音与口型同步（节选）](prompts/muse-video-2-showcase/MV2-081.md) | @kumo0x | Muse Video 2.0 | 10s · 16:9 |
+| [亮片墙前的樱桃印花，左右小步与对口型](prompts/muse-video-2-showcase/MV2-080.md) | @entyper | Muse Video 2.0 | 10s · 144:245 |
+| [甜品店迎客，鞠躬与手势连拍（节选）](prompts/muse-video-2-showcase/MV2-079.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [六镜角色介绍，从像素天空到剪贴画（节选）](prompts/muse-video-2-showcase/MV2-078.md) | @yoshi_na04 | Muse Video 2.0 | 10s · 9:16 |
+| [冬日弓道，拉弦到命中的四个切点（节选）](prompts/muse-video-2-showcase/MV2-077.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [雨后园林舞，跃上竹筏的变速长镜头（节选）](prompts/muse-video-2-showcase/MV2-076.md) | @0xbawan | Muse Video 2.0 | 20s · 9:16 |
+| [口红口播对照，如何演出尴尬停顿（节选）](prompts/muse-video-2-showcase/MV2-075.md) | @lopez_gillopez | Muse Video 2.0 | 42s · 25:22 |
+| [室内高尔夫，固定机位挥杆与收杆（节选）](prompts/muse-video-2-showcase/MV2-074.md) | @AJCreatesAI | Muse Video 2.0 | 15s · 9:16 |
+| [魔术帽里的意外，帽内仰拍到揭晓（节选）](prompts/muse-video-2-showcase/MV2-073.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [眼镜广告，从铬金属微距推向琥珀镜片（节选）](prompts/muse-video-2-showcase/MV2-072.md) | @rovvmut_ | Muse Video 2.0 | 12s · 16:9 |
+| [云海列车，车窗近景切向巨鲸航拍（节选）](prompts/muse-video-2-showcase/MV2-071.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [巨型饺子解压玩具，边捏边说的产品展示](prompts/muse-video-2-showcase/MV2-070.md) | @entyper | Muse Video 2.0 | 20s · 9:16 |
+| [双参考图开箱，五段式产品演示（节选）](prompts/muse-video-2-showcase/MV2-069.md) | @heyitskevinai | Muse Video 2.0 | 15s · 3:4 |
+| [摇滚舞台，镜头穿过琴弦看向人物（节选）](prompts/muse-video-2-showcase/MV2-068.md) | @hapinyanlab | Muse Video 2.0 | 8s · 3:4 |
+| [水彩港湾，灯塔与飞艇的十二镜（节选）](prompts/muse-video-2-showcase/MV2-067.md) | @sandmrk | Muse Video 2.0 | 15s · 4:5 |
+| [西部小镇对峙，机位与动作衔接（节选）](prompts/muse-video-2-showcase/MV2-066.md) | @sandmrk | Muse Video 2.0 | 24s · 16:9 |
+| [车内独白，开口前的表演设计（节选）](prompts/muse-video-2-showcase/MV2-065.md) | @kumo0x | Muse Video 2.0 | 9s · 16:9 |
+| [时装变装，水滴凝固后穿越火花（节选）](prompts/muse-video-2-showcase/MV2-064.md) | @songguoxiansen | Muse Video 2.0 | 15s · 9:16 |
+| [霓虹时装片，鱼眼镜头与节拍闪切（节选）](prompts/muse-video-2-showcase/MV2-063.md) | @sandmrk | Muse Video 2.0 | 15s · 9:16 |
+| [古风托腮特写，眼神与嘴角的三层变化（节选）](prompts/muse-video-2-showcase/MV2-062.md) | @sandmrk | Muse Video 2.0 | 10s · 9:16 |
+| [缓慢推近，冷静表情里的情绪裂缝（节选）](prompts/muse-video-2-showcase/MV2-061.md) | @maxescu | Muse Video 2.0 | 25s · 8:9 |
+| [记忆诊所，父女对话与前景虚焦（节选）](prompts/muse-video-2-showcase/MV2-060.md) | @maxescu | Muse Video 2.0 | 25s · 8:9 |
+| [停车场双人对白，座位与披萨盒的调度（节选）](prompts/muse-video-2-showcase/MV2-059.md) | @VibloAI | Muse Video 2.0 | 20s · 9:16 |
+| [蓝调庭院，先抬眼再转头的十秒表演（节选）](prompts/muse-video-2-showcase/MV2-058.md) | @alin_zone | Muse Video 2.0 | 10s · 7:3 |
+| [雪橇犬穿林，60 秒长镜头的开场（节选）](prompts/muse-video-2-showcase/MV2-057.md) | @techhalla | Muse Video 2.0 | 60s · 16:9 |
+| [口红微短剧，从产品特写切向对白反转（节选）](prompts/muse-video-2-showcase/MV2-056.md) | @VibloAI | Muse Video 2.0 | 25s · 9:16 |
+| [虎斑猫跳水决赛，模拟体育转播（节选）](prompts/muse-video-2-showcase/MV2-055.md) | @techhalla | Muse Video 2.0 | 20s · 16:9 |
+| [球场观众席，舞蹈镜头轮流切人（节选）](prompts/muse-video-2-showcase/MV2-054.md) | @techhalla | Muse Video 2.0 | 30s · 16:9 |
+| [屋顶 BMX 追拍，第一人称鱼眼视角](prompts/muse-video-2-showcase/MV2-053.md) | @sakisuta_ | Muse Video 2.0 | 10s · 9:16 |
 | [街头自拍，推近退远与拨发（动作节选）](prompts/muse-video-2-showcase/MV2-052.md) | @0xmomonifty | Muse Video 2.0 | 10s · 9:16 |
 | [圆镜前整理粉发，三段手持运镜](prompts/muse-video-2-showcase/MV2-051.md) | @entyper | Muse Video 2.0 | 10s · 9:16 |
 | [仙本那旅行短片，23 镜通用公式（节选）](prompts/muse-video-2-showcase/MV2-050.md) | @nima2qisi2 | Muse Video 2.0 | 29s · 16:9 |

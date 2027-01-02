@@ -4,10 +4,10 @@
 
 **Real prompts. Real results. Click a cover, copy the prompt, make your own.**
 
-[![Examples](https://img.shields.io/badge/examples-200-blue)](data/prompts.json)
-[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-90%20examples-purple)](#muse-video-20-showcase-90)
+[![Examples](https://img.shields.io/badge/examples-210-blue)](data/prompts.json)
+[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-100%20examples-purple)](#muse-video-20-showcase-100)
 [![Gallery](https://img.shields.io/badge/▶%20live%20gallery-open-green)](https://joguray821.github.io/muse-video-prompts-hub/)
-[![Last update](https://img.shields.io/badge/updated-2027--01--01-orange)](#-gallery)
+[![Last update](https://img.shields.io/badge/updated-2027--01--02-orange)](#-gallery)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [▶ Searchable gallery](https://joguray821.github.io/muse-video-prompts-hub/)
 
@@ -23,14 +23,14 @@
 
 - 🖼️ **Show, don't tell** — entries pair the prompt with its resulting clip cover where available, and always link the original post
 - **Filter by [topic and technique](data/tags.json)** in the gallery. Try [ads with camera movement](https://joguray821.github.io/muse-video-prompts-hub/#tags=ads,camera) or [acting in one take](https://joguray821.github.io/muse-video-prompts-hub/#tags=acting,one-take). Results match every selected tag.
-- 🏷️ **Version-labeled** — **90 × Muse Video 2.0** (see the version notes on each entry) and **110 × Muse Video 1 preview era** (Sep–Nov 2026, labeled by post date)
+- 🏷️ **Version-labeled** — **100 × Muse Video 2.0** (see the version notes on each entry) and **110 × Muse Video 1 preview era** (Sep–Nov 2026, labeled by post date)
 - 🌏 **Multilingual** — prompts in Chinese, English, and Japanese, as their authors wrote them
 - 🤖 **Agent-ready** — [`data/prompts.json`](data/prompts.json) + [`AGENTS.md`](AGENTS.md): hand this repo to your agent and ask it to pick and adapt a prompt
-- 🆕 **Recent additions**  [Fixed phone framing at a bathroom sink (excerpt)](prompts/muse-video-2-showcase/MV2-090.md) · [Low tripod, wide stance and a step forward](prompts/muse-video-2-showcase/MV2-089.md) · [A tar creature rises and melts back into a puddle](prompts/muse-video-2-showcase/MV2-088.md)
+- 🆕 **Recent additions**  [Kitchen selfie with a lifelike sip from a milk jug (excerpt)](prompts/muse-video-2-showcase/MV2-099.md) · [A fitness pose framed by two steps back (excerpt)](prompts/muse-video-2-showcase/MV2-098.md) · [A slow pan across a mountain valley at dawn](prompts/muse-video-2-showcase/MV2-092.md)
 
 | | Count | What it is |
 |---|---:|---|
-| 🆕 Muse Video 2.0 | **90** | Dialogue, motion transfer, video continuation and image references |
+| 🆕 Muse Video 2.0 | **100** | Dialogue, motion transfer, video continuation and image references |
 | 🎞️ Muse Video 1 preview | **110** | The Sep–Nov 2026 wave that defined the prompt styles |
 | 🗂️ Categories | **14** | UGC, vlog, dance, fashion, anime, cinematic, ASMR… |
 
@@ -41,10 +41,20 @@
 
 ## 🖼️ Gallery
 
-### Muse Video 2.0 showcase (90)
+### Muse Video 2.0 showcase (100)
 
 | Example | Author | Version | Length |
 |---|---|---|---|
+| [Kitchen selfie with a lifelike sip from a milk jug (excerpt)](prompts/muse-video-2-showcase/MV2-099.md) | @chrisonss | Muse Video 2.0 | 19s · 9:16 |
+| [A fitness pose framed by two steps back (excerpt)](prompts/muse-video-2-showcase/MV2-098.md) | @simonecanciello | Muse Video 2.0 | 11s · 9:16 |
+| [A slow pan across a mountain valley at dawn](prompts/muse-video-2-showcase/MV2-092.md) | @KeaMorganink | Muse Video 2.0 | 30s · 16:9 |
+| [From unfolding a floral skirt to wearing it in one cut (excerpt)](prompts/muse-video-2-showcase/MV2-097.md) | @chrisonss | Muse Video 2.0 | 16s · 9:16 |
+| [Mirror selfie with a glance from screen to reflection (excerpt)](prompts/muse-video-2-showcase/MV2-100.md) | @aCRRAV | Muse Video 2.0 | 10s · 9:16 |
+| [A seaside memory with a momentary focus drift (excerpt)](prompts/muse-video-2-showcase/MV2-093.md) | @morningfznl1 | Muse Video 2.0 | 21s · 16:9 |
+| [A tote bag takes on weight one item at a time (excerpt)](prompts/muse-video-2-showcase/MV2-096.md) | @anujbhargava50 | Muse Video 2.0 | 15s · 9:16 |
+| [Pajama unboxing with a fabric wipe into the try-on (excerpt)](prompts/muse-video-2-showcase/MV2-095.md) | @SophieNavarrett | Muse Video 2.0 | 21s · 720:1271 |
+| [A surf commercial in seven words](prompts/muse-video-2-showcase/MV2-091.md) | @KChap75151 | Muse Video 2.0 | 25s · 16:9 |
+| [Party outfits that change on a finger snap (excerpt)](prompts/muse-video-2-showcase/MV2-094.md) | @nukegala83 | Muse Video 2.0 | 15s · 9:16 |
 | [Fixed phone framing at a bathroom sink (excerpt)](prompts/muse-video-2-showcase/MV2-090.md) | @heyitskevinai | Muse Video 2.0 | 10s · 16:9 |
 | [Low tripod, wide stance and a step forward](prompts/muse-video-2-showcase/MV2-089.md) | @entyper | Muse Video 2.0 | 14s · 9:16 |
 | [A tar creature rises and melts back into a puddle](prompts/muse-video-2-showcase/MV2-088.md) | @sakisuta_ | Muse Video 2.0 | 81s · 16:9 |

@@ -4,10 +4,10 @@
 
 **真实提示词，真实成片。点封面，复制提示词，做出你自己的。**
 
-[![示例](https://img.shields.io/badge/examples-200-blue)](data/prompts.json)
-[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-90%20examples-purple)](#muse-video-20-示例-90)
+[![示例](https://img.shields.io/badge/examples-210-blue)](data/prompts.json)
+[![Muse Video 2.0](https://img.shields.io/badge/Muse%20Video%202.0-100%20examples-purple)](#muse-video-20-示例-100)
 [![画廊](https://img.shields.io/badge/▶%20live%20gallery-open-green)](https://joguray821.github.io/muse-video-prompts-hub/)
-[![最近更新](https://img.shields.io/badge/updated-2027--01--01-orange)](#-画廊)
+[![最近更新](https://img.shields.io/badge/updated-2027--01--02-orange)](#-画廊)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [▶ 可搜索画廊](https://joguray821.github.io/muse-video-prompts-hub/)
 
@@ -23,14 +23,14 @@
 
 - 🖼️ **直接展示**——每条提示词都链回原帖；点封面播放，缺少直链时打开原帖
 - **按[题材和技法](data/tags.json)筛选**，例如[商业广告＋运镜](https://joguray821.github.io/muse-video-prompts-hub/#tags=ads,camera)、[人物表演＋一镜到底](https://joguray821.github.io/muse-video-prompts-hub/#tags=acting,one-take)。多选时只显示同时包含这些标签的案例。
-- 🏷️ **标注版本**——**90 条 Muse Video 2.0**（版本依据见各条目）+ **110 条 Muse Video 1 预览期**（2026 年 9–11 月，按发帖日期标注）
+- 🏷️ **标注版本**——**100 条 Muse Video 2.0**（版本依据见各条目）+ **110 条 Muse Video 1 预览期**（2026 年 9–11 月，按发帖日期标注）
 - 🌏 **多语言**——中文 / English / 日本語提示词，保留作者原文
 - 🤖 **Agent 可用**——[`data/prompts.json`](data/prompts.json) + [`AGENTS.md`](AGENTS.md)，把仓库给你的 Agent，让它选提示词并改写
-- 🆕 **最近收录**　[洗手池旁的固定机位，边准备边口播（节选）](prompts/muse-video-2-showcase/MV2-090.md) · [低机位全身舞，交叉手臂后靠近镜头](prompts/muse-video-2-showcase/MV2-089.md) · [黑色黏液怪，从水洼出现再融化](prompts/muse-video-2-showcase/MV2-088.md)
+- 🆕 **最近收录**　[厨房随拍，提壶喝奶时下巴和手的配合（节选）](prompts/muse-video-2-showcase/MV2-099.md) · [健身展示，固定手机靠退步调整景别（节选）](prompts/muse-video-2-showcase/MV2-098.md) · [晨雾山谷，沿河缓摇的长镜头](prompts/muse-video-2-showcase/MV2-092.md)
 
 | | 数量 | 说明 |
 |---|---:|---|
-| 🆕 Muse Video 2.0 | **90** | 对白、动作迁移、视频续写与参考图控制 |
+| 🆕 Muse Video 2.0 | **100** | 对白、动作迁移、视频续写与参考图控制 |
 | 🎞️ Muse Video 1 预览期 | **110** | 2026 年 9–11 月那波定义了提示词风格的作品 |
 | 🗂️ 分类 | **14** | UGC、Vlog、舞蹈、时尚、动漫、电影感、ASMR… |
 
@@ -40,10 +40,20 @@
 
 ## 🖼️ 画廊
 
-### Muse Video 2.0 示例 (90)
+### Muse Video 2.0 示例 (100)
 
 | 示例 | 作者 | 版本 | 时长 |
 |---|---|---|---|
+| [厨房随拍，提壶喝奶时下巴和手的配合（节选）](prompts/muse-video-2-showcase/MV2-099.md) | @chrisonss | Muse Video 2.0 | 19s · 9:16 |
+| [健身展示，固定手机靠退步调整景别（节选）](prompts/muse-video-2-showcase/MV2-098.md) | @simonecanciello | Muse Video 2.0 | 11s · 9:16 |
+| [晨雾山谷，沿河缓摇的长镜头](prompts/muse-video-2-showcase/MV2-092.md) | @KeaMorganink | Muse Video 2.0 | 30s · 16:9 |
+| [碎花裙换装，展开裙摆后硬切到上身（节选）](prompts/muse-video-2-showcase/MV2-097.md) | @chrisonss | Muse Video 2.0 | 16s · 9:16 |
+| [镜前自拍，视线从手机移到镜中（节选）](prompts/muse-video-2-showcase/MV2-100.md) | @aCRRAV | Muse Video 2.0 | 10s · 9:16 |
+| [海风来过，手持镜头短暂失焦再找回眼神（节选）](prompts/muse-video-2-showcase/MV2-093.md) | @morningfznl1 | Muse Video 2.0 | 21s · 16:9 |
+| [帆布包承重演示，装入三件物品后提肩试重（节选）](prompts/muse-video-2-showcase/MV2-096.md) | @anujbhargava50 | Muse Video 2.0 | 15s · 9:16 |
+| [睡衣开箱，绒面遮住镜头后切到试穿（节选）](prompts/muse-video-2-showcase/MV2-095.md) | @SophieNavarrett | Muse Video 2.0 | 21s · 720:1271 |
+| [冲浪生活方式广告，单图七词](prompts/muse-video-2-showcase/MV2-091.md) | @KChap75151 | Muse Video 2.0 | 25s · 16:9 |
+| [派对换装，响指落点对齐服装切换（节选）](prompts/muse-video-2-showcase/MV2-094.md) | @nukegala83 | Muse Video 2.0 | 15s · 9:16 |
 | [洗手池旁的固定机位，边准备边口播（节选）](prompts/muse-video-2-showcase/MV2-090.md) | @heyitskevinai | Muse Video 2.0 | 10s · 16:9 |
 | [低机位全身舞，交叉手臂后靠近镜头](prompts/muse-video-2-showcase/MV2-089.md) | @entyper | Muse Video 2.0 | 14s · 9:16 |
 | [黑色黏液怪，从水洼出现再融化](prompts/muse-video-2-showcase/MV2-088.md) | @sakisuta_ | Muse Video 2.0 | 81s · 16:9 |
